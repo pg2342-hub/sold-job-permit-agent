@@ -1,0 +1,5 @@
+name: Permit packet go-live gate
+max_critical_failures: 0
+rules:
+  - name: all jobs
+    min_pass: 27

@@ -1,0 +1,66 @@
+{
+  "name": "City of Chicago, IL",
+  "sources": [
+    {
+      "id": "chi_epp_mech",
+      "title": "Express Permit Program: Mechanical (HVAC) Work, instructions",
+      "url": "https://chicago.gov/city/en/sites/guide-to-building-permits/home/instructions/EPP/MECH.html"
+    },
+    {
+      "id": "chi_epp_terms",
+      "title": "Express Permit Program: Mechanical (HVAC) Work, terms and conditions",
+      "url": "https://www.chicago.gov/city/en/sites/guide-to-building-permits/home/terms-and-conditions/epp/worktype/MECH.html"
+    },
+    {
+      "id": "chi_express",
+      "title": "Express Permit Program",
+      "url": "https://chicago.gov/city/en/depts/bldgs/provdrs/permits/svcs/express-permits.html"
+    }
+  ],
+  "permit_types": [
+    {
+      "id": "express_mechanical",
+      "label": "Express permit, Mechanical (HVAC) Work"
+    },
+    {
+      "id": "electrical",
+      "label": "Electrical permit"
+    }
+  ],
+  "routes": [
+    {
+      "id": "express_permit_program",
+      "label": "Express Permit Program (web)"
+    },
+    {
+      "id": "standard_plan_review",
+      "label": "Standard plan review (not express eligible)"
+    }
+  ],
+  "documents": [
+    {
+      "id": "existing_condition_photo",
+      "label": "Existing condition photograph"
+    },
+    {
+      "id": "energy_water_compliance_form",
+      "label": "Energy and water efficiency compliance form"
+    },
+    {
+      "id": "hvac_load_calculation",
+      "label": "HVAC load calculation (for example ACCA Manual J)"
+    },
+    {
+      "id": "site_plan",
+      "label": "Site plan, drawn to scale"
+    },
+    {
+      "id": "hvac_drawing",
+      "label": "HVAC drawing or diagram of the duct, hydronic or gas piping change"
+    },
+    {
+      "id": "licensed_contractor_acceptance",
+      "label": "Licensed general contractor named and e-acceptance of the job"
+    }
+  ]
+}

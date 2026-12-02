@@ -1,0 +1,45 @@
+{
+  "name": "Mecklenburg County (Charlotte), NC",
+  "sources": [
+    {
+      "id": "mec_tip",
+      "title": "Trade Internet Permitting (TIP)",
+      "url": "https://code.mecknc.gov/permitting/tip"
+    },
+    {
+      "id": "mec_permitting",
+      "title": "Permitting",
+      "url": "https://code.mecknc.gov/permitting"
+    }
+  ],
+  "permit_types": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical (heating and air conditioning) permit"
+    },
+    {
+      "id": "electrical",
+      "label": "Electrical permit"
+    }
+  ],
+  "routes": [
+    {
+      "id": "tip_instant_online",
+      "label": "Trade Internet Permitting, issued instantly online"
+    },
+    {
+      "id": "plan_review",
+      "label": "Plan review"
+    }
+  ],
+  "documents": [
+    {
+      "id": "tip_online_application",
+      "label": "TIP online application by the primary (mechanical) contractor"
+    },
+    {
+      "id": "homeowner_certificate_of_ownership",
+      "label": "Homeowner Trade Work Certificate of Ownership"
+    }
+  ]
+}

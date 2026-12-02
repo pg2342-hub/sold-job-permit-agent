@@ -1,0 +1,547 @@
+{
+  "page": 1,
+  "pageSize": 50,
+  "hasMore": false,
+  "data": [
+    {
+      "id": 77001,
+      "customerId": 90001,
+      "name": "Residence 1",
+      "address": {
+        "street": "107 Oak St",
+        "city": "Orlando",
+        "state": "FL",
+        "zip": "32803",
+        "country": "USA"
+      },
+      "customFields": [
+        {
+          "name": "Permit jurisdiction",
+          "value": "orlando_fl"
+        }
+      ]
+    },
+    {
+      "id": 77002,
+      "customerId": 90002,
+      "name": "Residence 2",
+      "address": {
+        "street": "114 Cedar Ln",
+        "city": "Orlando",
+        "state": "FL",
+        "zip": "32806",
+        "country": "USA"
+      },
+      "customFields": [
+        {
+          "name": "Permit jurisdiction",
+          "value": "orlando_fl"
+        }
+      ]
+    },
+    {
+      "id": 77003,
+      "customerId": 90003,
+      "name": "Residence 3",
+      "address": {
+        "street": "121 Elm St",
+        "city": "Orlando",
+        "state": "FL",
+        "zip": "32804",
+        "country": "USA"
+      },
+      "customFields": [
+        {
+          "name": "Permit jurisdiction",
+          "value": "orlando_fl"
+        }
+      ]
+    },
+    {
+      "id": 77004,
+      "customerId": 90004,
+      "name": "Residence 4",
+      "address": {
+        "street": "128 Birch Rd",
+        "city": "Orlando",
+        "state": "FL",
+        "zip": "32807",
+        "country": "USA"
+      },
+      "customFields": [
+        {
+          "name": "Permit jurisdiction",
+          "value": "orlando_fl"
+        }
+      ]
+    },
+    {
+      "id": 77005,
+      "customerId": 90005,
+      "name": "Residence 5",
+      "address": {
+        "street": "135 Pine Ct",
+        "city": "Orlando",
+        "state": "FL",
+        "zip": "32808",
+        "country": "USA"
+      },
+      "customFields": [
+        {
+          "name": "Permit jurisdiction",
+          "value": "orlando_fl"
+        }
+      ]
+    },
+    {
+      "id": 77006,
+      "customerId": 90006,
+      "name": "Residence 6",
+      "address": {
+        "street": "142 Maple Ave",
+        "city": "Orlando",
+        "state": "FL",
+        "zip": "32803",
+        "country": "USA"
+      },
+      "customFields": [
+        {
+          "name": "Permit jurisdiction",
+          "value": "orlando_fl"
+        }
+      ]
+    },
+    {
+      "id": 77007,
+      "customerId": 90007,
+      "name": "Residence 7",
+      "address": {
+        "street": "149 Oak St",
+        "city": "Austin",
+        "state": "TX",
+        "zip": "78704",
+        "country": "USA"
+      },
+      "customFields": [
+        {
+          "name": "Permit jurisdiction",
+          "value": "austin_tx"
+        }
+      ]
+    },
+    {
+      "id": 77008,
+      "customerId": 90008,
+      "name": "Residence 8",
+      "address": {
+        "street": "156 Cedar Ln",
+        "city": "Austin",
+        "state": "TX",
+        "zip": "78745",
+        "country": "USA"
+      },
+      "customFields": [
+        {
+          "name": "Permit jurisdiction",
+          "value": "austin_tx"
+        }
+      ]
+    },
+    {
+      "id": 77009,
+      "customerId": 90009,
+      "name": "Residence 9",
+      "address": {
+        "street": "163 Elm St",
+        "city": "Austin",
+        "state": "TX",
+        "zip": "78723",
+        "country": "USA"
+      },
+      "customFields": [
+        {
+          "name": "Permit jurisdiction",
+          "value": "austin_tx"
+        }
+      ]
+    },
+    {
+      "id": 77010,
+      "customerId": 90010,
+      "name": "Residence 10",
+      "address": {
+        "street": "170 Birch Rd",
+        "city": "Austin",
+        "state": "TX",
+        "zip": "78702",
+        "country": "USA"
+      },
+      "customFields": [
+        {
+          "name": "Permit jurisdiction",
+          "value": "austin_tx"
+        }
+      ]
+    },
+    {
+      "id": 77011,
+      "customerId": 90011,
+      "name": "Residence 11",
+      "address": {
+        "street": "177 Pine Ct",
+        "city": "Austin",
+        "state": "TX",
+        "zip": "78751",
+        "country": "USA"
+      },
+      "customFields": [
+        {
+          "name": "Permit jurisdiction",
+          "value": "austin_tx"
+        }
+      ]
+    },
+    {
+      "id": 77012,
+      "customerId": 90012,
+      "name": "Residence 12",
+      "address": {
+        "street": "184 Maple Ave",
+        "city": "Austin",
+        "state": "TX",
+        "zip": "78741",
+        "country": "USA"
+      },
+      "customFields": [
+        {
+          "name": "Permit jurisdiction",
+          "value": "austin_tx"
+        }
+      ]
+    },
+    {
+      "id": 77013,
+      "customerId": 90013,
+      "name": "Residence 13",
+      "address": {
+        "street": "191 Oak St",
+        "city": "Chicago",
+        "state": "IL",
+        "zip": "60618",
+        "country": "USA"
+      },
+      "customFields": [
+        {
+          "name": "Permit jurisdiction",
+          "value": "chicago_il"
+        }
+      ]
+    },
+    {
+      "id": 77014,
+      "customerId": 90014,
+      "name": "Residence 14",
+      "address": {
+        "street": "198 Cedar Ln",
+        "city": "Chicago",
+        "state": "IL",
+        "zip": "60640",
+        "country": "USA"
+      },
+      "customFields": [
+        {
+          "name": "Permit jurisdiction",
+          "value": "chicago_il"
+        }
+      ]
+    },
+    {
+      "id": 77015,
+      "customerId": 90015,
+      "name": "Residence 15",
+      "address": {
+        "street": "205 Elm St",
+        "city": "Chicago",
+        "state": "IL",
+        "zip": "60647",
+        "country": "USA"
+      },
+      "customFields": [
+        {
+          "name": "Permit jurisdiction",
+          "value": "chicago_il"
+        }
+      ]
+    },
+    {
+      "id": 77016,
+      "customerId": 90016,
+      "name": "Residence 16",
+      "address": {
+        "street": "212 Birch Rd",
+        "city": "Chicago",
+        "state": "IL",
+        "zip": "60625",
+        "country": "USA"
+      },
+      "customFields": [
+        {
+          "name": "Permit jurisdiction",
+          "value": "chicago_il"
+        }
+      ]
+    },
+    {
+      "id": 77017,
+      "customerId": 90017,
+      "name": "Residence 17",
+      "address": {
+        "street": "219 Pine Ct",
+        "city": "Chicago",
+        "state": "IL",
+        "zip": "60657",
+        "country": "USA"
+      },
+      "customFields": [
+        {
+          "name": "Permit jurisdiction",
+          "value": "chicago_il"
+        }
+      ]
+    },
+    {
+      "id": 77018,
+      "customerId": 90018,
+      "name": "Residence 18",
+      "address": {
+        "street": "226 Maple Ave",
+        "city": "Chicago",
+        "state": "IL",
+        "zip": "60614",
+        "country": "USA"
+      },
+      "customFields": [
+        {
+          "name": "Permit jurisdiction",
+          "value": "chicago_il"
+        }
+      ]
+    },
+    {
+      "id": 77019,
+      "customerId": 90019,
+      "name": "Residence 19",
+      "address": {
+        "street": "233 Oak St",
+        "city": "Charlotte",
+        "state": "NC",
+        "zip": "28205",
+        "country": "USA"
+      },
+      "customFields": [
+        {
+          "name": "Permit jurisdiction",
+          "value": "mecklenburg_nc"
+        }
+      ]
+    },
+    {
+      "id": 77020,
+      "customerId": 90020,
+      "name": "Residence 20",
+      "address": {
+        "street": "240 Cedar Ln",
+        "city": "Charlotte",
+        "state": "NC",
+        "zip": "28209",
+        "country": "USA"
+      },
+      "customFields": [
+        {
+          "name": "Permit jurisdiction",
+          "value": "mecklenburg_nc"
+        }
+      ]
+    },
+    {
+      "id": 77021,
+      "customerId": 90021,
+      "name": "Residence 21",
+      "address": {
+        "street": "247 Elm St",
+        "city": "Charlotte",
+        "state": "NC",
+        "zip": "28203",
+        "country": "USA"
+      },
+      "customFields": [
+        {
+          "name": "Permit jurisdiction",
+          "value": "mecklenburg_nc"
+        }
+      ]
+    },
+    {
+      "id": 77022,
+      "customerId": 90022,
+      "name": "Residence 22",
+      "address": {
+        "street": "254 Birch Rd",
+        "city": "Charlotte",
+        "state": "NC",
+        "zip": "28207",
+        "country": "USA"
+      },
+      "customFields": [
+        {
+          "name": "Permit jurisdiction",
+          "value": "mecklenburg_nc"
+        }
+      ]
+    },
+    {
+      "id": 77023,
+      "customerId": 90023,
+      "name": "Residence 23",
+      "address": {
+        "street": "261 Pine Ct",
+        "city": "Charlotte",
+        "state": "NC",
+        "zip": "28210",
+        "country": "USA"
+      },
+      "customFields": [
+        {
+          "name": "Permit jurisdiction",
+          "value": "mecklenburg_nc"
+        }
+      ]
+    },
+    {
+      "id": 77024,
+      "customerId": 90024,
+      "name": "Residence 24",
+      "address": {
+        "street": "268 Maple Ave",
+        "city": "Charlotte",
+        "state": "NC",
+        "zip": "28211",
+        "country": "USA"
+      },
+      "customFields": [
+        {
+          "name": "Permit jurisdiction",
+          "value": "mecklenburg_nc"
+        }
+      ]
+    },
+    {
+      "id": 77025,
+      "customerId": 90025,
+      "name": "Residence 25",
+      "address": {
+        "street": "275 Oak St",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97202",
+        "country": "USA"
+      },
+      "customFields": [
+        {
+          "name": "Permit jurisdiction",
+          "value": "portland_or"
+        }
+      ]
+    },
+    {
+      "id": 77026,
+      "customerId": 90026,
+      "name": "Residence 26",
+      "address": {
+        "street": "282 Cedar Ln",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97211",
+        "country": "USA"
+      },
+      "customFields": [
+        {
+          "name": "Permit jurisdiction",
+          "value": "portland_or"
+        }
+      ]
+    },
+    {
+      "id": 77027,
+      "customerId": 90027,
+      "name": "Residence 27",
+      "address": {
+        "street": "289 Elm St",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97206",
+        "country": "USA"
+      },
+      "customFields": [
+        {
+          "name": "Permit jurisdiction",
+          "value": "portland_or"
+        }
+      ]
+    },
+    {
+      "id": 77028,
+      "customerId": 90028,
+      "name": "Residence 28",
+      "address": {
+        "street": "296 Birch Rd",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97214",
+        "country": "USA"
+      },
+      "customFields": [
+        {
+          "name": "Permit jurisdiction",
+          "value": "portland_or"
+        }
+      ]
+    },
+    {
+      "id": 77029,
+      "customerId": 90029,
+      "name": "Residence 29",
+      "address": {
+        "street": "303 Pine Ct",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97212",
+        "country": "USA"
+      },
+      "customFields": [
+        {
+          "name": "Permit jurisdiction",
+          "value": "portland_or"
+        }
+      ]
+    },
+    {
+      "id": 77030,
+      "customerId": 90030,
+      "name": "Residence 30",
+      "address": {
+        "street": "310 Maple Ave",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97217",
+        "country": "USA"
+      },
+      "customFields": [
+        {
+          "name": "Permit jurisdiction",
+          "value": "portland_or"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,787 @@
+{
+  "page": 1,
+  "pageSize": 50,
+  "hasMore": false,
+  "data": [
+    {
+      "id": 55001,
+      "jobId": 41001,
+      "name": "Option 1",
+      "status": {
+        "value": 1,
+        "name": "Sold"
+      },
+      "soldOn": "2026-11-17T18:05:00Z",
+      "subtotal": 9800,
+      "items": [
+        {
+          "id": 410010,
+          "sku": {
+            "name": "HVAC-SYS-GAS-3T",
+            "type": "Service"
+          },
+          "description": "Replace existing gas furnace and 3 ton AC condenser and coil, like for like",
+          "qty": 1,
+          "total": 9800.0
+        }
+      ]
+    },
+    {
+      "id": 55002,
+      "jobId": 41002,
+      "name": "Option 1",
+      "status": {
+        "value": 1,
+        "name": "Sold"
+      },
+      "soldOn": "2026-11-17T18:05:00Z",
+      "subtotal": 12400,
+      "items": [
+        {
+          "id": 410020,
+          "sku": {
+            "name": "HVAC-HP-3T",
+            "type": "Service"
+          },
+          "description": "Replace existing 3 ton split heat pump and air handler, like for like",
+          "qty": 1,
+          "total": 12400.0
+        }
+      ]
+    },
+    {
+      "id": 55003,
+      "jobId": 41003,
+      "name": "Option 1",
+      "status": {
+        "value": 1,
+        "name": "Sold"
+      },
+      "soldOn": "2026-11-17T18:05:00Z",
+      "subtotal": 17500,
+      "items": [
+        {
+          "id": 410030,
+          "sku": {
+            "name": "HVAC-SYS-GAS-3T",
+            "type": "Service"
+          },
+          "description": "Replace existing gas furnace and 3 ton AC condenser and coil, like for like",
+          "qty": 1,
+          "total": 17500.0
+        }
+      ]
+    },
+    {
+      "id": 55004,
+      "jobId": 41004,
+      "name": "Option 1",
+      "status": {
+        "value": 1,
+        "name": "Sold"
+      },
+      "soldOn": "2026-11-17T18:05:00Z",
+      "subtotal": 5200,
+      "items": [
+        {
+          "id": 410040,
+          "sku": {
+            "name": "HVAC-MS-12K",
+            "type": "Service"
+          },
+          "description": "Install new 12,000 BTU ductless mini split heat pump, one indoor head, new outdoor unit on pad",
+          "qty": 1,
+          "total": 2600.0
+        },
+        {
+          "id": 410041,
+          "sku": {
+            "name": "ELEC-CIRC-240",
+            "type": "Service"
+          },
+          "description": "New 240V dedicated circuit and disconnect for outdoor unit",
+          "qty": 1,
+          "total": 2600.0
+        }
+      ]
+    },
+    {
+      "id": 55005,
+      "jobId": 41005,
+      "name": "Option 1",
+      "status": {
+        "value": 1,
+        "name": "Sold"
+      },
+      "soldOn": "2026-11-17T18:05:00Z",
+      "subtotal": 4100,
+      "items": [
+        {
+          "id": 410050,
+          "sku": {
+            "name": "HVAC-AC-COND-25T",
+            "type": "Service"
+          },
+          "description": "Replace existing 2.5 ton AC condenser only, reuse line set",
+          "qty": 1,
+          "total": 4100.0
+        }
+      ]
+    },
+    {
+      "id": 55006,
+      "jobId": 41006,
+      "name": "Option 1",
+      "status": {
+        "value": 1,
+        "name": "Sold"
+      },
+      "soldOn": "2026-11-17T18:05:00Z",
+      "subtotal": 11900,
+      "items": [
+        {
+          "id": 410060,
+          "sku": {
+            "name": "HVAC-SYS-GAS-3T",
+            "type": "Service"
+          },
+          "description": "Replace existing gas furnace and 3 ton AC condenser and coil, like for like",
+          "qty": 1,
+          "total": 5950.0
+        },
+        {
+          "id": 410061,
+          "sku": {
+            "name": "DUCT-EXT-2",
+            "type": "Service"
+          },
+          "description": "Extend supply ductwork to two new registers in finished basement room",
+          "qty": 1,
+          "total": 5950.0
+        }
+      ]
+    },
+    {
+      "id": 55007,
+      "jobId": 41007,
+      "name": "Option 1",
+      "status": {
+        "value": 1,
+        "name": "Sold"
+      },
+      "soldOn": "2026-11-17T18:05:00Z",
+      "subtotal": 10200,
+      "items": [
+        {
+          "id": 410070,
+          "sku": {
+            "name": "HVAC-SYS-GAS-3T",
+            "type": "Service"
+          },
+          "description": "Replace existing gas furnace and 3 ton AC condenser and coil, like for like",
+          "qty": 1,
+          "total": 10200.0
+        }
+      ]
+    },
+    {
+      "id": 55008,
+      "jobId": 41008,
+      "name": "Option 1",
+      "status": {
+        "value": 1,
+        "name": "Sold"
+      },
+      "soldOn": "2026-11-17T18:05:00Z",
+      "subtotal": 11800,
+      "items": [
+        {
+          "id": 410080,
+          "sku": {
+            "name": "HVAC-HP-3T",
+            "type": "Service"
+          },
+          "description": "Replace existing 3 ton split heat pump and air handler, like for like",
+          "qty": 1,
+          "total": 11800.0
+        }
+      ]
+    },
+    {
+      "id": 55009,
+      "jobId": 41009,
+      "name": "Option 1",
+      "status": {
+        "value": 1,
+        "name": "Sold"
+      },
+      "soldOn": "2026-11-17T18:05:00Z",
+      "subtotal": 5600,
+      "items": [
+        {
+          "id": 410090,
+          "sku": {
+            "name": "HVAC-MS-12K",
+            "type": "Service"
+          },
+          "description": "Install new 12,000 BTU ductless mini split heat pump, one indoor head, new outdoor unit on pad",
+          "qty": 1,
+          "total": 2800.0
+        },
+        {
+          "id": 410091,
+          "sku": {
+            "name": "ELEC-CIRC-240",
+            "type": "Service"
+          },
+          "description": "New 240V dedicated circuit and disconnect for outdoor unit",
+          "qty": 1,
+          "total": 2800.0
+        }
+      ]
+    },
+    {
+      "id": 55010,
+      "jobId": 41010,
+      "name": "Option 1",
+      "status": {
+        "value": 1,
+        "name": "Sold"
+      },
+      "soldOn": "2026-11-17T18:05:00Z",
+      "subtotal": 13900,
+      "items": [
+        {
+          "id": 410100,
+          "sku": {
+            "name": "HVAC-SYS-GAS-3T",
+            "type": "Service"
+          },
+          "description": "Replace existing gas furnace and 3 ton AC condenser and coil, like for like",
+          "qty": 1,
+          "total": 6950.0
+        },
+        {
+          "id": 410101,
+          "sku": {
+            "name": "DUCT-EXT-2",
+            "type": "Service"
+          },
+          "description": "Extend supply ductwork to two new registers in finished basement room",
+          "qty": 1,
+          "total": 6950.0
+        }
+      ]
+    },
+    {
+      "id": 55011,
+      "jobId": 41011,
+      "name": "Option 1",
+      "status": {
+        "value": 1,
+        "name": "Sold"
+      },
+      "soldOn": "2026-11-17T18:05:00Z",
+      "subtotal": 4300,
+      "items": [
+        {
+          "id": 410110,
+          "sku": {
+            "name": "HVAC-AC-COND-25T",
+            "type": "Service"
+          },
+          "description": "Replace existing 2.5 ton AC condenser only, reuse line set",
+          "qty": 1,
+          "total": 4300.0
+        }
+      ]
+    },
+    {
+      "id": 55012,
+      "jobId": 41012,
+      "name": "Option 1",
+      "status": {
+        "value": 1,
+        "name": "Sold"
+      },
+      "soldOn": "2026-11-17T18:05:00Z",
+      "subtotal": 9900,
+      "items": [
+        {
+          "id": 410120,
+          "sku": {
+            "name": "HVAC-SYS-GAS-3T",
+            "type": "Service"
+          },
+          "description": "Replace existing gas furnace and 3 ton AC condenser and coil, like for like",
+          "qty": 1,
+          "total": 9900.0
+        }
+      ]
+    },
+    {
+      "id": 55013,
+      "jobId": 41013,
+      "name": "Option 1",
+      "status": {
+        "value": 1,
+        "name": "Sold"
+      },
+      "soldOn": "2026-11-17T18:05:00Z",
+      "subtotal": 9600,
+      "items": [
+        {
+          "id": 410130,
+          "sku": {
+            "name": "HVAC-SYS-GAS-3T",
+            "type": "Service"
+          },
+          "description": "Replace existing gas furnace and 3 ton AC condenser and coil, like for like",
+          "qty": 1,
+          "total": 9600.0
+        }
+      ]
+    },
+    {
+      "id": 55014,
+      "jobId": 41014,
+      "name": "Option 1",
+      "status": {
+        "value": 1,
+        "name": "Sold"
+      },
+      "soldOn": "2026-11-17T18:05:00Z",
+      "subtotal": 12100,
+      "items": [
+        {
+          "id": 410140,
+          "sku": {
+            "name": "HVAC-HP-3T",
+            "type": "Service"
+          },
+          "description": "Replace existing 3 ton split heat pump and air handler, like for like",
+          "qty": 1,
+          "total": 12100.0
+        }
+      ]
+    },
+    {
+      "id": 55015,
+      "jobId": 41015,
+      "name": "Option 1",
+      "status": {
+        "value": 1,
+        "name": "Sold"
+      },
+      "soldOn": "2026-11-17T18:05:00Z",
+      "subtotal": 5900,
+      "items": [
+        {
+          "id": 410150,
+          "sku": {
+            "name": "HVAC-MS-12K",
+            "type": "Service"
+          },
+          "description": "Install new 12,000 BTU ductless mini split heat pump, one indoor head, new outdoor unit on pad",
+          "qty": 1,
+          "total": 2950.0
+        },
+        {
+          "id": 410151,
+          "sku": {
+            "name": "ELEC-CIRC-240",
+            "type": "Service"
+          },
+          "description": "New 240V dedicated circuit and disconnect for outdoor unit",
+          "qty": 1,
+          "total": 2950.0
+        }
+      ]
+    },
+    {
+      "id": 55016,
+      "jobId": 41016,
+      "name": "Option 1",
+      "status": {
+        "value": 1,
+        "name": "Sold"
+      },
+      "soldOn": "2026-11-17T18:05:00Z",
+      "subtotal": 13400,
+      "items": [
+        {
+          "id": 410160,
+          "sku": {
+            "name": "HVAC-SYS-GAS-3T",
+            "type": "Service"
+          },
+          "description": "Replace existing gas furnace and 3 ton AC condenser and coil, like for like",
+          "qty": 1,
+          "total": 6700.0
+        },
+        {
+          "id": 410161,
+          "sku": {
+            "name": "DUCT-EXT-2",
+            "type": "Service"
+          },
+          "description": "Extend supply ductwork to two new registers in finished basement room",
+          "qty": 1,
+          "total": 6700.0
+        }
+      ]
+    },
+    {
+      "id": 55017,
+      "jobId": 41017,
+      "name": "Option 1",
+      "status": {
+        "value": 1,
+        "name": "Sold"
+      },
+      "soldOn": "2026-11-17T18:05:00Z",
+      "subtotal": 8700,
+      "items": [
+        {
+          "id": 410170,
+          "sku": {
+            "name": "HVAC-AC-NEW-3T",
+            "type": "Service"
+          },
+          "description": "Add new 3 ton central AC condenser and evaporator coil to existing furnace (home has no AC today)",
+          "qty": 1,
+          "total": 8700.0
+        }
+      ]
+    },
+    {
+      "id": 55018,
+      "jobId": 41018,
+      "name": "Option 1",
+      "status": {
+        "value": 1,
+        "name": "Sold"
+      },
+      "soldOn": "2026-11-17T18:05:00Z",
+      "subtotal": 15800,
+      "items": [
+        {
+          "id": 410180,
+          "sku": {
+            "name": "HVAC-HP-CONV-3T",
+            "type": "Service"
+          },
+          "description": "Remove existing gas furnace and AC, replace with 3 ton heat pump and air handler (energy source change)",
+          "qty": 1,
+          "total": 15800.0
+        }
+      ]
+    },
+    {
+      "id": 55019,
+      "jobId": 41019,
+      "name": "Option 1",
+      "status": {
+        "value": 1,
+        "name": "Sold"
+      },
+      "soldOn": "2026-11-17T18:05:00Z",
+      "subtotal": 9400,
+      "items": [
+        {
+          "id": 410190,
+          "sku": {
+            "name": "HVAC-SYS-GAS-3T",
+            "type": "Service"
+          },
+          "description": "Replace existing gas furnace and 3 ton AC condenser and coil, like for like",
+          "qty": 1,
+          "total": 9400.0
+        }
+      ]
+    },
+    {
+      "id": 55020,
+      "jobId": 41020,
+      "name": "Option 1",
+      "status": {
+        "value": 1,
+        "name": "Sold"
+      },
+      "soldOn": "2026-11-17T18:05:00Z",
+      "subtotal": 11600,
+      "items": [
+        {
+          "id": 410200,
+          "sku": {
+            "name": "HVAC-HP-3T",
+            "type": "Service"
+          },
+          "description": "Replace existing 3 ton split heat pump and air handler, like for like",
+          "qty": 1,
+          "total": 11600.0
+        }
+      ]
+    },
+    {
+      "id": 55021,
+      "jobId": 41021,
+      "name": "Option 1",
+      "status": {
+        "value": 1,
+        "name": "Sold"
+      },
+      "soldOn": "2026-11-17T18:05:00Z",
+      "subtotal": 5400,
+      "items": [
+        {
+          "id": 410210,
+          "sku": {
+            "name": "HVAC-MS-12K",
+            "type": "Service"
+          },
+          "description": "Install new 12,000 BTU ductless mini split heat pump, one indoor head, new outdoor unit on pad",
+          "qty": 1,
+          "total": 2700.0
+        },
+        {
+          "id": 410211,
+          "sku": {
+            "name": "ELEC-CIRC-240",
+            "type": "Service"
+          },
+          "description": "New 240V dedicated circuit and disconnect for outdoor unit",
+          "qty": 1,
+          "total": 2700.0
+        }
+      ]
+    },
+    {
+      "id": 55022,
+      "jobId": 41022,
+      "name": "Option 1",
+      "status": {
+        "value": 1,
+        "name": "Sold"
+      },
+      "soldOn": "2026-11-17T18:05:00Z",
+      "subtotal": 3900,
+      "items": [
+        {
+          "id": 410220,
+          "sku": {
+            "name": "HVAC-AC-COND-25T",
+            "type": "Service"
+          },
+          "description": "Replace existing 2.5 ton AC condenser only, reuse line set",
+          "qty": 1,
+          "total": 3900.0
+        }
+      ]
+    },
+    {
+      "id": 55023,
+      "jobId": 41023,
+      "name": "Option 1",
+      "status": {
+        "value": 1,
+        "name": "Sold"
+      },
+      "soldOn": "2026-11-17T18:05:00Z",
+      "subtotal": 12800,
+      "items": [
+        {
+          "id": 410230,
+          "sku": {
+            "name": "HVAC-SYS-GAS-3T",
+            "type": "Service"
+          },
+          "description": "Replace existing gas furnace and 3 ton AC condenser and coil, like for like",
+          "qty": 1,
+          "total": 6400.0
+        },
+        {
+          "id": 410231,
+          "sku": {
+            "name": "DUCT-EXT-2",
+            "type": "Service"
+          },
+          "description": "Extend supply ductwork to two new registers in finished basement room",
+          "qty": 1,
+          "total": 6400.0
+        }
+      ]
+    },
+    {
+      "id": 55024,
+      "jobId": 41024,
+      "name": "Option 1",
+      "status": {
+        "value": 1,
+        "name": "Sold"
+      },
+      "soldOn": "2026-11-17T18:05:00Z",
+      "subtotal": 5100,
+      "items": [
+        {
+          "id": 410240,
+          "sku": {
+            "name": "HVAC-FURN-80K",
+            "type": "Service"
+          },
+          "description": "Replace existing 80,000 BTU gas furnace, like for like",
+          "qty": 1,
+          "total": 5100.0
+        }
+      ]
+    },
+    {
+      "id": 55025,
+      "jobId": 41025,
+      "name": "Option 1",
+      "status": {
+        "value": 1,
+        "name": "Sold"
+      },
+      "soldOn": "2026-11-17T18:05:00Z",
+      "subtotal": 6200,
+      "items": [
+        {
+          "id": 410250,
+          "sku": {
+            "name": "HVAC-FURN-80K",
+            "type": "Service"
+          },
+          "description": "Replace existing 80,000 BTU gas furnace, like for like",
+          "qty": 1,
+          "total": 6200.0
+        }
+      ]
+    },
+    {
+      "id": 55026,
+      "jobId": 41026,
+      "name": "Option 1",
+      "status": {
+        "value": 1,
+        "name": "Sold"
+      },
+      "soldOn": "2026-11-17T18:05:00Z",
+      "subtotal": 4400,
+      "items": [
+        {
+          "id": 410260,
+          "sku": {
+            "name": "HVAC-AC-COND-25T",
+            "type": "Service"
+          },
+          "description": "Replace existing 2.5 ton AC condenser only, reuse line set",
+          "qty": 1,
+          "total": 4400.0
+        }
+      ]
+    },
+    {
+      "id": 55027,
+      "jobId": 41027,
+      "name": "Option 1",
+      "status": {
+        "value": 1,
+        "name": "Sold"
+      },
+      "soldOn": "2026-11-17T18:05:00Z",
+      "subtotal": 5700,
+      "items": [
+        {
+          "id": 410270,
+          "sku": {
+            "name": "HVAC-MS-12K",
+            "type": "Service"
+          },
+          "description": "Install new 12,000 BTU ductless mini split heat pump, one indoor head, new outdoor unit on pad",
+          "qty": 1,
+          "total": 2850.0
+        },
+        {
+          "id": 410271,
+          "sku": {
+            "name": "ELEC-CIRC-240",
+            "type": "Service"
+          },
+          "description": "New 240V dedicated circuit and disconnect for outdoor unit",
+          "qty": 1,
+          "total": 2850.0
+        }
+      ]
+    },
+    {
+      "id": 55028,
+      "jobId": 41028,
+      "name": "Option 1",
+      "status": {
+        "value": 1,
+        "name": "Sold"
+      },
+      "soldOn": "2026-11-17T18:05:00Z",
+      "subtotal": 14900,
+      "items": [
+        {
+          "id": 410280,
+          "sku": {
+            "name": "HVAC-HP-NEW-3T",
+            "type": "Service"
+          },
+          "description": "Install new 3 ton heat pump and air handler in home heated only by baseboard today",
+          "qty": 1,
+          "total": 14900.0
+        }
+      ]
+    },
+    {
+      "id": 55029,
+      "jobId": 41029,
+      "name": "Option 1",
+      "status": {
+        "value": 1,
+        "name": "Sold"
+      },
+      "soldOn": "2026-11-17T18:05:00Z",
+      "subtotal": 8300,
+      "items": [
+        {
+          "id": 410290,
+          "sku": {
+            "name": "HVAC-AC-NEW-3T",
+            "type": "Service"
+          },
+          "description": "Add new 3 ton central AC condenser and evaporator coil to existing furnace (home has no AC today)",
+          "qty": 1,
+          "total": 8300.0
+        }
+      ]
+    },
+    {
+      "id": 55030,
+      "jobId": 41030,
+      "name": "Option 1",
+      "status": {
+        "value": 1,
+        "name": "Sold"
+      },
+      "soldOn": "2026-11-17T18:05:00Z",
+      "subtotal": 10400,
+      "items": [
+        {
+          "id": 410300,
+          "sku": {
+            "name": "HVAC-SYS-GAS-3T",
+            "type": "Service"
+          },
+          "description": "Replace existing gas furnace and 3 ton AC condenser and coil, like for like",
+          "qty": 1,
+          "total": 10400.0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "name": "City of Orlando, FL",
+  "sources": [
+    {
+      "id": "orl_mech_form",
+      "title": "Mechanical Permit Application (PDF)",
+      "url": "https://www.orlando.gov/files/sharedassets/public/departments/edv/permitting-services-division/bld/mechanical-permit-form-3.2023.pdf"
+    },
+    {
+      "id": "orl_residential",
+      "title": "Residential Permitting Requirements",
+      "url": "https://www.orlando.gov/Building-Development/Permits-Inspections/Get-a-Permit/Permitting-Checklists/Residential-Permitting-Requirements"
+    }
+  ],
+  "permit_types": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical permit"
+    },
+    {
+      "id": "electrical",
+      "label": "Electrical permit"
+    }
+  ],
+  "routes": [
+    {
+      "id": "mechanical_permit_application",
+      "label": "Mechanical Permit Application, emailed for digital review"
+    }
+  ],
+  "documents": [
+    {
+      "id": "mech_application",
+      "label": "Mechanical Permit Application form"
+    },
+    {
+      "id": "equipment_efficiency_tons",
+      "label": "Efficiency rating (SEER, EER, HSPF or COP) and total tons on the form"
+    },
+    {
+      "id": "license_insurance",
+      "label": "Current license and insurance registered with Permitting Services"
+    },
+    {
+      "id": "owner_notarized_signature",
+      "label": "Notarized owner signature (work not part of an issued building permit)"
+    },
+    {
+      "id": "notice_of_commencement",
+      "label": "Recorded Notice of Commencement"
+    }
+  ]
+}
