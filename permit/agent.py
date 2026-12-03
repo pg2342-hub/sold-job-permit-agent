@@ -26,7 +26,9 @@ Decide, from the city's own published pages below and nothing else:
 
 Read cost thresholds, new versus replacement equipment, duct or gas changes, and occupancy carefully;
 they change the packet. If the pages make the job ineligible for a route, say so with the route id
-that fits. Quotes must be exact substrings of the source text, at least a full clause long.
+that fits. Quotes must be exact substrings of the source text, at least a full clause long and never
+shorter than 12 characters. A bare list item such as a two-word bullet is too short to verify: quote the
+sentence or heading that introduces the list instead, or a longer item.
 You never submit anything. An ops coordinator approves the packet first, then a permit expediting
 service files it with the city on the contractor's behalf."""
 

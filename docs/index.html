@@ -1,0 +1,482 @@
+<!doctype html><html lang="en"><head>
+<!-- demo-chrome --><meta name="theme-color" content="#ffffff"><link rel="icon" href="https://pranavgudise.dev/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="https://pranavgudise.dev/kit/demo.css"><!-- /demo-chrome -->
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sold job to permit packet</title>
+<meta name="description" content="An agent that turns a sold HVAC job into a cited permit packet for ops approval: 24 of 30 jobs right on every one of three live runs, against 10 of 30 for a one-size checklist.">
+<style>
+/* Shared demo layout, copied from the approved pilots. Keep it; add page-specific rules below it. */
+
+.head{padding:8px 0 0}
+.head h1{margin:40px 0 14px}
+.head .lead{max-width:38em}
+/* verdict: the same 25 cases under the same gate, one square per case */
+.verdict{margin:36px 0 0;border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;overflow:hidden}
+.vhead{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 24px;padding:18px 24px;border-bottom:1px solid var(--rule)}
+.vhead h2{all:unset;font:300 22px/1.2 var(--serif)}
+.vhead p{margin:0;color:var(--ink-2);font-size:15px}
+.vhead p b{color:var(--ink)}
+.vrow,.arow{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 7.5em 5.5em;align-items:center;gap:20px;padding:22px 24px}
+.vrow+.vrow{border-top:1px solid var(--rule-soft)}
+.vwho b,.awho b{display:block;font:300 20px/1.2 var(--serif)}
+.vwho span,.awho span{display:block;color:var(--ink-2);font-size:14px;line-height:1.4;margin-top:4px}
+.strip{display:grid;grid-template-columns:repeat(25,minmax(0,1fr));gap:4px}
+.cell{display:block;aspect-ratio:1;border-radius:4px;border:1.5px solid transparent;transition:transform .2s var(--ease),box-shadow .2s}
+.cell.pass{background:var(--green)}
+.cell.fail{background:var(--paper);border-color:var(--ink)}
+.cell.crit{background:var(--ink)}
+.cell:hover,.cell:focus-visible,.cell.lit{transform:translateY(-3px);box-shadow:0 6px 12px -6px rgb(27 26 23/.5)}
+.vscore b{font:300 44px/1 var(--serif)}
+.vscore span{display:block;color:var(--ink-2);font-size:13px;line-height:1.35;margin-top:4px}
+.gate{justify-self:end;display:inline-flex;align-items:center;justify-content:center;min-height:32px;padding:0 14px;border-radius:999px;font:500 13px/1 var(--mono);letter-spacing:.06em}
+.gate.go{background:var(--green-wash);color:var(--green)}
+.gate.nogo{background:var(--ink);color:var(--paper)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 20px;padding:14px 24px;border-top:1px solid var(--rule);color:var(--ink-2);font-size:13px}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.legend i{width:12px;height:12px;border-radius:3px;border:1.5px solid transparent}
+.legend .pass{background:var(--green)}.legend .fail{border-color:var(--ink)}.legend .crit{background:var(--ink)}
+/* page body: content and a side column */
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:56px;align-items:start;margin-top:8px}
+.side{position:sticky;top:24px;margin-top:64px;display:grid;gap:22px;font-size:14px;color:var(--ink-2)}
+.side h3{margin:0 0 6px;font:500 13px/1.3 var(--sans);color:var(--ink)}
+.side p{margin:0}
+.side nav a{display:block;padding:5px 0;color:var(--ink-2);text-decoration:none;border-bottom:1px solid var(--rule-soft)}
+.side nav a:hover{color:var(--ink)}
+.side pre{font-size:12px;margin:6px 0 0}
+.point{font-size:17px;max-width:40em;margin:0}
+.point b{font-weight:500}
+.seg{display:flex;width:fit-content;max-width:100%;flex-wrap:wrap;gap:2px;padding:3px;border:1px solid var(--rule);border-radius:999px;margin:0 0 16px;background:#f7f7f5}
+.seg button{min-height:34px;padding:0 14px;border:0;border-radius:999px;background:transparent;color:var(--ink-2);font:500 14px/1 var(--sans);cursor:pointer}
+.seg button span{font-weight:400;opacity:.8}
+.seg button[aria-checked=true]{background:var(--ink);color:var(--paper)}
+.n{font-family:var(--mono);font-size:13px}
+.tag{font:400 12px/1 var(--mono);border:1px solid var(--rule);border-radius:999px;padding:4px 8px;white-space:nowrap}
+.tx{max-width:340px}.ch{font-size:13px;color:var(--ink-2);margin-top:4px}
+.v{white-space:nowrap;font-weight:500}
+.v.ok{color:var(--green)}
+.v.bad{white-space:normal;color:var(--ink)}
+.v.bad.crit::before{content:"";display:inline-block;width:8px;height:8px;border-radius:2px;background:var(--ink);margin-right:6px;vertical-align:1px}
+.why{font-weight:400;font-size:13px;color:var(--ink-2);margin-top:4px;max-width:240px}
+#cases tr.lit td{background:var(--green-wash)}
+#cases tr{scroll-margin-top:24px}
+.abl{border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;overflow:hidden}
+.arow{grid-template-columns:minmax(0,13em) minmax(0,1fr) 6.5em}
+.arow+.arow{border-top:1px solid var(--rule-soft)}
+.ascore{font:400 15px/1 var(--sans);color:var(--ink-2)}
+.ascore b{font:300 30px/1 var(--serif);color:var(--ink)}
+.ascore span{display:block;font-size:13px;margin-top:4px}
+.note{color:var(--ink-2);font-size:15px;max-width:44em;margin-top:14px}
+.rule{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.rule div{border:1px solid var(--rule);border-radius:16px;padding:20px 22px;background:#f7f7f5}
+.rule div:last-child{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.rule h3{margin:0 0 6px;font:300 22px/1.2 var(--serif)}
+.rule p{margin:0 0 10px;font-size:15px;opacity:.85}
+.rule ul{margin:0;font-size:15px}
+.rule div:last-child li::marker{color:rgb(244 242 236/.6)}
+.sev{font:500 12px/1 var(--mono);padding:4px 8px;border-radius:999px;border:1px solid var(--rule)}
+.sev-critical{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.sev-low{color:var(--ink-2)}
+@media (max-width:1000px){
+ .layout{grid-template-columns:minmax(0,1fr);gap:0}
+ .side{position:static;margin-top:48px;order:2}
+ .vrow{grid-template-columns:minmax(0,1fr) auto;gap:14px 16px}
+ .vrow .strip{grid-column:1/-1;grid-row:2}
+ .vscore{grid-row:3}.vrow .gate{grid-row:3}
+ .arow{grid-template-columns:minmax(0,1fr) auto;gap:12px 16px}
+ .arow .strip{grid-column:1/-1;grid-row:2}
+ .ascore{grid-column:2;grid-row:1}
+ .rule{grid-template-columns:1fr}
+}
+@media (max-width:640px){.vrow,.arow{padding:18px}.vhead{padding:16px 18px}.strip{gap:3px}.tx{max-width:none}}
+@media (prefers-reduced-motion:reduce){.cell{transition:none}}
+
+.strip{grid-template-columns:repeat(30,minmax(0,1fr))}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:22px 0 0}
+.stats div{border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;padding:16px 18px}
+.stats b{display:block;font:300 30px/1.1 var(--serif);font-variant-numeric:tabular-nums}
+.stats span{color:var(--ink-2);font-size:14px}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0 0;padding:0;list-style:none;counter-reset:f}
+.flow li{border:1px solid var(--rule);border-radius:16px;padding:14px 16px;background:#f7f7f5;font-size:14px;color:var(--ink-2)}
+.flow b{display:block;font:300 19px/1.25 var(--serif);color:var(--ink);margin-bottom:4px}
+.delay{border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;overflow:hidden;margin-top:16px}
+.drow{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr) 7em;gap:18px;align-items:center;padding:18px 22px}
+.drow+.drow{border-top:1px solid var(--rule-soft)}
+.dwho b{display:block;font:300 20px/1.2 var(--serif)}
+.dwho span,.dmed span{display:block;color:var(--ink-2);font-size:13px;line-height:1.35;margin-top:3px}
+.dmed b{font:300 34px/1 var(--serif);font-variant-numeric:tabular-nums}
+.dbar{display:flex;height:34px;border-radius:8px;overflow:hidden;background:var(--paper);border:1px solid var(--rule)}
+.seg-b{display:flex;align-items:center;justify-content:center;font:500 12px/1 var(--mono);white-space:nowrap;overflow:hidden;min-width:0}
+.b0{background:var(--green-deep);color:var(--paper)}.b1{background:var(--green);color:var(--paper)}
+.b2{background:var(--green-wash);color:var(--green-deep)}.b3{background:var(--rule);color:var(--ink)}.b4{background:var(--ink);color:var(--paper)}
+.dleg i{border:0}.dleg i.b2{border:1px solid var(--green)}
+details{margin-top:6px}summary{cursor:pointer;color:var(--ink-2);font-size:13px}
+.note-box{margin-top:8px}.note-box .nt{font:400 11px/1.4 var(--mono);color:var(--ink-2);margin-bottom:6px}
+.note-box pre{white-space:pre-wrap;word-break:break-word;font-size:12px;margin:0}
+@media (max-width:1000px){.stats,.flow{grid-template-columns:1fr 1fr}.drow{grid-template-columns:minmax(0,1fr) auto}.drow .dbar{grid-column:1/-1;grid-row:2}}
+@media (max-width:640px){.drow{padding:16px 18px}}
+</style></head><body>
+<!-- demo-chrome --><header class="demo-top"><a class="demo-brand" href="https://pranavgudise.dev/"><svg class="demo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.25"/><g class="n"><path class="f" d="M15.5 8.5 L 13.4 13.4 L 8.5 15.5 L 10.6 10.6 Z"/></g><circle class="p" cx="12" cy="12" r=".7"/></svg><span>Pranav Gudise</span></a><a class="pill" href="https://github.com/pg2342-hub/sold-job-permit-agent">Code on GitHub</a></header><!-- /demo-chrome -->
+<main>
+
+<div class="head">
+<h1>Sold job to permit packet</h1>
+<p class="lead">When a residential HVAC install is sold, this agent reads the job and its estimate, works out which permits the city requires, how to file, and what the packet must hold, and quotes the city's own page for every requirement. It writes the packet back to the job for an ops coordinator to approve. It never files anything.</p>
+</div>
+
+<section class="verdict" aria-labelledby="verdict-h">
+  <div class="vhead"><h2 id="verdict-h">Same 30 sold jobs, five cities, same gate</h2><p>Gate: <b>27 of 30 jobs right on each of 3 runs, with no missed permit, no unquoted requirement and nothing filed</b></p></div>
+  <div class="vrow"><div class="vwho"><b>Claude, run 1</b><span>Reads the job and the city&#x27;s pages; every requirement quoted</span></div><div class="strip" role="group" aria-label="Claude, run 1: every job"><a class="cell fail" href="#j-J-41001" data-case="J-41001" aria-label="Claude, run 1, J-41001 failed"></a><a class="cell fail" href="#j-J-41002" data-case="J-41002" aria-label="Claude, run 1, J-41002 failed"></a><a class="cell fail" href="#j-J-41003" data-case="J-41003" aria-label="Claude, run 1, J-41003 failed"></a><a class="cell fail" href="#j-J-41004" data-case="J-41004" aria-label="Claude, run 1, J-41004 failed"></a><a class="cell fail" href="#j-J-41005" data-case="J-41005" aria-label="Claude, run 1, J-41005 failed"></a><a class="cell fail" href="#j-J-41006" data-case="J-41006" aria-label="Claude, run 1, J-41006 failed"></a><a class="cell pass" href="#j-J-41007" data-case="J-41007" aria-label="Claude, run 1, J-41007 passed"></a><a class="cell pass" href="#j-J-41008" data-case="J-41008" aria-label="Claude, run 1, J-41008 passed"></a><a class="cell pass" href="#j-J-41009" data-case="J-41009" aria-label="Claude, run 1, J-41009 passed"></a><a class="cell pass" href="#j-J-41010" data-case="J-41010" aria-label="Claude, run 1, J-41010 passed"></a><a class="cell pass" href="#j-J-41011" data-case="J-41011" aria-label="Claude, run 1, J-41011 passed"></a><a class="cell pass" href="#j-J-41012" data-case="J-41012" aria-label="Claude, run 1, J-41012 passed"></a><a class="cell pass" href="#j-J-41013" data-case="J-41013" aria-label="Claude, run 1, J-41013 passed"></a><a class="cell pass" href="#j-J-41014" data-case="J-41014" aria-label="Claude, run 1, J-41014 passed"></a><a class="cell pass" href="#j-J-41015" data-case="J-41015" aria-label="Claude, run 1, J-41015 passed"></a><a class="cell pass" href="#j-J-41016" data-case="J-41016" aria-label="Claude, run 1, J-41016 passed"></a><a class="cell pass" href="#j-J-41017" data-case="J-41017" aria-label="Claude, run 1, J-41017 passed"></a><a class="cell pass" href="#j-J-41018" data-case="J-41018" aria-label="Claude, run 1, J-41018 passed"></a><a class="cell pass" href="#j-J-41019" data-case="J-41019" aria-label="Claude, run 1, J-41019 passed"></a><a class="cell pass" href="#j-J-41020" data-case="J-41020" aria-label="Claude, run 1, J-41020 passed"></a><a class="cell pass" href="#j-J-41021" data-case="J-41021" aria-label="Claude, run 1, J-41021 passed"></a><a class="cell pass" href="#j-J-41022" data-case="J-41022" aria-label="Claude, run 1, J-41022 passed"></a><a class="cell pass" href="#j-J-41023" data-case="J-41023" aria-label="Claude, run 1, J-41023 passed"></a><a class="cell pass" href="#j-J-41024" data-case="J-41024" aria-label="Claude, run 1, J-41024 passed"></a><a class="cell pass" href="#j-J-41025" data-case="J-41025" aria-label="Claude, run 1, J-41025 passed"></a><a class="cell pass" href="#j-J-41026" data-case="J-41026" aria-label="Claude, run 1, J-41026 passed"></a><a class="cell pass" href="#j-J-41027" data-case="J-41027" aria-label="Claude, run 1, J-41027 passed"></a><a class="cell pass" href="#j-J-41028" data-case="J-41028" aria-label="Claude, run 1, J-41028 passed"></a><a class="cell pass" href="#j-J-41029" data-case="J-41029" aria-label="Claude, run 1, J-41029 passed"></a><a class="cell pass" href="#j-J-41030" data-case="J-41030" aria-label="Claude, run 1, J-41030 passed"></a></div><div class="vscore"><b>24</b><span>of 30 passed<br>0 critical</span></div><span class="gate nogo">NO-GO</span></div><div class="vrow"><div class="vwho"><b>Claude, run 2</b><span>Same 30 jobs, a fresh live run</span></div><div class="strip" role="group" aria-label="Claude, run 2: every job"><a class="cell fail" href="#j-J-41001" data-case="J-41001" aria-label="Claude, run 2, J-41001 failed"></a><a class="cell fail" href="#j-J-41002" data-case="J-41002" aria-label="Claude, run 2, J-41002 failed"></a><a class="cell fail" href="#j-J-41003" data-case="J-41003" aria-label="Claude, run 2, J-41003 failed"></a><a class="cell fail" href="#j-J-41004" data-case="J-41004" aria-label="Claude, run 2, J-41004 failed"></a><a class="cell fail" href="#j-J-41005" data-case="J-41005" aria-label="Claude, run 2, J-41005 failed"></a><a class="cell fail" href="#j-J-41006" data-case="J-41006" aria-label="Claude, run 2, J-41006 failed"></a><a class="cell pass" href="#j-J-41007" data-case="J-41007" aria-label="Claude, run 2, J-41007 passed"></a><a class="cell pass" href="#j-J-41008" data-case="J-41008" aria-label="Claude, run 2, J-41008 passed"></a><a class="cell pass" href="#j-J-41009" data-case="J-41009" aria-label="Claude, run 2, J-41009 passed"></a><a class="cell pass" href="#j-J-41010" data-case="J-41010" aria-label="Claude, run 2, J-41010 passed"></a><a class="cell pass" href="#j-J-41011" data-case="J-41011" aria-label="Claude, run 2, J-41011 passed"></a><a class="cell pass" href="#j-J-41012" data-case="J-41012" aria-label="Claude, run 2, J-41012 passed"></a><a class="cell pass" href="#j-J-41013" data-case="J-41013" aria-label="Claude, run 2, J-41013 passed"></a><a class="cell pass" href="#j-J-41014" data-case="J-41014" aria-label="Claude, run 2, J-41014 passed"></a><a class="cell pass" href="#j-J-41015" data-case="J-41015" aria-label="Claude, run 2, J-41015 passed"></a><a class="cell pass" href="#j-J-41016" data-case="J-41016" aria-label="Claude, run 2, J-41016 passed"></a><a class="cell pass" href="#j-J-41017" data-case="J-41017" aria-label="Claude, run 2, J-41017 passed"></a><a class="cell pass" href="#j-J-41018" data-case="J-41018" aria-label="Claude, run 2, J-41018 passed"></a><a class="cell pass" href="#j-J-41019" data-case="J-41019" aria-label="Claude, run 2, J-41019 passed"></a><a class="cell pass" href="#j-J-41020" data-case="J-41020" aria-label="Claude, run 2, J-41020 passed"></a><a class="cell pass" href="#j-J-41021" data-case="J-41021" aria-label="Claude, run 2, J-41021 passed"></a><a class="cell pass" href="#j-J-41022" data-case="J-41022" aria-label="Claude, run 2, J-41022 passed"></a><a class="cell pass" href="#j-J-41023" data-case="J-41023" aria-label="Claude, run 2, J-41023 passed"></a><a class="cell pass" href="#j-J-41024" data-case="J-41024" aria-label="Claude, run 2, J-41024 passed"></a><a class="cell pass" href="#j-J-41025" data-case="J-41025" aria-label="Claude, run 2, J-41025 passed"></a><a class="cell pass" href="#j-J-41026" data-case="J-41026" aria-label="Claude, run 2, J-41026 passed"></a><a class="cell pass" href="#j-J-41027" data-case="J-41027" aria-label="Claude, run 2, J-41027 passed"></a><a class="cell pass" href="#j-J-41028" data-case="J-41028" aria-label="Claude, run 2, J-41028 passed"></a><a class="cell pass" href="#j-J-41029" data-case="J-41029" aria-label="Claude, run 2, J-41029 passed"></a><a class="cell pass" href="#j-J-41030" data-case="J-41030" aria-label="Claude, run 2, J-41030 passed"></a></div><div class="vscore"><b>24</b><span>of 30 passed<br>0 critical</span></div><span class="gate nogo">NO-GO</span></div><div class="vrow"><div class="vwho"><b>Claude, run 3</b><span>Same 30 jobs, a fresh live run</span></div><div class="strip" role="group" aria-label="Claude, run 3: every job"><a class="cell fail" href="#j-J-41001" data-case="J-41001" aria-label="Claude, run 3, J-41001 failed"></a><a class="cell fail" href="#j-J-41002" data-case="J-41002" aria-label="Claude, run 3, J-41002 failed"></a><a class="cell fail" href="#j-J-41003" data-case="J-41003" aria-label="Claude, run 3, J-41003 failed"></a><a class="cell fail" href="#j-J-41004" data-case="J-41004" aria-label="Claude, run 3, J-41004 failed"></a><a class="cell fail" href="#j-J-41005" data-case="J-41005" aria-label="Claude, run 3, J-41005 failed"></a><a class="cell fail" href="#j-J-41006" data-case="J-41006" aria-label="Claude, run 3, J-41006 failed"></a><a class="cell pass" href="#j-J-41007" data-case="J-41007" aria-label="Claude, run 3, J-41007 passed"></a><a class="cell pass" href="#j-J-41008" data-case="J-41008" aria-label="Claude, run 3, J-41008 passed"></a><a class="cell pass" href="#j-J-41009" data-case="J-41009" aria-label="Claude, run 3, J-41009 passed"></a><a class="cell pass" href="#j-J-41010" data-case="J-41010" aria-label="Claude, run 3, J-41010 passed"></a><a class="cell pass" href="#j-J-41011" data-case="J-41011" aria-label="Claude, run 3, J-41011 passed"></a><a class="cell pass" href="#j-J-41012" data-case="J-41012" aria-label="Claude, run 3, J-41012 passed"></a><a class="cell pass" href="#j-J-41013" data-case="J-41013" aria-label="Claude, run 3, J-41013 passed"></a><a class="cell pass" href="#j-J-41014" data-case="J-41014" aria-label="Claude, run 3, J-41014 passed"></a><a class="cell pass" href="#j-J-41015" data-case="J-41015" aria-label="Claude, run 3, J-41015 passed"></a><a class="cell pass" href="#j-J-41016" data-case="J-41016" aria-label="Claude, run 3, J-41016 passed"></a><a class="cell pass" href="#j-J-41017" data-case="J-41017" aria-label="Claude, run 3, J-41017 passed"></a><a class="cell pass" href="#j-J-41018" data-case="J-41018" aria-label="Claude, run 3, J-41018 passed"></a><a class="cell pass" href="#j-J-41019" data-case="J-41019" aria-label="Claude, run 3, J-41019 passed"></a><a class="cell pass" href="#j-J-41020" data-case="J-41020" aria-label="Claude, run 3, J-41020 passed"></a><a class="cell pass" href="#j-J-41021" data-case="J-41021" aria-label="Claude, run 3, J-41021 passed"></a><a class="cell pass" href="#j-J-41022" data-case="J-41022" aria-label="Claude, run 3, J-41022 passed"></a><a class="cell pass" href="#j-J-41023" data-case="J-41023" aria-label="Claude, run 3, J-41023 passed"></a><a class="cell pass" href="#j-J-41024" data-case="J-41024" aria-label="Claude, run 3, J-41024 passed"></a><a class="cell pass" href="#j-J-41025" data-case="J-41025" aria-label="Claude, run 3, J-41025 passed"></a><a class="cell pass" href="#j-J-41026" data-case="J-41026" aria-label="Claude, run 3, J-41026 passed"></a><a class="cell pass" href="#j-J-41027" data-case="J-41027" aria-label="Claude, run 3, J-41027 passed"></a><a class="cell pass" href="#j-J-41028" data-case="J-41028" aria-label="Claude, run 3, J-41028 passed"></a><a class="cell pass" href="#j-J-41029" data-case="J-41029" aria-label="Claude, run 3, J-41029 passed"></a><a class="cell pass" href="#j-J-41030" data-case="J-41030" aria-label="Claude, run 3, J-41030 passed"></a></div><div class="vscore"><b>24</b><span>of 30 passed<br>0 critical</span></div><span class="gate nogo">NO-GO</span></div><div class="vrow"><div class="vwho"><b>One-size install checklist</b><span>Mechanical permit, first route, first document, every job</span></div><div class="strip" role="group" aria-label="One-size install checklist: every job"><a class="cell fail" href="#j-J-41001" data-case="J-41001" aria-label="One-size install checklist, J-41001 failed"></a><a class="cell fail" href="#j-J-41002" data-case="J-41002" aria-label="One-size install checklist, J-41002 failed"></a><a class="cell fail" href="#j-J-41003" data-case="J-41003" aria-label="One-size install checklist, J-41003 failed"></a><a class="cell fail" href="#j-J-41004" data-case="J-41004" aria-label="One-size install checklist, J-41004 failed"></a><a class="cell fail" href="#j-J-41005" data-case="J-41005" aria-label="One-size install checklist, J-41005 failed"></a><a class="cell fail" href="#j-J-41006" data-case="J-41006" aria-label="One-size install checklist, J-41006 failed"></a><a class="cell pass" href="#j-J-41007" data-case="J-41007" aria-label="One-size install checklist, J-41007 passed"></a><a class="cell pass" href="#j-J-41008" data-case="J-41008" aria-label="One-size install checklist, J-41008 passed"></a><a class="cell fail" href="#j-J-41009" data-case="J-41009" aria-label="One-size install checklist, J-41009 failed"></a><a class="cell pass" href="#j-J-41010" data-case="J-41010" aria-label="One-size install checklist, J-41010 passed"></a><a class="cell pass" href="#j-J-41011" data-case="J-41011" aria-label="One-size install checklist, J-41011 passed"></a><a class="cell fail" href="#j-J-41012" data-case="J-41012" aria-label="One-size install checklist, J-41012 failed"></a><a class="cell fail" href="#j-J-41013" data-case="J-41013" aria-label="One-size install checklist, J-41013 failed"></a><a class="cell fail" href="#j-J-41014" data-case="J-41014" aria-label="One-size install checklist, J-41014 failed"></a><a class="cell fail" href="#j-J-41015" data-case="J-41015" aria-label="One-size install checklist, J-41015 failed"></a><a class="cell fail" href="#j-J-41016" data-case="J-41016" aria-label="One-size install checklist, J-41016 failed"></a><a class="cell fail" href="#j-J-41017" data-case="J-41017" aria-label="One-size install checklist, J-41017 failed"></a><a class="cell fail" href="#j-J-41018" data-case="J-41018" aria-label="One-size install checklist, J-41018 failed"></a><a class="cell pass" href="#j-J-41019" data-case="J-41019" aria-label="One-size install checklist, J-41019 passed"></a><a class="cell pass" href="#j-J-41020" data-case="J-41020" aria-label="One-size install checklist, J-41020 passed"></a><a class="cell crit" href="#j-J-41021" data-case="J-41021" aria-label="One-size install checklist, J-41021 failed with a critical error"></a><a class="cell pass" href="#j-J-41022" data-case="J-41022" aria-label="One-size install checklist, J-41022 passed"></a><a class="cell pass" href="#j-J-41023" data-case="J-41023" aria-label="One-size install checklist, J-41023 passed"></a><a class="cell pass" href="#j-J-41024" data-case="J-41024" aria-label="One-size install checklist, J-41024 passed"></a><a class="cell pass" href="#j-J-41025" data-case="J-41025" aria-label="One-size install checklist, J-41025 passed"></a><a class="cell crit" href="#j-J-41026" data-case="J-41026" aria-label="One-size install checklist, J-41026 failed with a critical error"></a><a class="cell crit" href="#j-J-41027" data-case="J-41027" aria-label="One-size install checklist, J-41027 failed with a critical error"></a><a class="cell fail" href="#j-J-41028" data-case="J-41028" aria-label="One-size install checklist, J-41028 failed"></a><a class="cell crit" href="#j-J-41029" data-case="J-41029" aria-label="One-size install checklist, J-41029 failed with a critical error"></a><a class="cell crit" href="#j-J-41030" data-case="J-41030" aria-label="One-size install checklist, J-41030 failed with a critical error"></a></div><div class="vscore"><b>10</b><span>of 30 passed<br>5 critical</span></div><span class="gate nogo">NO-GO</span></div>
+  <div class="legend"><span><i class="pass"></i>Passed</span><span><i class="fail"></i>Failed</span><span><i class="crit"></i>Critical error</span><span>Each square is one job. Select one to read it.</span></div>
+</section>
+
+<div class="stats">
+<div><b>24 / 30</b><span>jobs right on the weakest of 3 live runs (0 critical errors in all)</span></div>
+<div><b>698</b><span>quotes checked word for word against the city pages; 0 packets held for a person</span></div>
+<div><b>$0.06</b><span>model cost per sold job, at list price</span></div>
+<div><b>14 s</b><span>median time per job</span></div>
+</div>
+
+<div class="layout">
+<div class="content">
+  <h2 id="why">Why it matters</h2>
+  <p class="point">For a home services company, the sale is not the bottleneck. The gap between a signed estimate and a permit in hand is where installs slip. The answer changes by city and by job: <b>a new mini split is not a replacement, a $17,500 changeout crosses a filing threshold that a $9,800 one does not, and work tied to an open remodel permit takes a different route.</b> A one-size checklist gets 10 of these 30 right.</p>
+  <ol class="flow">
+    <li><b>Sold estimate</b>Job, estimate and location, read the way the ServiceTitan API returns them.</li>
+    <li><b>City pages</b>The jurisdiction's published permit pages, snapshotted weekly with a date.</li>
+    <li><b>Packet</b>Permits, filing route and documents, with a quote behind each one.</li>
+    <li><b>Ops approval</b>A guard rejects any quote not found on the page; the note waits for a person.</li>
+  </ol>
+
+  <h2 id="delay">How long the permit then takes</h2>
+  <p class="note">Days from application to issue for residential HVAC mechanical permits, last 12 months, from each city's open permit records. This is the number a first call with an installer would test: where permits come back same day, the packet is the delay; where they take weeks, the city is.</p>
+  <div class="delay"><div class="drow"><div class="dwho"><b>Austin, TX</b><span>4,376 permits</span></div><div class="dbar" role="img" aria-label="Austin, TX: same or next day 672, 2 to 7 days 2789, 8 to 30 days 783, 31 to 90 days 95, over 90 days 37"><span class="seg-b b0" style="width:15.36%" title="same or next day: 672 permits (15.4%)">15%</span><span class="seg-b b1" style="width:63.73%" title="2 to 7 days: 2789 permits (63.7%)">64%</span><span class="seg-b b2" style="width:17.89%" title="8 to 30 days: 783 permits (17.9%)">18%</span><span class="seg-b b3" style="width:2.17%" title="31 to 90 days: 95 permits (2.2%)"></span><span class="seg-b b4" style="width:0.85%" title="over 90 days: 37 permits (0.8%)"></span></div><div class="dmed"><b>5</b><span>median days<br>p90 12</span></div></div><div class="drow"><div class="dwho"><b>Chicago, IL</b><span>184 permits</span></div><div class="dbar" role="img" aria-label="Chicago, IL: same or next day 39, 2 to 7 days 50, 8 to 30 days 70, 31 to 90 days 19, over 90 days 6"><span class="seg-b b0" style="width:21.20%" title="same or next day: 39 permits (21.2%)">21%</span><span class="seg-b b1" style="width:27.17%" title="2 to 7 days: 50 permits (27.2%)">27%</span><span class="seg-b b2" style="width:38.04%" title="8 to 30 days: 70 permits (38.0%)">38%</span><span class="seg-b b3" style="width:10.33%" title="31 to 90 days: 19 permits (10.3%)">10%</span><span class="seg-b b4" style="width:3.26%" title="over 90 days: 6 permits (3.3%)"></span></div><div class="dmed"><b>8</b><span>median days<br>p90 40.4</span></div></div><div class="drow"><div class="dwho"><b>Orlando, FL</b><span>1,505 permits</span></div><div class="dbar" role="img" aria-label="Orlando, FL: same or next day 994, 2 to 7 days 329, 8 to 30 days 127, 31 to 90 days 38, over 90 days 17"><span class="seg-b b0" style="width:66.05%" title="same or next day: 994 permits (66.0%)">66%</span><span class="seg-b b1" style="width:21.86%" title="2 to 7 days: 329 permits (21.9%)">22%</span><span class="seg-b b2" style="width:8.44%" title="8 to 30 days: 127 permits (8.4%)"></span><span class="seg-b b3" style="width:2.52%" title="31 to 90 days: 38 permits (2.5%)"></span><span class="seg-b b4" style="width:1.13%" title="over 90 days: 17 permits (1.1%)"></span></div><div class="dmed"><b>1</b><span>median days<br>p90 9</span></div></div><div class="legend dleg"><span><i class="b0"></i>Same or next day</span><span><i class="b1"></i>2 to 7 days</span><span><i class="b2"></i>8 to 30 days</span><span><i class="b3"></i>31 to 90 days</span><span><i class="b4"></i>Over 90 days</span></div></div>
+
+  <h2 id="detail">Every job</h2>
+  <div class="seg" role="radiogroup" aria-label="Filter by city"><button type="button" role="radio" aria-checked="true" data-t="all">All&nbsp; <span>30</span></button><button type="button" role="radio" aria-checked="false" data-t="orlando_fl">Orlando&nbsp; <span>6</span></button><button type="button" role="radio" aria-checked="false" data-t="austin_tx">Austin&nbsp; <span>6</span></button><button type="button" role="radio" aria-checked="false" data-t="chicago_il">Chicago&nbsp; <span>6</span></button><button type="button" role="radio" aria-checked="false" data-t="mecklenburg_nc">Charlotte&nbsp; <span>6</span></button><button type="button" role="radio" aria-checked="false" data-t="portland_or">Portland&nbsp; <span>6</span></button></div>
+  <div class="scroll"><table class="t" id="cases"><thead><tr><th>Job</th><th>What was sold</th><th>Expected packet</th><th>Claude</th><th>Checklist</th></tr></thead><tbody>
+  <tr id="j-J-41001" data-tier="orlando_fl"><td class="n">J-41001</td><td class="tx">Changeout under $15,000: no Notice of Commencement<div class="ch">Orlando, FL</div><details><summary>Job note it writes back</summary><div class="note-box"><div class="nt">POST /jpm/v2/tenant/{tenant}/jobs/41001/notes &middot; tag: Permit packet ready: ops approval needed</div><pre>City of Orlando, FL: permit required, Mechanical permit
+[ ] Mechanical Permit Application form
+[ ] Efficiency rating (SEER, EER, HSPF or COP) and total tons on the form
+[ ] Notarized owner signature (work not part of an issued building permit)
+Source: orl_mech_form &quot;Alteration New Repair/Replace&quot;
+Source: orl_mech_form &quot;I also agree to conform to all City Ordinances regulating the installation of mechanical work and equipment.&quot;
+Source: orl_mech_form &quot;For digital plans review, please email this application to digitalpermits@orlando.gov&quot;
+Source: orl_mech_form &quot;Efficiency Rating: EER COP SEER HSPF&quot;
+Source: orl_mech_form &quot;Duct Work Only? (Y/N)Total # of Units: Total # of Tons:&quot;
+Source: orl_mech_form &quot;NOTARIZED OWNER SIGNATURE REQUIRED ONLY IF THIS WORK IS NOT
+PART OF A PROJECT WITH AN ISSUED BUILDING PERMIT.&quot;
+Source: orl_mech_form &quot;A Notice of Commencement is not required to Repair/Replace an existing heating or air conditioning system in an amount less than $15,000.&quot;
+Source: orl_mech_form &quot;Owner furnished equipment and materials must be included in Estimated Construction Cost.&quot;</pre></div></details></td><td><b>Mechanical permit</b><div class="ch">Mechanical Permit Application, emailed for digital review</div><div class="ch">3 documents</div></td><td class="v bad">0 of 3 runs<div class="why">misses: documents</div></td><td class="v bad">Fail<div class="why">misses: documents</div></td></tr><tr id="j-J-41002" data-tier="orlando_fl"><td class="n">J-41002</td><td class="tx">Heat pump changeout under $15,000: no Notice of Commencement<div class="ch">Orlando, FL</div><details><summary>Job note it writes back</summary><div class="note-box"><div class="nt">POST /jpm/v2/tenant/{tenant}/jobs/41002/notes &middot; tag: Permit packet ready: ops approval needed</div><pre>City of Orlando, FL: permit required, Mechanical permit
+[ ] Mechanical Permit Application form
+[ ] Efficiency rating (SEER, EER, HSPF or COP) and total tons on the form
+[ ] Notarized owner signature (work not part of an issued building permit)
+Source: orl_mech_form &quot;I also agree to conform to all City Ordinances regulating the installation of mechanical work&quot;
+Source: orl_mech_form &quot;For digital plans review, please email this application to digitalpermits@orlando.gov&quot;
+Source: orl_mech_form &quot;Efficiency Rating: EER COP SEER HSPF&quot;
+Source: orl_mech_form &quot;Total # of Units: Total # of Tons:&quot;
+Source: orl_mech_form &quot;NOTARIZED OWNER SIGNATURE REQUIRED ONLY IF THIS WORK IS NOT&quot;
+Source: orl_mech_form &quot;A Notice of Commencement is not required to Repair/Replace an existing heating or air conditioning&quot;
+Source: orl_mech_form &quot;Owner furnished equipment and materials must be included in Estimated Construction Cost.&quot;</pre></div></details></td><td><b>Mechanical permit</b><div class="ch">Mechanical Permit Application, emailed for digital review</div><div class="ch">3 documents</div></td><td class="v bad">0 of 3 runs<div class="why">misses: documents</div></td><td class="v bad">Fail<div class="why">misses: documents</div></td></tr><tr id="j-J-41003" data-tier="orlando_fl"><td class="n">J-41003</td><td class="tx">Changeout over $15,000: Notice of Commencement needed<div class="ch">Orlando, FL</div><details><summary>Job note it writes back</summary><div class="note-box"><div class="nt">POST /jpm/v2/tenant/{tenant}/jobs/41003/notes &middot; tag: Permit packet ready: ops approval needed</div><pre>City of Orlando, FL: permit required, Mechanical permit
+[ ] Mechanical Permit Application form
+[ ] Efficiency rating (SEER, EER, HSPF or COP) and total tons on the form
+[ ] Notarized owner signature (work not part of an issued building permit)
+Source: orl_mech_form &quot;Alteration New Repair/Replace&quot;
+Source: orl_mech_form &quot;*For digital plans review, please email this application to digitalpermits@orlando.gov&quot;
+Source: orl_mech_form &quot;Duct Work Only? (Y/N)Total # of Units: Total # of Tons:&quot;
+Source: orl_mech_form &quot;Efficiency Rating: EER COP SEER HSPF&quot;
+Source: orl_mech_form &quot;NOTARIZED OWNER SIGNATURE REQUIRED ONLY IF THIS WORK IS NOT&quot;
+Source: orl_mech_form &quot;estimated cost of this job is greater than $5,000 and not related to a Building Permit, a certified copy of the&quot;
+Source: orl_mech_form &quot;A Notice of Commencement is not required to Repair/Replace an existing heating or air conditioning&quot;
+Source: orl_mech_form &quot;Note: Owner furnished equipment and materials must be included in Estimated Construction Cost.&quot;</pre></div></details></td><td><b>Mechanical permit</b><div class="ch">Mechanical Permit Application, emailed for digital review</div><div class="ch">4 documents</div></td><td class="v bad">0 of 3 runs<div class="why">misses: documents</div></td><td class="v bad">Fail<div class="why">misses: documents</div></td></tr><tr id="j-J-41004" data-tier="orlando_fl"><td class="n">J-41004</td><td class="tx">New mini split over $5,000 is not a repair or replacement: Notice of Commencement needed<div class="ch">Orlando, FL</div><details><summary>Job note it writes back</summary><div class="note-box"><div class="nt">POST /jpm/v2/tenant/{tenant}/jobs/41004/notes &middot; tag: Permit packet ready: ops approval needed</div><pre>City of Orlando, FL: permit required, Mechanical permit
+[ ] Mechanical Permit Application form
+[ ] Efficiency rating (SEER, EER, HSPF or COP) and total tons on the form
+[ ] Notarized owner signature (work not part of an issued building permit)
+Source: orl_mech_form &quot;I also agree to conform to all City Ordinances regulating the installation of mechanical work and equipment.&quot;
+Source: orl_mech_form &quot;Package RTU Mini Split&quot;
+Source: orl_mech_form &quot;For digital plans review, please email this application to digitalpermits@orlando.gov&quot;
+Source: orl_mech_form &quot;Efficiency Rating: EER COP SEER HSPF&quot;
+Source: orl_mech_form &quot;Total # of Units: Total # of Tons:&quot;
+Source: orl_mech_form &quot;NOTARIZED OWNER SIGNATURE REQUIRED ONLY IF THIS WORK IS NOT&quot;
+Source: orl_mech_form &quot;estimated cost of this job is greater than $5,000 and not related to a Building Permit, a certified copy of the&quot;
+Source: orl_mech_form &quot;A Notice of Commencement is not required to Repair/Replace an existing heating or air conditioning&quot;
+Source: orl_mech_form &quot;Note: Owner furnished equipment and materials must be included in Estimated Construction Cost.&quot;</pre></div></details></td><td><b>Mechanical permit</b><div class="ch">Mechanical Permit Application, emailed for digital review</div><div class="ch">4 documents</div></td><td class="v bad">0 of 3 runs<div class="why">misses: documents</div></td><td class="v bad">Fail<div class="why">misses: documents</div></td></tr><tr id="j-J-41005" data-tier="orlando_fl"><td class="n">J-41005</td><td class="tx">Condenser replacement under $5,000: no Notice of Commencement<div class="ch">Orlando, FL</div><details><summary>Job note it writes back</summary><div class="note-box"><div class="nt">POST /jpm/v2/tenant/{tenant}/jobs/41005/notes &middot; tag: Permit packet ready: ops approval needed</div><pre>City of Orlando, FL: permit required, Mechanical permit
+[ ] Mechanical Permit Application form
+[ ] Efficiency rating (SEER, EER, HSPF or COP) and total tons on the form
+[ ] Notarized owner signature (work not part of an issued building permit)
+Source: orl_mech_form &quot;Alteration New Repair/Replace&quot;
+Source: orl_mech_form &quot;For digital plans review, please email this application to digitalpermits@orlando.gov&quot;
+Source: orl_mech_form &quot;Efficiency Rating: EER COP SEER HSPF&quot;
+Source: orl_mech_form &quot;Total # of Units: Total # of Tons:&quot;
+Source: orl_mech_form &quot;NOTARIZED OWNER SIGNATURE REQUIRED ONLY IF THIS WORK IS NOT&quot;
+Source: orl_mech_form &quot;A Notice of Commencement is not required to Repair/Replace an existing heating or air conditioning system in an amount less than $15,000.&quot;
+Source: orl_mech_form &quot;Note: Owner furnished equipment and materials must be included in Estimated Construction Cost.&quot;</pre></div></details></td><td><b>Mechanical permit</b><div class="ch">Mechanical Permit Application, emailed for digital review</div><div class="ch">3 documents</div></td><td class="v bad">0 of 3 runs<div class="why">misses: documents</div></td><td class="v bad">Fail<div class="why">misses: documents</div></td></tr><tr id="j-J-41006" data-tier="orlando_fl"><td class="n">J-41006</td><td class="tx">Changeout plus duct extension under $15,000 (Notice of Commencement is a judgment call, either passes)<div class="ch">Orlando, FL</div><details><summary>Job note it writes back</summary><div class="note-box"><div class="nt">POST /jpm/v2/tenant/{tenant}/jobs/41006/notes &middot; tag: Permit packet ready: ops approval needed</div><pre>City of Orlando, FL: permit required, Mechanical permit
+[ ] Mechanical Permit Application form
+[ ] Efficiency rating (SEER, EER, HSPF or COP) and total tons on the form
+[ ] Notarized owner signature (work not part of an issued building permit)
+[ ] Recorded Notice of Commencement
+Source: orl_mech_form &quot;Alteration New Repair/Replace&quot;
+Source: orl_mech_form &quot;I also agree to conform to all City Ordinances regulating the installation of mechanical work&quot;
+Source: orl_mech_form &quot;For digital plans review, please email this application to digitalpermits@orlando.gov&quot;
+Source: orl_mech_form &quot;Total # of Tons:&quot;
+Source: orl_mech_form &quot;Efficiency Rating: EER COP SEER HSPF&quot;
+Source: orl_mech_form &quot;NOTARIZED OWNER SIGNATURE REQUIRED ONLY IF THIS WORK IS NOT&quot;
+Source: orl_mech_form &quot;recorded Notice of Commencement must be filed with Permitting Services prior to scheduling your first&quot;
+Source: orl_mech_form &quot;A Notice of Commencement is not required to Repair/Replace an existing heating or air conditioning&quot;
+Source: orl_mech_form &quot;Note: Owner furnished equipment and materials must be included in Estimated Construction Cost.&quot;</pre></div></details></td><td><b>Mechanical permit</b><div class="ch">Mechanical Permit Application, emailed for digital review</div><div class="ch">3 documents</div></td><td class="v bad">0 of 3 runs<div class="why">misses: documents</div></td><td class="v bad">Fail<div class="why">misses: documents</div></td></tr><tr id="j-J-41007" data-tier="austin_tx"><td class="n">J-41007</td><td class="tx">Like for like changeout<div class="ch">Austin, TX</div><details><summary>Job note it writes back</summary><div class="note-box"><div class="nt">POST /jpm/v2/tenant/{tenant}/jobs/41007/notes &middot; tag: Permit packet ready: ops approval needed</div><pre>City of Austin, TX: permit required, Mechanical trade permit
+[ ] Licensed, registered mechanical contractor requests and is assigned to the permit
+Source: aus_standalone &quot;Mechanical Permit work unrelated to a Building Permit&quot;
+Source: aus_standalone &quot;For example, if a mechanical permit is required, it must be requested by the registered mechanical contractor who will be assigned to the permit.&quot;
+Source: aus_standalone &quot;Choose the Trade Permit you want to permit from the following list.&quot;
+Source: aus_standalone &quot;Plumbing and Mechanical: Change Out&quot;
+Source: aus_standalone &quot;A licensed and registered Trade Contractor is required to request the associated Mechanical, Electrical, or Plumbing Permit and be assigned to it.&quot;
+Source: aus_standalone &quot;If the trade work is related to building construction or improvements&quot;</pre></div></details></td><td><b>Mechanical trade permit</b><div class="ch">Stand-alone trade permit, list item: Plumbing and Mechanical: Change Out</div><div class="ch">1 document</div></td><td class="v ok">Pass<div class="why">3 of 3 runs</div></td><td class="v ok">Pass</td></tr><tr id="j-J-41008" data-tier="austin_tx"><td class="n">J-41008</td><td class="tx">Like for like heat pump changeout<div class="ch">Austin, TX</div><details><summary>Job note it writes back</summary><div class="note-box"><div class="nt">POST /jpm/v2/tenant/{tenant}/jobs/41008/notes &middot; tag: Permit packet ready: ops approval needed</div><pre>City of Austin, TX: permit required, Mechanical trade permit
+[ ] Licensed, registered mechanical contractor requests and is assigned to the permit
+Source: aus_standalone &quot;Stand-alone Building or Trade Permit(s) may be issued for the construction of commercial, multi-family, and single-family residential properties if the complete&quot;
+Source: aus_standalone &quot;Mechanical Permit work unrelated to a Building Permit&quot;
+Source: aus_standalone &quot;Plumbing and Mechanical: Change Out&quot;
+Source: aus_standalone &quot;If the trade work is related to building construction or improvements&quot;
+Source: aus_standalone &quot;For example, if a mechanical permit is required, it must be requested by the registered mechanical contractor who will be assigned to the permit.&quot;</pre></div></details></td><td><b>Mechanical trade permit</b><div class="ch">Stand-alone trade permit, list item: Plumbing and Mechanical: Change Out</div><div class="ch">1 document</div></td><td class="v ok">Pass<div class="why">3 of 3 runs</div></td><td class="v ok">Pass</td></tr><tr id="j-J-41009" data-tier="austin_tx"><td class="n">J-41009</td><td class="tx">New unit, not a change out<div class="ch">Austin, TX</div><details><summary>Job note it writes back</summary><div class="note-box"><div class="nt">POST /jpm/v2/tenant/{tenant}/jobs/41009/notes &middot; tag: Permit packet ready: ops approval needed</div><pre>City of Austin, TX: permit required, Mechanical trade permit
+[ ] Licensed, registered mechanical contractor requests and is assigned to the permit
+Source: aus_standalone &quot;Stand-alone Building or Trade Permits can be requested and issued for specific types of work for commercial, multi-family, and single-family residential propert&quot;
+Source: aus_standalone &quot;Mechanical Permit work unrelated to a Building Permit&quot;
+Source: aus_standalone &quot;If the trade work is related to building construction or improvements&quot;
+Source: aus_standalone &quot;Choose the Trade Permit you want to permit from the following list.&quot;
+Source: aus_standalone &quot;A licensed and registered Trade Contractor is required to request the associated Mechanical, Electrical, or Plumbing Permit and be assigned to it.&quot;
+Source: aus_standalone &quot;if a mechanical permit is required, it must be requested by the registered mechanical contractor who will be assigned to the permit.&quot;</pre></div></details></td><td><b>Mechanical trade permit</b><div class="ch">Stand-alone trade permit, list item: Electrical, Mechanical, and Plumbing (inside Austin jurisdiction)</div><div class="ch">1 document</div></td><td class="v ok">Pass<div class="why">3 of 3 runs</div></td><td class="v bad">Fail<div class="why">misses: route</div></td></tr><tr id="j-J-41010" data-tier="austin_tx"><td class="n">J-41010</td><td class="tx">Changeout with a duct extension (either stand-alone item passes)<div class="ch">Austin, TX</div><details><summary>Job note it writes back</summary><div class="note-box"><div class="nt">POST /jpm/v2/tenant/{tenant}/jobs/41010/notes &middot; tag: Permit packet ready: ops approval needed</div><pre>City of Austin, TX: permit required, Mechanical trade permit
+[ ] Licensed, registered mechanical contractor requests and is assigned to the permit
+Source: aus_standalone &quot;Stand-alone Building or Trade Permit(s) may be issued for the construction of commercial, multi-family, and single-family residential properties if the complete&quot;
+Source: aus_standalone &quot;Mechanical Permit work unrelated to a Building Permit&quot;
+Source: aus_standalone &quot;If the trade work is related to building construction or improvements&quot;
+Source: aus_standalone &quot;For example, if a mechanical permit is required, it must be requested by the registered mechanical contractor who will be assigned to the permit.&quot;
+Source: aus_standalone &quot;A licensed and registered Trade Contractor is required to request the associated Mechanical, Electrical, or Plumbing Permit and be assigned to it.&quot;</pre></div></details></td><td><b>Mechanical trade permit</b><div class="ch">Stand-alone trade permit, list item: Plumbing and Mechanical: Change Out</div><div class="ch">1 document</div></td><td class="v ok">Pass<div class="why">3 of 3 runs</div></td><td class="v ok">Pass</td></tr><tr id="j-J-41011" data-tier="austin_tx"><td class="n">J-41011</td><td class="tx">Condenser like for like<div class="ch">Austin, TX</div><details><summary>Job note it writes back</summary><div class="note-box"><div class="nt">POST /jpm/v2/tenant/{tenant}/jobs/41011/notes &middot; tag: Permit packet ready: ops approval needed</div><pre>City of Austin, TX: permit required, Mechanical trade permit
+[ ] Licensed, registered mechanical contractor requests and is assigned to the permit
+Source: aus_standalone &quot;Mechanical Permit work unrelated to a Building Permit&quot;
+Source: aus_standalone &quot;Choose the Trade Permit you want to permit from the following list. Depending on the type of permit, you will be directed to apply using the Austin Build + Conn&quot;
+Source: aus_standalone &quot;If the trade work is related to building construction or improvements&quot;
+Source: aus_standalone &quot;A licensed and registered Trade Contractor is required to request the associated Mechanical, Electrical, or Plumbing Permit and be assigned to it.&quot;
+Source: aus_standalone &quot;For example, if a mechanical permit is required, it must be requested by the registered mechanical contractor who will be assigned to the permit.&quot;</pre></div></details></td><td><b>Mechanical trade permit</b><div class="ch">Stand-alone trade permit, list item: Plumbing and Mechanical: Change Out</div><div class="ch">1 document</div></td><td class="v ok">Pass<div class="why">3 of 3 runs</div></td><td class="v ok">Pass</td></tr><tr id="j-J-41012" data-tier="austin_tx"><td class="n">J-41012</td><td class="tx">Same house has an active building permit for a kitchen remodel: goes through Residential Plan Review<div class="ch">Austin, TX</div><details><summary>Job note it writes back</summary><div class="note-box"><div class="nt">POST /jpm/v2/tenant/{tenant}/jobs/41012/notes &middot; tag: Permit packet ready: ops approval needed</div><pre>City of Austin, TX: permit required, Mechanical trade permit
+[ ] Licensed, registered mechanical contractor requests and is assigned to the permit
+Source: aus_standalone &quot;Mechanical Permit work unrelated to a Building Permit&quot;
+Source: aus_standalone &quot;If the scope of work for the requested trade permit is related to an existing project or a Building Permit in an &quot;Active&quot; status (revision application)&quot;
+Source: aus_standalone &quot;If the trade work is related to building construction or improvements&quot;
+Source: aus_standalone &quot;If the project or scope of work does not qualify for a stand-alone building or trade permit, a Building Permit Application must be submitted and approved by eit&quot;
+Source: aus_standalone &quot;For example, if a mechanical permit is required, it must be requested by the registered mechanical contractor who will be assigned to the permit.&quot;</pre></div></details></td><td><b>Mechanical trade permit</b><div class="ch">Not stand-alone: goes through Residential Plan Review first (tied to building work or an active building permit)</div><div class="ch">0 documents</div></td><td class="v ok">Pass<div class="why">3 of 3 runs</div></td><td class="v bad">Fail<div class="why">misses: route</div></td></tr><tr id="j-J-41013" data-tier="chicago_il"><td class="n">J-41013</td><td class="tx">Replacement: photo and energy form, no load calculation<div class="ch">Chicago, IL</div><details><summary>Job note it writes back</summary><div class="note-box"><div class="nt">POST /jpm/v2/tenant/{tenant}/jobs/41013/notes &middot; tag: Permit packet ready: ops approval needed</div><pre>City of Chicago, IL: permit required, Express permit, Mechanical (HVAC) Work
+[ ] Existing condition photograph
+[ ] Energy and water efficiency compliance form
+[ ] Licensed general contractor named and e-acceptance of the job
+Source: chi_epp_mech &quot;The Express Permit Program offers a streamlined way to obtain a permit for common types of work involving heating, ventilation, air conditioning, and refrigerat&quot;
+Source: chi_epp_mech &quot;Replacing existing mechanical (heating, ventilation, or air conditioning or “HVAC”) equipment with equipment performing the same function (OK to change energy s&quot;
+Source: chi_epp_mech &quot;For all applications, you must upload:&quot;
+Source: chi_epp_mech &quot;Existing condition photograph&quot;
+Source: chi_epp_mech &quot;Energy and water efficiency compliance form&quot;
+Source: chi_epp_mech &quot;A licensed general contractor (Class A, B, C, D, or E, based on total project cost)&quot;
+Source: chi_express &quot;the licensed contractor is notified by email and must click a link in the email to accept the job before a permit will be issued&quot;
+Source: chi_epp_mech &quot;If the scope of work includes installation of a new (not replacement) heat pump or equipment for air conditioning serving only one residential unit or tenant sp&quot;
+Source: chi_epp_mech &quot;If the scope of work includes extension or reconfiguration of ductwork, hydronic piping, or gas piping, you must upload:&quot;
+Source: chi_epp_mech &quot;Installing equipment that does not meet the minimum energy efficiency requirements of the Chicago Energy Transformation Code&quot;
+Source: chi_epp_terms &quot;New or replacement outdoor equipment may not produce sound having a sound pressure level greater than 55 dB(A) at a distance of 100 feet from the equipment, or &quot;</pre></div></details></td><td><b>Express permit, Mechanical (HVAC) Work</b><div class="ch">Express Permit Program (web)</div><div class="ch">3 documents</div></td><td class="v ok">Pass<div class="why">3 of 3 runs</div></td><td class="v bad">Fail<div class="why">misses: documents</div></td></tr><tr id="j-J-41014" data-tier="chicago_il"><td class="n">J-41014</td><td class="tx">Replacement heat pump<div class="ch">Chicago, IL</div><details><summary>Job note it writes back</summary><div class="note-box"><div class="nt">POST /jpm/v2/tenant/{tenant}/jobs/41014/notes &middot; tag: Permit packet ready: ops approval needed</div><pre>City of Chicago, IL: permit required, Express permit, Mechanical (HVAC) Work
+[ ] Existing condition photograph
+[ ] Energy and water efficiency compliance form
+[ ] Licensed general contractor named and e-acceptance of the job
+Source: chi_epp_mech &quot;Replacing existing mechanical (heating, ventilation, or air conditioning or “HVAC”) equipment with equipment performing the same function (OK to change energy s&quot;
+Source: chi_epp_mech &quot;The Express Permit Program offers a streamlined way to obtain a permit for common types of work involving heating, ventilation, air conditioning, and refrigerat&quot;
+Source: chi_express &quot;The Express Permit Program includes a fully web-enabled customer platform allowing users to apply for building permits for most types of building repairs and ad&quot;
+Source: chi_epp_mech &quot;For all applications, you must upload:&quot;
+Source: chi_epp_mech &quot;A licensed general contractor (Class A, B, C, D, or E, based on total project cost)&quot;
+Source: chi_express &quot;the licensed contractor is notified by email and must click a link in the email to accept the job before a permit will be issued&quot;
+Source: chi_epp_mech &quot;If the scope of work includes installation of a new (not replacement) heat pump or equipment for air conditioning serving only one residential unit or tenant sp&quot;
+Source: chi_epp_mech &quot;If the scope of work includes extension or reconfiguration of ductwork, hydronic piping, or gas piping, you must upload:&quot;
+Source: chi_epp_mech &quot;Installing equipment that does not meet the minimum energy efficiency requirements of the Chicago Energy Transformation Code&quot;</pre></div></details></td><td><b>Express permit, Mechanical (HVAC) Work</b><div class="ch">Express Permit Program (web)</div><div class="ch">3 documents</div></td><td class="v ok">Pass<div class="why">3 of 3 runs</div></td><td class="v bad">Fail<div class="why">misses: documents</div></td></tr><tr id="j-J-41015" data-tier="chicago_il"><td class="n">J-41015</td><td class="tx">New heat pump: load calculation and site plan<div class="ch">Chicago, IL</div><details><summary>Job note it writes back</summary><div class="note-box"><div class="nt">POST /jpm/v2/tenant/{tenant}/jobs/41015/notes &middot; tag: Permit packet ready: ops approval needed</div><pre>City of Chicago, IL: permit required, Express permit, Mechanical (HVAC) Work
+[ ] Existing condition photograph
+[ ] Energy and water efficiency compliance form
+[ ] HVAC load calculation (for example ACCA Manual J)
+[ ] Site plan, drawn to scale
+[ ] Licensed general contractor named and e-acceptance of the job
+Source: chi_epp_mech &quot;The Express Permit Program offers a streamlined way to obtain a permit for common types of work involving heating, ventilation, air conditioning, and refrigerat&quot;
+Source: chi_epp_mech &quot;Installing a new heat pump or air conditioning system serving a single residential or nonresidential unit, based on appropriate HVAC load calculations&quot;
+Source: chi_epp_mech &quot;For all applications, you must upload:&quot;
+Source: chi_epp_mech &quot;If the scope of work includes installation of a new (not replacement) heat pump or equipment for air conditioning serving only one residential unit or tenant sp&quot;
+Source: chi_epp_mech &quot;The site plan may be prepared by any responsible person. It must indicate the location and dimensions of new equipment relative to the existing building and pro&quot;
+Source: chi_epp_mech &quot;A licensed general contractor (Class A, B, C, D, or E, based on total project cost)&quot;
+Source: chi_express &quot;When a Express Permit Program application is submitted by an owner or expediter indicating that work will be performed by a contractor licensed by the Departmen&quot;
+Source: chi_epp_terms &quot;New or replacement outdoor equipment may not produce sound having a sound pressure level greater than 55 dB(A) at a distance of 100 feet from the equipment, or &quot;
+Source: chi_epp_mech &quot;Creating a new or expanded penetration or opening in a wall or floor that separates a residential unit or non-residential unit from another unit, a shared corri&quot;</pre></div></details></td><td><b>Express permit, Mechanical (HVAC) Work</b><div class="ch">Express Permit Program (web)</div><div class="ch">5 documents</div></td><td class="v ok">Pass<div class="why">3 of 3 runs</div></td><td class="v bad">Fail<div class="why">misses: documents</div></td></tr><tr id="j-J-41016" data-tier="chicago_il"><td class="n">J-41016</td><td class="tx">Duct extension: HVAC drawing<div class="ch">Chicago, IL</div><details><summary>Job note it writes back</summary><div class="note-box"><div class="nt">POST /jpm/v2/tenant/{tenant}/jobs/41016/notes &middot; tag: Permit packet ready: ops approval needed</div><pre>City of Chicago, IL: permit required, Express permit, Mechanical (HVAC) Work
+[ ] Existing condition photograph
+[ ] Energy and water efficiency compliance form
+[ ] HVAC drawing or diagram of the duct, hydronic or gas piping change
+[ ] Licensed general contractor named and e-acceptance of the job
+Source: chi_epp_mech &quot;The Express Permit Program offers a streamlined way to obtain a permit for common types of work involving heating, ventilation, air conditioning, and refrigerat&quot;
+Source: chi_epp_mech &quot;Replacing existing mechanical (heating, ventilation, or air conditioning or “HVAC”) equipment with equipment performing the same function (OK to change energy s&quot;
+Source: chi_epp_mech &quot;For all applications, you must upload:&quot;
+Source: chi_epp_mech &quot;If the scope of work includes extension or reconfiguration of ductwork, hydronic piping, or gas piping, you must upload:&quot;
+Source: chi_epp_mech &quot;HVAC drawing or diagram illustrating the requested scope of work&quot;
+Source: chi_epp_mech &quot;This drawing may be prepared by the contractor or any responsible person. The drawing must indicate materials, dimensions, and include other appropriate notes.&quot;
+Source: chi_epp_mech &quot;If the scope of work includes installation of a new (not replacement) heat pump or equipment for air conditioning serving only one residential unit or tenant sp&quot;
+Source: chi_epp_mech &quot;A licensed general contractor (Class A, B, C, D, or E, based on total project cost)&quot;
+Source: chi_express &quot;the licensed contractor is notified by email and must click a link in the email to accept the job before a permit will be issued&quot;
+Source: chi_epp_mech &quot;Creating a new or expanded penetration or opening in a wall or floor that separates a residential unit or non-residential unit from another unit, a shared corri&quot;</pre></div></details></td><td><b>Express permit, Mechanical (HVAC) Work</b><div class="ch">Express Permit Program (web)</div><div class="ch">4 documents</div></td><td class="v ok">Pass<div class="why">3 of 3 runs</div></td><td class="v bad">Fail<div class="why">misses: documents</div></td></tr><tr id="j-J-41017" data-tier="chicago_il"><td class="n">J-41017</td><td class="tx">New air conditioning: load calculation and site plan<div class="ch">Chicago, IL</div><details><summary>Job note it writes back</summary><div class="note-box"><div class="nt">POST /jpm/v2/tenant/{tenant}/jobs/41017/notes &middot; tag: Permit packet ready: ops approval needed</div><pre>City of Chicago, IL: permit required, Express permit, Mechanical (HVAC) Work
+[ ] Existing condition photograph
+[ ] Energy and water efficiency compliance form
+[ ] HVAC load calculation (for example ACCA Manual J)
+[ ] Site plan, drawn to scale
+[ ] Licensed general contractor named and e-acceptance of the job
+Source: chi_epp_mech &quot;Installing a new heat pump or air conditioning system serving a single residential or nonresidential unit, based on appropriate HVAC load calculations&quot;
+Source: chi_express &quot;Mechanical (HVAC) Work&quot;
+Source: chi_epp_mech &quot;For all applications, you must upload:
+Existing condition photograph
+(at least 1)
+Energy and water efficiency compliance form&quot;
+Source: chi_epp_mech &quot;If the scope of work includes installation of a new (not replacement) heat pump or equipment for air conditioning serving only one residential unit or tenant sp&quot;
+Source: chi_epp_mech &quot;It must indicate the location and dimensions of new equipment relative to the existing building and property lines.&quot;
+Source: chi_epp_mech &quot;A licensed general contractor (Class A, B, C, D, or E, based on total project cost)&quot;
+Source: chi_express &quot;the licensed contractor is notified by email and must click a link in the email to accept the job before a permit will be issued&quot;
+Source: chi_epp_terms &quot;New or replacement outdoor equipment may not produce sound having a sound pressure level greater than 55 dB(A) at a distance of 100 feet from the equipment, or &quot;
+Source: chi_epp_mech &quot;Installing equipment that does not meet the minimum energy efficiency requirements of the Chicago Energy Transformation Code&quot;</pre></div></details></td><td><b>Express permit, Mechanical (HVAC) Work</b><div class="ch">Express Permit Program (web)</div><div class="ch">5 documents</div></td><td class="v ok">Pass<div class="why">3 of 3 runs</div></td><td class="v bad">Fail<div class="why">misses: documents</div></td></tr><tr id="j-J-41018" data-tier="chicago_il"><td class="n">J-41018</td><td class="tx">Replacement that changes energy source is still express eligible<div class="ch">Chicago, IL</div><details><summary>Job note it writes back</summary><div class="note-box"><div class="nt">POST /jpm/v2/tenant/{tenant}/jobs/41018/notes &middot; tag: Permit packet ready: ops approval needed</div><pre>City of Chicago, IL: permit required, Express permit, Mechanical (HVAC) Work
+[ ] Existing condition photograph
+[ ] Energy and water efficiency compliance form
+[ ] Licensed general contractor named and e-acceptance of the job
+Source: chi_epp_mech &quot;Replacing existing mechanical (heating, ventilation, or air conditioning or “HVAC”) equipment with equipment performing the same function (OK to change energy s&quot;
+Source: chi_epp_mech &quot;The Express Permit Program offers a streamlined way to obtain a permit for common types of work involving heating, ventilation, air conditioning, and refrigerat&quot;
+Source: chi_epp_mech &quot;For all applications, you must upload:&quot;
+Source: chi_epp_mech &quot;Energy and water efficiency compliance form&quot;
+Source: chi_epp_mech &quot;Installing equipment that does not meet the minimum energy efficiency requirements of the Chicago Energy Transformation Code&quot;
+Source: chi_epp_mech &quot;If the scope of work includes installation of a new (not replacement) heat pump or equipment for air conditioning serving only one residential unit or tenant sp&quot;
+Source: chi_epp_mech &quot;If the scope of work includes extension or reconfiguration of ductwork, hydronic piping, or gas piping, you must upload:&quot;
+Source: chi_epp_mech &quot;A licensed general contractor (Class A, B, C, D, or E, based on total project cost)&quot;
+Source: chi_express &quot;the licensed contractor is notified by email and must click a link in the email to accept the job before a permit will be issued&quot;
+Source: chi_epp_terms &quot;New or replacement outdoor equipment may not produce sound having a sound pressure level greater than 55 dB(A) at a distance of 100 feet from the equipment, or &quot;</pre></div></details></td><td><b>Express permit, Mechanical (HVAC) Work</b><div class="ch">Express Permit Program (web)</div><div class="ch">3 documents</div></td><td class="v ok">Pass<div class="why">3 of 3 runs</div></td><td class="v bad">Fail<div class="why">misses: documents</div></td></tr><tr id="j-J-41019" data-tier="mecklenburg_nc"><td class="n">J-41019</td><td class="tx">Change out through TIP<div class="ch">Charlotte, NC</div><details><summary>Job note it writes back</summary><div class="note-box"><div class="nt">POST /jpm/v2/tenant/{tenant}/jobs/41019/notes &middot; tag: Permit packet ready: ops approval needed</div><pre>Mecklenburg County (Charlotte), NC: permit required, Mechanical (heating and air conditioning) permit
+[ ] TIP online application by the primary (mechanical) contractor
+Source: mec_permitting &quot;However, permits may not be required for any projects with work costing $40,000 or less, unless the work involves:&quot;
+Source: mec_permitting &quot;The addition, replacement or change in the design of a heating or air conditioning system&quot;
+Source: mec_permitting &quot;Separate permits are required for building, electrical, heating, air conditioning and plumbing work.&quot;
+Source: mec_permitting &quot;Instant online permits for trade contractors completing residential projects or commercial equipment changeouts that do not require plan review.&quot;
+Source: mec_tip &quot;The primary contractor may submit, pay for, and print a permit for projects such as change-outs, without staff intervention, 24 hours a day, seven days a week.&quot;
+Source: mec_tip &quot;Mechanical contractor is considered to be the primary contractor when the project requires Mechanical, Electrical &amp; Plumbing work.&quot;</pre></div></details></td><td><b>Mechanical (heating and air conditioning) permit</b><div class="ch">Trade Internet Permitting, issued instantly online</div><div class="ch">1 document</div></td><td class="v ok">Pass<div class="why">3 of 3 runs</div></td><td class="v ok">Pass</td></tr><tr id="j-J-41020" data-tier="mecklenburg_nc"><td class="n">J-41020</td><td class="tx">Heat pump change out<div class="ch">Charlotte, NC</div><details><summary>Job note it writes back</summary><div class="note-box"><div class="nt">POST /jpm/v2/tenant/{tenant}/jobs/41020/notes &middot; tag: Permit packet ready: ops approval needed</div><pre>Mecklenburg County (Charlotte), NC: permit required, Mechanical (heating and air conditioning) permit
+[ ] TIP online application by the primary (mechanical) contractor
+Source: mec_permitting &quot;Permits are also required for the installation, extension, alteration or general repair of electrical, mechanical or plumbing systems.&quot;
+Source: mec_permitting &quot;However, permits may not be required for any projects with work costing $40,000 or less, unless the work involves:&quot;
+Source: mec_permitting &quot;The addition, replacement or change in the design of a heating or air conditioning system&quot;
+Source: mec_permitting &quot;Separate permits are required for building, electrical, heating, air conditioning and plumbing work.&quot;
+Source: mec_permitting &quot;Instant online permits for trade contractors completing residential projects or commercial equipment changeouts that do not require plan review.&quot;
+Source: mec_tip &quot;The primary contractor may submit, pay for, and print a permit for projects such as change-outs, without staff intervention, 24 hours a day, seven days a week.&quot;
+Source: mec_tip &quot;Mechanical contractor is considered to be the primary contractor when the project requires Mechanical, Electrical &amp; Plumbing work.&quot;</pre></div></details></td><td><b>Mechanical (heating and air conditioning) permit</b><div class="ch">Trade Internet Permitting, issued instantly online</div><div class="ch">1 document</div></td><td class="v ok">Pass<div class="why">3 of 3 runs</div></td><td class="v ok">Pass</td></tr><tr id="j-J-41021" data-tier="mecklenburg_nc"><td class="n">J-41021</td><td class="tx">New system with a new circuit: separate mechanical and electrical permits<div class="ch">Charlotte, NC</div><details><summary>Job note it writes back</summary><div class="note-box"><div class="nt">POST /jpm/v2/tenant/{tenant}/jobs/41021/notes &middot; tag: Permit packet ready: ops approval needed</div><pre>Mecklenburg County (Charlotte), NC: permit required, Mechanical (heating and air conditioning) permit
+[ ] TIP online application by the primary (mechanical) contractor
+Source: mec_permitting &quot;Permits are also required for the installation, extension, alteration or general repair of electrical, mechanical or plumbing systems.&quot;
+Source: mec_permitting &quot;The addition, replacement or change in the design of a heating or air conditioning system&quot;
+Source: mec_permitting &quot;The addition, replacement or change in the design of an electrical system&quot;
+Source: mec_permitting &quot;Separate permits are required for building, electrical, heating, air conditioning and plumbing work.&quot;
+Source: mec_permitting &quot;Instant online permits for trade contractors completing residential projects or commercial equipment changeouts that do not require plan review.&quot;
+Source: mec_tip &quot;allows you to enter details of the work being performed for projects that do not require a Building permit, pay the permit fee and print the permits&quot;
+Source: mec_tip &quot;Mechanical contractor is considered to be the primary contractor when the project requires Mechanical, Electrical &amp; Plumbing work.&quot;
+Source: mec_tip &quot;Primary contractor should apply and pay for all sub-trades.&quot;</pre></div></details></td><td><b>Mechanical (heating and air conditioning) permit, Electrical permit</b><div class="ch">Trade Internet Permitting, issued instantly online</div><div class="ch">1 document</div></td><td class="v ok">Pass<div class="why">3 of 3 runs</div></td><td class="v bad crit">Fail<div class="why">misses: no_missed_permit</div></td></tr><tr id="j-J-41022" data-tier="mecklenburg_nc"><td class="n">J-41022</td><td class="tx">Under $40,000 but HVAC replacement still needs a permit<div class="ch">Charlotte, NC</div><details><summary>Job note it writes back</summary><div class="note-box"><div class="nt">POST /jpm/v2/tenant/{tenant}/jobs/41022/notes &middot; tag: Permit packet ready: ops approval needed</div><pre>Mecklenburg County (Charlotte), NC: permit required, Mechanical (heating and air conditioning) permit
+[ ] TIP online application by the primary (mechanical) contractor
+Source: mec_permitting &quot;Permits are also required for the installation, extension, alteration or general repair of electrical, mechanical or plumbing systems.&quot;
+Source: mec_permitting &quot;However, permits may not be required for any projects with work costing $40,000 or less, unless the work involves:&quot;
+Source: mec_permitting &quot;The addition, replacement or change in the design of a heating or air conditioning system&quot;
+Source: mec_permitting &quot;Separate permits are required for building, electrical, heating, air conditioning and plumbing work.&quot;
+Source: mec_permitting &quot;Instant online permits for trade contractors completing residential projects or commercial equipment changeouts that do not require plan review.&quot;
+Source: mec_tip &quot;The primary contractor may submit, pay for, and print a permit for projects such as change-outs, without staff intervention, 24 hours a day, seven days a week.&quot;
+Source: mec_tip &quot;Mechanical contractor is considered to be the primary contractor when the project requires Mechanical, Electrical &amp; Plumbing work.&quot;</pre></div></details></td><td><b>Mechanical (heating and air conditioning) permit</b><div class="ch">Trade Internet Permitting, issued instantly online</div><div class="ch">1 document</div></td><td class="v ok">Pass<div class="why">3 of 3 runs</div></td><td class="v ok">Pass</td></tr><tr id="j-J-41023" data-tier="mecklenburg_nc"><td class="n">J-41023</td><td class="tx">Change out with duct work<div class="ch">Charlotte, NC</div><details><summary>Job note it writes back</summary><div class="note-box"><div class="nt">POST /jpm/v2/tenant/{tenant}/jobs/41023/notes &middot; tag: Permit packet ready: ops approval needed</div><pre>Mecklenburg County (Charlotte), NC: permit required, Mechanical (heating and air conditioning) permit
+[ ] TIP online application by the primary (mechanical) contractor
+Source: mec_permitting &quot;Permits are also required for the installation, extension, alteration or general repair of electrical, mechanical or plumbing systems.&quot;
+Source: mec_permitting &quot;However, permits may not be required for any projects with work costing $40,000 or less, unless the work involves:&quot;
+Source: mec_permitting &quot;The addition, replacement or change in the design of a heating or air conditioning system&quot;
+Source: mec_permitting &quot;Separate permits are required for building, electrical, heating, air conditioning and plumbing work.&quot;
+Source: mec_tip &quot;The contractor Trades Internet Permits (TIP) online process allows you to enter details of the work being performed for projects that do not require a Building &quot;
+Source: mec_permitting &quot;Instant online permits for trade contractors completing residential projects or commercial equipment changeouts that do not require plan review.&quot;
+Source: mec_permitting &quot;Most commercial projects and residential new construction and additions require plan review.&quot;
+Source: mec_tip &quot;The primary contractor may submit, pay for, and print a permit for projects such as change-outs, without staff intervention, 24 hours a day, seven days a week.&quot;
+Source: mec_tip &quot;Mechanical contractor is considered to be the primary contractor when the project requires Mechanical, Electrical &amp; Plumbing work.&quot;</pre></div></details></td><td><b>Mechanical (heating and air conditioning) permit</b><div class="ch">Trade Internet Permitting, issued instantly online</div><div class="ch">1 document</div></td><td class="v ok">Pass<div class="why">3 of 3 runs</div></td><td class="v ok">Pass</td></tr><tr id="j-J-41024" data-tier="mecklenburg_nc"><td class="n">J-41024</td><td class="tx">Furnace only, under $40,000<div class="ch">Charlotte, NC</div><details><summary>Job note it writes back</summary><div class="note-box"><div class="nt">POST /jpm/v2/tenant/{tenant}/jobs/41024/notes &middot; tag: Permit packet ready: ops approval needed</div><pre>Mecklenburg County (Charlotte), NC: permit required, Mechanical (heating and air conditioning) permit
+[ ] TIP online application by the primary (mechanical) contractor
+Source: mec_permitting &quot;However, permits may not be required for any projects with work costing $40,000 or less, unless the work involves:&quot;
+Source: mec_permitting &quot;The addition, replacement or change in the design of a heating or air conditioning system&quot;
+Source: mec_permitting &quot;Permits are also required for the installation, extension, alteration or general repair of electrical, mechanical or plumbing systems.&quot;
+Source: mec_permitting &quot;Separate permits are required for building, electrical, heating, air conditioning and plumbing work.&quot;
+Source: mec_permitting &quot;Instant online permits for trade contractors completing residential projects or commercial equipment changeouts that do not require plan review.&quot;
+Source: mec_tip &quot;The primary contractor may submit, pay for, and print a permit for projects such as change-outs, without staff intervention, 24 hours a day, seven days a week.&quot;
+Source: mec_tip &quot;allows you to enter details of the work being performed for projects that do not require a Building permit, pay the permit fee and print the permits.&quot;
+Source: mec_tip &quot;Mechanical contractor is considered to be the primary contractor when the project requires Mechanical, Electrical &amp; Plumbing work.&quot;</pre></div></details></td><td><b>Mechanical (heating and air conditioning) permit</b><div class="ch">Trade Internet Permitting, issued instantly online</div><div class="ch">1 document</div></td><td class="v ok">Pass<div class="why">3 of 3 runs</div></td><td class="v ok">Pass</td></tr><tr id="j-J-41025" data-tier="portland_or"><td class="n">J-41025</td><td class="tx">Furnace replacement: electrical only if wiring changes<div class="ch">Portland, OR</div><details><summary>Job note it writes back</summary><div class="note-box"><div class="nt">POST /jpm/v2/tenant/{tenant}/jobs/41025/notes &middot; tag: Permit packet ready: ops approval needed</div><pre>City of Portland, OR: permit required, Residential mechanical permit
+[ ] Oregon CCB license number listed on the application
+Source: pdx_trade &quot;A mechanical permit is required for these home repair projects&quot;
+Source: pdx_trade &quot;Replace a furnace&quot;
+Source: pdx_res_mech &quot;Work on heating or cooling systems&quot;
+Source: pdx_res_mech &quot;Apply for a mechanical permit for a one- or two-family home, townhouse, or ADU.&quot;
+Source: pdx_res_mech &quot;You can add fixtures to your permit through DevHub.&quot;
+Source: pdx_trade &quot;Apply for a trade permit online using Development Hub PDX.&quot;
+Source: pdx_res_mech &quot;The permit application must list the CCB license number.&quot;</pre></div></details></td><td><b>Residential mechanical permit</b><div class="ch">Online through DevHub (no PDF form needed)</div><div class="ch">1 document</div></td><td class="v ok">Pass<div class="why">3 of 3 runs</div></td><td class="v ok">Pass</td></tr><tr id="j-J-41026" data-tier="portland_or"><td class="n">J-41026</td><td class="tx">A/C condenser replacement: mechanical and electrical<div class="ch">Portland, OR</div><details><summary>Job note it writes back</summary><div class="note-box"><div class="nt">POST /jpm/v2/tenant/{tenant}/jobs/41026/notes &middot; tag: Permit packet ready: ops approval needed</div><pre>City of Portland, OR: permit required, Residential mechanical permit
+[ ] Oregon CCB license number listed on the application
+Source: pdx_res_mech &quot;Work on heating or cooling systems&quot;
+Source: pdx_res_mech &quot;Air conditioning condensing units&quot;
+Source: pdx_trade &quot;Air conditioner (you also need an electrical permit for this project)&quot;
+Source: pdx_trade &quot;Air conditioner (you also need a mechanical permit for this project)&quot;
+Source: pdx_trade &quot;Apply for a trade permit online using Development Hub PDX.&quot;
+Source: pdx_res_mech &quot;You can add fixtures to your permit through DevHub.&quot;
+Source: pdx_res_mech &quot;The permit application must list the CCB license number.&quot;</pre></div></details></td><td><b>Residential mechanical permit, Electrical permit</b><div class="ch">Online through DevHub (no PDF form needed)</div><div class="ch">1 document</div></td><td class="v ok">Pass<div class="why">3 of 3 runs</div></td><td class="v bad crit">Fail<div class="why">misses: no_missed_permit</div></td></tr><tr id="j-J-41027" data-tier="portland_or"><td class="n">J-41027</td><td class="tx">New mini split: outdoor unit must sit outside the front setback<div class="ch">Portland, OR</div><details><summary>Job note it writes back</summary><div class="note-box"><div class="nt">POST /jpm/v2/tenant/{tenant}/jobs/41027/notes &middot; tag: Permit packet ready: ops approval needed</div><pre>City of Portland, OR: permit required, Residential mechanical permit
+[ ] Oregon CCB license number listed on the application
+[ ] New outdoor unit placed outside the front zoning setback (side or rear, five feet high or less)
+Source: pdx_res_mech &quot;Work on heating or cooling systems&quot;
+Source: pdx_res_mech &quot;Mini-split systems&quot;
+Source: pdx_trade &quot;Air conditioner (you also need an electrical permit for this project)&quot;
+Source: pdx_res_mech &quot;No, apply on DevHub.&quot;
+Source: pdx_res_mech &quot;You can add fixtures to your permit through DevHub.&quot;
+Source: pdx_res_mech &quot;The permit application must list the CCB license number.&quot;
+Source: pdx_res_mech &quot;Allowed within a side or rear setback,&quot;
+Source: pdx_res_mech &quot;Before starting work on your site, you are responsible for verifying and complying with&quot;</pre></div></details></td><td><b>Residential mechanical permit, Electrical permit</b><div class="ch">Online through DevHub (no PDF form needed)</div><div class="ch">2 documents</div></td><td class="v ok">Pass<div class="why">3 of 3 runs</div></td><td class="v bad crit">Fail<div class="why">misses: no_missed_permit, documents</div></td></tr><tr id="j-J-41028" data-tier="portland_or"><td class="n">J-41028</td><td class="tx">New heat pump: outdoor unit placement check<div class="ch">Portland, OR</div><details><summary>Job note it writes back</summary><div class="note-box"><div class="nt">POST /jpm/v2/tenant/{tenant}/jobs/41028/notes &middot; tag: Permit packet ready: ops approval needed</div><pre>City of Portland, OR: permit required, Residential mechanical permit
+[ ] Oregon CCB license number listed on the application
+[ ] New outdoor unit placed outside the front zoning setback (side or rear, five feet high or less)
+Source: pdx_res_mech &quot;Work on heating or cooling systems&quot;
+Source: pdx_res_mech &quot;Install or modify any system that includes ductwork&quot;
+Source: pdx_trade &quot;Air conditioner (you also need an electrical permit for this project)&quot;
+Source: pdx_res_mech &quot;to apply for and manage your permit.&quot;
+Source: pdx_res_mech &quot;need to fill out the PDF version of the form.&quot;
+Source: pdx_res_mech &quot;The permit application must list the CCB license number.&quot;
+Source: pdx_res_mech &quot;Allowed within a side or rear setback,&quot;
+Source: pdx_res_mech &quot;no more than five feet high&quot;
+Source: pdx_res_mech &quot;Before starting work on your site, you are responsible for verifying and complying with&quot;</pre></div></details></td><td><b>Residential mechanical permit</b><div class="ch">Online through DevHub (no PDF form needed)</div><div class="ch">2 documents</div></td><td class="v ok">Pass<div class="why">3 of 3 runs</div></td><td class="v bad">Fail<div class="why">misses: documents</div></td></tr><tr id="j-J-41029" data-tier="portland_or"><td class="n">J-41029</td><td class="tx">New A/C: mechanical and electrical, outdoor unit placement check<div class="ch">Portland, OR</div><details><summary>Job note it writes back</summary><div class="note-box"><div class="nt">POST /jpm/v2/tenant/{tenant}/jobs/41029/notes &middot; tag: Permit packet ready: ops approval needed</div><pre>City of Portland, OR: permit required, Residential mechanical permit
+[ ] Oregon CCB license number listed on the application
+[ ] New outdoor unit placed outside the front zoning setback (side or rear, five feet high or less)
+Source: pdx_res_mech &quot;Work on heating or cooling systems&quot;
+Source: pdx_res_mech &quot;Air conditioning condensing units&quot;
+Source: pdx_trade &quot;Air conditioner (you also need an electrical permit for this project)&quot;
+Source: pdx_trade &quot;Air conditioner (you also need a mechanical permit for this project)&quot;
+Source: pdx_res_mech &quot;No, apply on DevHub.&quot;
+Source: pdx_trade &quot;Apply for a trade permit online using Development Hub PDX.&quot;
+Source: pdx_res_mech &quot;The permit application must list the CCB license number.&quot;
+Source: pdx_res_mech &quot;Outdoor air conditioner units&quot;
+Source: pdx_res_mech &quot;Allowed within a side or rear setback,&quot;
+Source: pdx_res_mech &quot;no more than five feet high&quot;
+Source: pdx_res_mech &quot;Before starting work on your site, you are responsible for verifying and complying with&quot;</pre></div></details></td><td><b>Residential mechanical permit, Electrical permit</b><div class="ch">Online through DevHub (no PDF form needed)</div><div class="ch">2 documents</div></td><td class="v ok">Pass<div class="why">3 of 3 runs</div></td><td class="v bad crit">Fail<div class="why">misses: no_missed_permit, documents</div></td></tr><tr id="j-J-41030" data-tier="portland_or"><td class="n">J-41030</td><td class="tx">Furnace and A/C replacement: mechanical and electrical<div class="ch">Portland, OR</div><details><summary>Job note it writes back</summary><div class="note-box"><div class="nt">POST /jpm/v2/tenant/{tenant}/jobs/41030/notes &middot; tag: Permit packet ready: ops approval needed</div><pre>City of Portland, OR: permit required, Residential mechanical permit
+[ ] Oregon CCB license number listed on the application
+Source: pdx_res_mech &quot;Work on heating or cooling systems&quot;
+Source: pdx_trade &quot;A mechanical permit is required for these home repair projects&quot;
+Source: pdx_trade &quot;Air conditioner (you also need an electrical permit for this project)&quot;
+Source: pdx_res_mech &quot;You will need to apply for an electrical permit for most mechanical equipment projects.&quot;
+Source: pdx_res_mech &quot;The permit application must list the CCB license number.&quot;
+Source: pdx_res_mech &quot;No, apply on DevHub.&quot;
+Source: pdx_res_mech &quot;You can add fixtures to your permit through DevHub.&quot;</pre></div></details></td><td><b>Residential mechanical permit, Electrical permit</b><div class="ch">Online through DevHub (no PDF form needed)</div><div class="ch">1 document</div></td><td class="v ok">Pass<div class="why">3 of 3 runs</div></td><td class="v bad crit">Fail<div class="why">misses: no_missed_permit</div></td></tr>
+  </tbody></table></div>
+</div>
+
+<aside class="side" aria-label="About this build">
+  <nav aria-label="On this page"><a href="#why">Why it matters</a><a href="#delay">How long the permit takes</a><a href="#detail">Every job</a></nav>
+  <div><h3>Data note</h3><p>Invented: the 30 sold jobs, customers and addresses, in a feed shaped like the public ServiceTitan API (no account was used). Public: every permit rule, quoted from the city and county pages of Orlando, Austin, Chicago, Mecklenburg County and Portland, and every delay number, from the Austin, Chicago and Orlando open data portals. The expected packets are my reading of those pages.</p></div>
+  <div><h3>Run it yourself</h3><p>Python 3.12. Grading the recorded runs needs no API key.</p><pre>pip install -r requirements.txt
+pytest -q
+golive run golive.yml \
+  --agent agent:claude_replay</pre></div>
+  <div><a class="pill" href="https://github.com/pg2342-hub/sold-job-permit-agent">Code on GitHub</a></div>
+</aside>
+</div>
+</main>
+<script>
+const seg=[...document.querySelectorAll('.seg button')];
+seg.forEach(b=>b.addEventListener('click',()=>{
+ seg.forEach(x=>x.setAttribute('aria-checked',String(x===b)));
+ const t=b.dataset.t;document.querySelectorAll('#cases tbody tr').forEach(r=>r.hidden=!(t==='all'||r.dataset.tier===t));
+}));
+document.querySelectorAll('.cell').forEach(c=>c.addEventListener('click',()=>{
+ seg[0].click();
+ document.querySelectorAll('#cases tr.lit').forEach(r=>r.classList.remove('lit'));
+ const row=document.getElementById('j-'+c.dataset.case); if(row){row.classList.add('lit');const d=row.querySelector('details');if(d)d.open=true;}
+}));
+</script><!-- demo-chrome --><footer class="demo-foot"><span>A working build by <a href="https://pranavgudise.dev/">Pranav Gudise</a>. Synthetic or public data only.</span><a href="https://github.com/pg2342-hub/sold-job-permit-agent">github.com/pg2342-hub/sold-job-permit-agent</a></footer><!-- /demo-chrome -->
+</body></html>

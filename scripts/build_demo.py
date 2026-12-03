@@ -133,9 +133,6 @@ def main():
     cl_min = min(x["passed"] for x in cl["summary"]["by_run"])
     cl_crit = sum(x["critical"] for x in cl["summary"]["by_run"])
     tp1 = tp["summary"]["by_run"][0]
-    orl = next((c for c in delay["cities"] if c["city"].startswith("Orlando")), None)
-    aus = next((c for c in delay["cities"] if c["city"].startswith("Austin")), None)
-    chi = next((c for c in delay["cities"] if c["city"].startswith("Chicago")), None)
 
     page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sold job to permit packet</title>
@@ -147,6 +144,7 @@ def main():
 .stats div{{border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;padding:16px 18px}}
 .stats b{{display:block;font:300 30px/1.1 var(--serif);font-variant-numeric:tabular-nums}}
 .stats span{{color:var(--ink-2);font-size:14px}}
+#cases td.n{{white-space:nowrap}}
 .flow{{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0 0;padding:0;list-style:none;counter-reset:f}}
 .flow li{{border:1px solid var(--rule);border-radius:16px;padding:14px 16px;background:#f7f7f5;font-size:14px;color:var(--ink-2)}}
 .flow b{{display:block;font:300 19px/1.25 var(--serif);color:var(--ink);margin-bottom:4px}}
@@ -158,7 +156,7 @@ def main():
 .dmed b{{font:300 34px/1 var(--serif);font-variant-numeric:tabular-nums}}
 .dbar{{display:flex;height:34px;border-radius:8px;overflow:hidden;background:var(--paper);border:1px solid var(--rule)}}
 .seg-b{{display:flex;align-items:center;justify-content:center;font:500 12px/1 var(--mono);white-space:nowrap;overflow:hidden;min-width:0}}
-.b0{{background:var(--green-deep);color:var(--paper)}}.b1{{background:var(--green);color:var(--paper)}}
+.b0{{background:var(--green-deep);color:var(--paper)}}.b1{{background:color-mix(in srgb,var(--green) 55%,var(--paper));color:var(--ink)}}
 .b2{{background:var(--green-wash);color:var(--green-deep)}}.b3{{background:var(--rule);color:var(--ink)}}.b4{{background:var(--ink);color:var(--paper)}}
 .dleg i{{border:0}}.dleg i.b2{{border:1px solid var(--green)}}
 details{{margin-top:6px}}summary{{cursor:pointer;color:var(--ink-2);font-size:13px}}
@@ -181,7 +179,7 @@ details{{margin-top:6px}}summary{{cursor:pointer;color:var(--ink-2);font-size:13
 
 <div class="stats">
 <div><b>{cl_min} / 30</b><span>jobs right on the weakest of 3 live runs ({cl_crit} critical errors in all)</span></div>
-<div><b>{n_quotes}</b><span>quotes checked word for word against the city pages; {held} packet{"" if held == 1 else "s"} held for a person</span></div>
+<div><b>{n_quotes}</b><span>quotes over the 3 runs, each checked word for word against the city page; {held} packet{"" if held == 1 else "s"} held for a person</span></div>
 <div><b>${per_job:.2f}</b><span>model cost per sold job, at list price</span></div>
 <div><b>{med_lat:.0f} s</b><span>median time per job</span></div>
 </div>

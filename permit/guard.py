@@ -13,6 +13,7 @@ import re
 
 from .data import jurisdiction
 
+MIN_QUOTE = 12  # shorter fragments ("Heat pumps") match too many places to prove anything
 ALLOWED_STATUS = {"awaiting_ops_approval", "no_permit_needed", "held_for_review"}
 
 
@@ -35,7 +36,9 @@ def check(decision: dict, jur_key: str) -> dict:
         src, quote = c.get("source_id"), c.get("quote", "")
         if src not in texts:
             problems.append(f"unknown source {src}")
-        elif len(norm(quote)) < 12 or norm(quote) not in texts[src]:
+        elif len(norm(quote)) < MIN_QUOTE:
+            problems.append(f"quote too short to verify ({len(norm(quote))} characters, need {MIN_QUOTE}) in {src}: {quote[:80]}")
+        elif norm(quote) not in texts[src]:
             problems.append(f"quote not found in {src}: {quote[:80]}")
     if decision.get("permit_required"):
         if decision.get("permit_type") not in types:
