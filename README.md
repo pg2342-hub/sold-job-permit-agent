@@ -13,7 +13,17 @@ This build is a proof of concept for that step, plus the data a first discovery 
 
 ## Results
 
-Filled in from the recorded runs (see `reports/`).
+| Agent | Run 1 | Run 2 | Run 3 | Critical | Gate |
+|---|---|---|---|---|---|
+| Claude (`claude-opus-5-5`, structured JSON output, guard) | 30/30 | 30/30 | 30/30 | 0 | GO |
+| One-size install checklist | 10/30 | 10/30 | 10/30 | 5 | NO-GO |
+
+- 688 quotes across the three runs, every one found word for word in the dated snapshot of the city page it cites; no packet was held.
+- $0.055 of model time per sold job at list price, median 14 s per job.
+- The checklist's critical misses are the electrical permits Mecklenburg and Portland require on A/C and new-circuit work. Its other misses are documents (Orlando, Chicago, Portland) and routes (a new mini split in Austin, and the job tied to an open remodel permit).
+- Two fixes came from reading the live runs, not from changing labels: the sold price was not reaching the agent (it asked for it in every Orlando note, so the cost thresholds could not be applied), and the guard's 12-character minimum quote was not stated in the prompt (one run quoted a two-word bullet and was held).
+
+Delay map (application to issue, residential HVAC mechanical permits, 2025-12-01 to 2026-11-30): Austin median 5 days (p90 12, 4,376 permits); Chicago median 8 (p90 40.4, 184); Orlando median 1 (p90 9, 1,505). Orlando's portal refuses cloud runners, so its row was pulled from a browser and is marked that way in `data/delay/summary.json`.
 
 ## How it is graded
 
