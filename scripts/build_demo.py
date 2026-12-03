@@ -180,7 +180,7 @@ details{{margin-top:6px}}summary{{cursor:pointer;color:var(--ink-2);font-size:13
 <div class="stats">
 <div><b>{cl_min} / 30</b><span>jobs right on the weakest of 3 live runs ({cl_crit} critical errors in all)</span></div>
 <div><b>{n_quotes}</b><span>quotes over the 3 runs, each checked word for word against the city page; {held} packet{"" if held == 1 else "s"} held for a person</span></div>
-<div><b>${per_job:.2f}</b><span>model cost per sold job, at list price</span></div>
+<div><b>${per_job:.3f}</b><span>model cost per sold job, at list price</span></div>
 <div><b>{med_lat:.0f} s</b><span>median time per job</span></div>
 </div>
 
