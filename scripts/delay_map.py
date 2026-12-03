@@ -111,6 +111,7 @@ def city_summary(c: dict, start: str, end: str) -> dict:
         "p90_days": pct(days, 0.90) if days else None,
         "share_within_1_day": round(sum(d <= 1 for d in days) / len(days), 3) if days else None,
         "buckets": hist,
+        "pulled_on": dt.date.today().isoformat(),
     }
 
 
@@ -119,8 +120,19 @@ def main(end: str | None) -> None:
     start_d = end_d.replace(year=end_d.year - 1)
     out = {"window": {"issued_from": start_d.isoformat(), "issued_before": end_d.isoformat()},
            "pulled_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "cities": []}
+    prev = {}
+    if OUT.exists():
+        prev = {c["city"]: c for c in json.loads(OUT.read_text(encoding="utf-8")).get("cities", [])}
     for c in CITIES:
-        s = city_summary(c, start_d.isoformat(), end_d.isoformat())
+        try:
+            s = city_summary(c, start_d.isoformat(), end_d.isoformat())
+            s["pulled_by"] = "GitHub Actions"
+        except Exception as exc:  # noqa: BLE001 - some city firewalls refuse cloud runners
+            if c["city"] not in prev:
+                print(f"{c['city']}: FAILED ({exc}); no earlier pull to keep")
+                continue
+            s = prev[c["city"]]
+            print(f"{c['city']}: FAILED ({exc}); kept the pull from {s.get('pulled_on', 'earlier')}")
         print(f"{s['city']}: {s['permits']} permits, median {s['median_days']} days, p90 {s['p90_days']}")
         out["cities"].append(s)
     OUT.parent.mkdir(parents=True, exist_ok=True)
