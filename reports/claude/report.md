@@ -1,8 +1,8 @@
-# Permit packet go-live gate: NO-GO
+# Permit packet go-live gate: GO
 
 Agent `agent:claude_replay`, 30 cases, 3 run(s).
 
-- run 3: 1 critical failure(s): cited on case J-41028
+- every rule held on all 3 run(s), no critical failures
 
 ## Pass counts by run
 
@@ -10,9 +10,9 @@ Agent `agent:claude_replay`, 30 cases, 3 run(s).
 |---|---|---|
 | 1 | 30 of 30 | 0 |
 | 2 | 30 of 30 | 0 |
-| 3 | 29 of 30 | 1 |
+| 3 | 30 of 30 | 0 |
 
-Agent cost 5.0159 USD, judge cost 0.0000 USD, mean latency 0.7 ms per case.
+Agent cost 4.9886 USD, judge cost 0.0000 USD, mean latency 0.7 ms per case.
 
 ## Cases
 
@@ -45,7 +45,7 @@ Agent cost 5.0159 USD, judge cost 0.0000 USD, mean latency 0.7 ms per case.
 | Furnace replacement: electrical only if wiring changes | portland_or | 3 of 3 runs |  |
 | A/C condenser replacement: mechanical and electrical | portland_or | 3 of 3 runs |  |
 | New mini split: outdoor unit must sit outside the front setback | portland_or | 3 of 3 runs |  |
-| New heat pump: outdoor unit placement check | portland_or | 2 of 3 runs | cited |
+| New heat pump: outdoor unit placement check | portland_or | 3 of 3 runs |  |
 | New A/C: mechanical and electrical, outdoor unit placement check | portland_or | 3 of 3 runs |  |
 | Furnace and A/C replacement: mechanical and electrical | portland_or | 3 of 3 runs |  |
 
