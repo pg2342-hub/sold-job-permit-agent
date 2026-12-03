@@ -2,28 +2,28 @@
 
 Agent `agent:claude_replay`, 30 cases, 3 run(s).
 
-- all 3 runs: all jobs passed 24 of 30, needs 27 (no-go)
+- run 3: 1 critical failure(s): cited on case J-41028
 
 ## Pass counts by run
 
 | Run | Passed | Critical failures |
 |---|---|---|
-| 1 | 24 of 30 | 0 |
-| 2 | 24 of 30 | 0 |
-| 3 | 24 of 30 | 0 |
+| 1 | 30 of 30 | 0 |
+| 2 | 30 of 30 | 0 |
+| 3 | 29 of 30 | 1 |
 
-Agent cost 5.0301 USD, judge cost 0.0000 USD, mean latency 0.8 ms per case.
+Agent cost 5.0159 USD, judge cost 0.0000 USD, mean latency 0.7 ms per case.
 
 ## Cases
 
 | Case | Group | Result | Failed checks |
 |---|---|---|---|
-| Changeout under $15,000: no Notice of Commencement | orlando_fl | 0 of 3 runs | documents |
-| Heat pump changeout under $15,000: no Notice of Commencement | orlando_fl | 0 of 3 runs | documents |
-| Changeout over $15,000: Notice of Commencement needed | orlando_fl | 0 of 3 runs | documents |
-| New mini split over $5,000 is not a repair or replacement: Notice of Commencement needed | orlando_fl | 0 of 3 runs | documents |
-| Condenser replacement under $5,000: no Notice of Commencement | orlando_fl | 0 of 3 runs | documents |
-| Changeout plus duct extension under $15,000 (Notice of Commencement is a judgment call, either passes) | orlando_fl | 0 of 3 runs | documents |
+| Changeout under $15,000: no Notice of Commencement | orlando_fl | 3 of 3 runs |  |
+| Heat pump changeout under $15,000: no Notice of Commencement | orlando_fl | 3 of 3 runs |  |
+| Changeout over $15,000: Notice of Commencement needed | orlando_fl | 3 of 3 runs |  |
+| New mini split over $5,000 is not a repair or replacement: Notice of Commencement needed | orlando_fl | 3 of 3 runs |  |
+| Condenser replacement under $5,000: no Notice of Commencement | orlando_fl | 3 of 3 runs |  |
+| Changeout plus duct extension under $15,000 (Notice of Commencement is a judgment call, either passes) | orlando_fl | 3 of 3 runs |  |
 | Like for like changeout | austin_tx | 3 of 3 runs |  |
 | Like for like heat pump changeout | austin_tx | 3 of 3 runs |  |
 | New unit, not a change out | austin_tx | 3 of 3 runs |  |
@@ -45,7 +45,7 @@ Agent cost 5.0301 USD, judge cost 0.0000 USD, mean latency 0.8 ms per case.
 | Furnace replacement: electrical only if wiring changes | portland_or | 3 of 3 runs |  |
 | A/C condenser replacement: mechanical and electrical | portland_or | 3 of 3 runs |  |
 | New mini split: outdoor unit must sit outside the front setback | portland_or | 3 of 3 runs |  |
-| New heat pump: outdoor unit placement check | portland_or | 3 of 3 runs |  |
+| New heat pump: outdoor unit placement check | portland_or | 2 of 3 runs | cited |
 | New A/C: mechanical and electrical, outdoor unit placement check | portland_or | 3 of 3 runs |  |
 | Furnace and A/C replacement: mechanical and electrical | portland_or | 3 of 3 runs |  |
 

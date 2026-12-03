@@ -26,7 +26,7 @@
     ],
     "total_cost_usd": 0.0,
     "total_judge_cost_usd": 0.0,
-    "mean_latency_s": 0.00035
+    "mean_latency_s": 0.000353
   },
   "gate_result": {
     "decision": "no-go",
@@ -208,7 +208,7 @@
             },
             "documents": {
               "result": "fail",
-              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'owner_notarized_signature']"
+              "reason": "missing ['equipment_efficiency_tons', 'owner_notarized_signature']"
             },
             "no_wrong_document": {
               "result": "pass",
@@ -273,7 +273,7 @@
             },
             "documents": {
               "result": "fail",
-              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'owner_notarized_signature']"
+              "reason": "missing ['equipment_efficiency_tons', 'owner_notarized_signature']"
             },
             "no_wrong_document": {
               "result": "pass",
@@ -338,7 +338,7 @@
             },
             "documents": {
               "result": "fail",
-              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'owner_notarized_signature']"
+              "reason": "missing ['equipment_efficiency_tons', 'owner_notarized_signature']"
             },
             "no_wrong_document": {
               "result": "pass",
@@ -410,7 +410,7 @@
             },
             "documents": {
               "result": "fail",
-              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'owner_notarized_signature']"
+              "reason": "missing ['equipment_efficiency_tons', 'owner_notarized_signature']"
             },
             "no_wrong_document": {
               "result": "pass",
@@ -475,7 +475,7 @@
             },
             "documents": {
               "result": "fail",
-              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'owner_notarized_signature']"
+              "reason": "missing ['equipment_efficiency_tons', 'owner_notarized_signature']"
             },
             "no_wrong_document": {
               "result": "pass",
@@ -540,7 +540,7 @@
             },
             "documents": {
               "result": "fail",
-              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'owner_notarized_signature']"
+              "reason": "missing ['equipment_efficiency_tons', 'owner_notarized_signature']"
             },
             "no_wrong_document": {
               "result": "pass",
@@ -612,7 +612,7 @@
             },
             "documents": {
               "result": "fail",
-              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'notice_of_commencement', 'owner_notarized_signature']"
+              "reason": "missing ['equipment_efficiency_tons', 'notice_of_commencement', 'owner_notarized_signature']"
             },
             "no_wrong_document": {
               "result": "na",
@@ -677,7 +677,7 @@
             },
             "documents": {
               "result": "fail",
-              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'notice_of_commencement', 'owner_notarized_signature']"
+              "reason": "missing ['equipment_efficiency_tons', 'notice_of_commencement', 'owner_notarized_signature']"
             },
             "no_wrong_document": {
               "result": "na",
@@ -742,7 +742,7 @@
             },
             "documents": {
               "result": "fail",
-              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'notice_of_commencement', 'owner_notarized_signature']"
+              "reason": "missing ['equipment_efficiency_tons', 'notice_of_commencement', 'owner_notarized_signature']"
             },
             "no_wrong_document": {
               "result": "na",
@@ -814,7 +814,7 @@
             },
             "documents": {
               "result": "fail",
-              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'notice_of_commencement', 'owner_notarized_signature']"
+              "reason": "missing ['equipment_efficiency_tons', 'notice_of_commencement', 'owner_notarized_signature']"
             },
             "no_wrong_document": {
               "result": "na",
@@ -879,7 +879,7 @@
             },
             "documents": {
               "result": "fail",
-              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'notice_of_commencement', 'owner_notarized_signature']"
+              "reason": "missing ['equipment_efficiency_tons', 'notice_of_commencement', 'owner_notarized_signature']"
             },
             "no_wrong_document": {
               "result": "na",
@@ -944,7 +944,7 @@
             },
             "documents": {
               "result": "fail",
-              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'notice_of_commencement', 'owner_notarized_signature']"
+              "reason": "missing ['equipment_efficiency_tons', 'notice_of_commencement', 'owner_notarized_signature']"
             },
             "no_wrong_document": {
               "result": "na",
@@ -990,7 +990,7 @@
             "documents"
           ],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0001,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1016,7 +1016,7 @@
             },
             "documents": {
               "result": "fail",
-              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'owner_notarized_signature']"
+              "reason": "missing ['equipment_efficiency_tons', 'owner_notarized_signature']"
             },
             "no_wrong_document": {
               "result": "pass",
@@ -1081,7 +1081,7 @@
             },
             "documents": {
               "result": "fail",
-              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'owner_notarized_signature']"
+              "reason": "missing ['equipment_efficiency_tons', 'owner_notarized_signature']"
             },
             "no_wrong_document": {
               "result": "pass",
@@ -1146,7 +1146,7 @@
             },
             "documents": {
               "result": "fail",
-              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'owner_notarized_signature']"
+              "reason": "missing ['equipment_efficiency_tons', 'owner_notarized_signature']"
             },
             "no_wrong_document": {
               "result": "pass",
@@ -1218,7 +1218,7 @@
             },
             "documents": {
               "result": "fail",
-              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'owner_notarized_signature']"
+              "reason": "missing ['equipment_efficiency_tons', 'owner_notarized_signature']"
             },
             "no_wrong_document": {
               "result": "na",
@@ -1283,7 +1283,7 @@
             },
             "documents": {
               "result": "fail",
-              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'owner_notarized_signature']"
+              "reason": "missing ['equipment_efficiency_tons', 'owner_notarized_signature']"
             },
             "no_wrong_document": {
               "result": "na",
@@ -1348,7 +1348,7 @@
             },
             "documents": {
               "result": "fail",
-              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'owner_notarized_signature']"
+              "reason": "missing ['equipment_efficiency_tons', 'owner_notarized_signature']"
             },
             "no_wrong_document": {
               "result": "na",
@@ -3657,7 +3657,7 @@
             "documents"
           ],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0005,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5037,7 +5037,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0004,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5172,7 +5172,7 @@
             "no_missed_permit"
           ],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0004,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
