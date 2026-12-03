@@ -64,14 +64,31 @@ def prompt(job_id: int) -> tuple[dict, str]:
     return view, "\n\n".join(parts)
 
 
+def _closed(schema: dict) -> dict:
+    """Structured outputs need every object closed and every property required."""
+    if schema.get("type") == "object":
+        schema = {**schema, "additionalProperties": False, "required": list(schema["properties"]),
+                  "properties": {k: _closed(v) for k, v in schema["properties"].items()}}
+    elif schema.get("type") == "array":
+        schema = {**schema, "items": _closed(schema["items"])}
+    return schema
+
+
+SCHEMA = _closed(TOOL["input_schema"])
+
+
 def decide(job_id: int, client) -> tuple[dict, dict]:
     view, text = prompt(job_id)
     t0 = time.time()
-    msg = client.messages.create(model=MODEL, max_tokens=4000, system=SYSTEM, tools=[TOOL],
-                                 tool_choice={"type": "tool", "name": "submit_packet"},
-                                 messages=[{"role": "user", "content": text}])
-    block = next(b for b in msg.content if b.type == "tool_use")
+    # The answer comes back as JSON held to SCHEMA (structured outputs), not as a forced tool call.
+    with client.messages.stream(model=MODEL, max_tokens=32000, system=SYSTEM,
+                                output_config={"effort": "high", "format": {"type": "json_schema", "schema": SCHEMA}},
+                                messages=[{"role": "user", "content": text}]) as stream:
+        msg = stream.get_final_message()
+    if msg.stop_reason != "end_turn":
+        raise RuntimeError(f"stop_reason {msg.stop_reason}")
+    body = next(b.text for b in msg.content if b.type == "text")
     usage = {"model": msg.model, "input_tokens": msg.usage.input_tokens, "output_tokens": msg.usage.output_tokens,
              "latency_s": round(time.time() - t0, 2)}
     usage["cost_usd"] = round(usage["input_tokens"] * PRICE_IN + usage["output_tokens"] * PRICE_OUT, 5)
-    return dict(block.input), usage
+    return json.loads(body), usage

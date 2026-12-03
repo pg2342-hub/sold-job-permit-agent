@@ -45,6 +45,9 @@ def main(run: int, workers: int) -> None:
     (OUT / f"run_{run}.jsonl").write_text("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in res), encoding="utf-8")
     cost = sum(x["usage"]["cost_usd"] for x in res)
     print(f"run_{run}: {len(res)} jobs, ${cost:.3f}, errors {sum('error' in x for x in res)}")
+    errors = [x["error"] for x in res if "error" in x]
+    if len(errors) > 3:
+        sys.exit(f"{len(errors)} jobs failed, first: {errors[0][:300]}")
 
 
 if __name__ == "__main__":
