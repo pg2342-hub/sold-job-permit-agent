@@ -1,0 +1,121 @@
+Mechanical (HVAC) Work
+Mechanical (HVAC) Work
+The Express Permit Program offers a streamlined way to obtain a permit for common types of work involving heating, ventilation, air conditioning, and refrigeration systems and equipment, which is often called HVAC work.
+Eligibility Summary
+Additional terms, conditions, and limitations may apply.
+Eligible
+Replacing existing mechanical (heating, ventilation, or air conditioning or “HVAC”) equipment with equipment performing the same function (OK to change energy source)
+Installing a new heat pump or air conditioning system serving a single residential or nonresidential unit, based on appropriate HVAC load calculations
+With a structural evaluation letter prepared by an Illinois-licensed architect or structural engineer:
+Installing or replacing rooftop equipment
+Installing or replacing equipment attached to a truss
+With specifications prepared by an Illinois-licensed architect, structural engineer, or professional engineer:
+Installing new refrigeration equipment serving more than one residential or nonresidential unit
+Installing new refrigeration equipment for food cooling
+Not Eligible
+Installing a new type of mechanical equipment not specifically identified in the “eligible” section (for example, installing an exhaust hood where one did not exist)
+Reconfiguring existing commercial kitchen exhaust ductwork
+Performing mechanical (HVAC) work in a hazardous (Group H) or institutional (Group I) occupancy
+Installing new refrigeration equipment in an educational (Group E), factory/industrial (Group F), or storage (Group S) occupancy
+Creating a new or expanded penetration or opening in a wall or floor that separates a residential unit or non-residential unit from another unit, a shared corridor, or a stairway
+Installing any piping, ductwork, or equipment in an enclosed exit stairway or other type of exit
+Installing equipment that does not meet the minimum energy efficiency requirements of the Chicago Energy Transformation Code
+When is a building permit not required?
+Before beginning an Express Permit Program application for mechanical (HVAC) work, please review:
+What Types of Work Do Not Require a Building Permit? : Mechanical (HVAC) Work
+Important Considerations
+Terms and conditions
+See the full
+Terms and Conditions for Express Permit Program : Mechanical (HVAC) Work
+for further limitations on this type of permit.
+Before You Apply
+Before you start the online application, you should have:
+Property address
+Property PIN (lookup available on
+Cook County Assessor website
+)
+Property owner: name and contact information
+Designated emergency contact
+Basic info about the main building on the property (number of stories, number/type of units)
+Details of the proposed mechanical (HVAC) work
+Required documents (
+see below
+)
+Required contractor (
+see below
+): exact name or Chicago license number
+Required design professional (
+if any, see below
+): exact name or Illinois license number
+Required Documents
+All applications
+For all applications, you must upload:
+Existing condition photograph
+(at least 1)
+Energy and water efficiency compliance form
+Extension or reconfiguration of ductwork, hydronic piping, or gas piping
+If the scope of work includes extension or reconfiguration of ductwork, hydronic piping, or gas piping, you must upload:
+HVAC drawing or diagram illustrating the requested scope of work
+This drawing may be prepared by the contractor or any responsible person. The drawing must indicate materials, dimensions, and include other appropriate notes.
+Rooftop equipment or equipment attached to a truss
+If the scope of work includes installation or replacement of rooftop equipment or equipment attached to a truss, you must upload:
+Drawings prepared by an Illinois-licensed architect or structural engineer
+Instead of drawings, you may also provide an existing condition evaluation letter, signed and sealed by an Illinois-licensed architect or structural engineer, stating the weight of the new equipment and confirming that the existing structure is sufficient to support it.
+New air conditioning/refrigeration equipment
+If the scope of work includes installation of a new (not replacement) heat pump or equipment for air conditioning serving only one residential unit or tenant space, you must upload:
+HVAC load calculation
+Site plan, drawn to scale
+If the scope of work includes installation of a new (not replacement) chiller, cooling tower, or air-handling equipment serving more than one residential unit or tenant space, you must upload:
+Drawings prepared by an Illinois-licensed architect or structural engineer
+HVAC load calculation
+Site plan, drawn to scale
+If the scope of work includes installation of a new (not replacement) refrigeration equipment to serve food cooling, you must upload:
+Drawings prepared by an Illinois-licensed architect or structural engineer
+Site plan, drawn to scale
+The site plan may be prepared by any responsible person. It must indicate the location and dimensions of new equipment relative to the existing building and property lines. The HVAC load calculation may be prepared by any responsible person in accordance with industry standards, such as ACCA Manual J for residential load calculations.
+Work on, over, or below public street or sidewalk
+If the work to be permitted will be partially or completely on, over, or below a public street, sidewalk, or alley (the “public way”), you must upload:
+Copy of related permit or approval
+Depending on the type of use of the public way, this permit or similar authorization for work in the public way might be issued by the Department of Transportation (CDOT), Department of Business Affairs and Consumer Protection (BACP), or Department of Cultural Affairs and Special Events (DCASE).
+Work on condominium property
+If the work to be permitted is on property that is part of a condominium association (including work in an individually owned condominium unit) you must upload:
+Condominium association approval letter
+This letter must briefly describe the work to be performed (example: interior renovations in unit 9A) and be signed by an authorized representative of the condominium association, such a property manager or officer of the association.
+Project owned by a government entity
+If the work to be permitted in being undertaken by or for a local, state, or federal government entity (such as Chicago Public Schools) you must upload:
+Government ownership or funding letter
+If the government entity has a permit fee waiver ordinance, include a copy of that ordinance as part of this upload.
+Project receiving construction funding from a government entity
+If the work to be permitted or is receiving construction funding from a government entity (such as a Small Business Improvement Fund grant) you must upload:
+Government ownership or funding letter
+The letter must be from the government entity providing the construction funding.
+Work required to address fire damage
+If work is required to address fire damage, you must have the Department of Buildings assess the scope of fire damage before you apply for a building permit. The Department’s assessment will be documented on a form called the “Tax and Demolition Form,” per the Illinois Insurance Code. You must upload:
+Tax and demolition form
+Property owner as general contractor
+If the property owner will be acting as general contractor, you must upload:
+Owner as contractor form (Form 401)
+Copy of government issued identification
+The government issued identification must show that the property owner lives at the address where work will be performed.
+Required Contractor
+For all applications:
+A licensed general contractor (Class A, B, C, D, or E, based on total project cost)
+(In some cases, an owner may act as general contractor. For more information, see:
+Does my project require a licensed general contractor?
+)
+If a subcontractor will be responsible for scheduling permit inspections, that subcontractor must be listed as an “Other Construction Subcontractor.” Only companies that have a
+general
+contractor license can be added as “Other Construction Subcontractor.”
+Required Design Professional
+A structural evaluation letter prepared by an Illinois-licensed architect or structural engineer is required if:
+Mechanical equipment will be installed on a rooftop
+Mechanical equipment or ductwork will be attached to a truss
+Drawings and calculations prepared by an Illinois-licensed architect or structural engineer are required for:
+New refrigeration equipment serving more than one residential or non-residential unit
+New refrigeration equipment for food cooling purposes
+That architect or engineer must be identified in the Additional Applicants section of the application.
+Ordinances and Rules
+Chicago Construction Codes Administrative Provisions, Section 14A-12-1204.2 (Stand-alone permit fees)
+2022 Chicago Energy Transformation Code, Chapter 14N-C5 (Commercial buildings—Existing buildings)
+2022 Chicago Energy Transformation Code, Chapter 14N-R5 (Residential buildings—Existing buildings)
+2019 Chicago Building Rehabilitation Code, Section 14R-4-407 (Repairs—Mechanical)
