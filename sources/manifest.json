@@ -5,6 +5,12 @@
     "chars": 21886,
     "sha256": "b265ea26b5f16155"
   },
+  "aus_final_checklist": {
+    "url": "https://austin.widen.net/view/pdf/mihmwh7a1i/RES_MechanicalFinalInspectionChecklist.pdf?t.download=true",
+    "fetched": "2026-12-03",
+    "chars": 959,
+    "sha256": "7d4f207ea1887c51"
+  },
   "chi_epp_mech": {
     "url": "https://chicago.gov/city/en/sites/guide-to-building-permits/home/instructions/EPP/MECH.html",
     "fetched": "2026-12-03",
@@ -35,8 +41,14 @@
     "chars": 3320,
     "sha256": "279a92a8ff8d3502"
   },
-  "orl_residential": {
-    "url": "https://www.orlando.gov/Building-Development/Permits-Inspections/Get-a-Permit/Permitting-Checklists/Residential-Permitting-Requirements",
+  "orl_mech_form": {
+    "url": "https://www.orlando.gov/files/sharedassets/public/v/2/departments/edv/permitting-services-division/bld/mechanical-permit-form-12.24.pdf",
+    "fetched": "2026-12-03",
+    "chars": 3535,
+    "sha256": "0e8e5922d1684274"
+  },
+  "orl_noc": {
+    "url": "https://www.orlando.gov/Building-Development/Permits-Inspections/File-a-Recorded-Notice-of-Commencement",
     "fetched": "2026-12-03",
     "chars": 20,
     "sha256": "c887f134c26ea831"
