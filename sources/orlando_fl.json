@@ -3,13 +3,13 @@
   "sources": [
     {
       "id": "orl_mech_form",
-      "title": "Mechanical Permit Application (PDF)",
-      "url": "https://www.orlando.gov/files/sharedassets/public/departments/edv/permitting-services-division/bld/mechanical-permit-form-3.2023.pdf"
+      "title": "Mechanical Permit Application (PDF, rev. 12.24)",
+      "url": "https://www.orlando.gov/files/sharedassets/public/v/2/departments/edv/permitting-services-division/bld/mechanical-permit-form-12.24.pdf"
     },
     {
-      "id": "orl_residential",
-      "title": "Residential Permitting Requirements",
-      "url": "https://www.orlando.gov/Building-Development/Permits-Inspections/Get-a-Permit/Permitting-Checklists/Residential-Permitting-Requirements"
+      "id": "orl_noc",
+      "title": "File a Recorded Notice of Commencement",
+      "url": "https://www.orlando.gov/Building-Development/Permits-Inspections/File-a-Recorded-Notice-of-Commencement"
     }
   ],
   "permit_types": [

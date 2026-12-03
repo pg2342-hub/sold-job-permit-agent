@@ -7,14 +7,9 @@
       "url": "https://austintexas.gov/development-services/apply-standalone-permit"
     },
     {
-      "id": "aus_mech_request",
-      "title": "Mechanical Permit Request (PDF)",
-      "url": "https://austintexas.gov/sites/default/files/files/Development_Services/SC_MechanicalPermitRequest.pdf"
-    },
-    {
       "id": "aus_final_checklist",
       "title": "Residential Mechanical Final Inspection Checklist (PDF)",
-      "url": "https://austintexas.gov/sites/default/files/files/Development_Services/RES_MechanicalFinalInspectionChecklist.pdf"
+      "url": "https://austin.widen.net/view/pdf/mihmwh7a1i/RES_MechanicalFinalInspectionChecklist.pdf?t.download=true"
     }
   ],
   "permit_types": [
@@ -30,29 +25,25 @@
   "routes": [
     {
       "id": "standalone_change_out",
-      "label": "Standalone trade permit: Plumbing and Mechanical, Change Out"
+      "label": "Stand-alone trade permit, list item: Plumbing and Mechanical: Change Out"
     },
     {
-      "id": "standalone_mechanical",
-      "label": "Standalone trade permit: Mechanical work unrelated to a building permit"
+      "id": "standalone_emp",
+      "label": "Stand-alone trade permit, list item: Electrical, Mechanical, and Plumbing (inside Austin jurisdiction)"
     },
     {
-      "id": "not_eligible_standalone",
-      "label": "Not eligible for a standalone trade permit; needs plan review or a building permit first"
+      "id": "residential_plan_review",
+      "label": "Not stand-alone: goes through Residential Plan Review first (tied to building work or an active building permit)"
     }
   ],
   "documents": [
     {
-      "id": "mech_permit_request",
-      "label": "Mechanical Permit Request form"
-    },
-    {
-      "id": "master_license_holder",
-      "label": "Master License Holder for Mechanical named on the request"
+      "id": "registered_trade_contractor",
+      "label": "Licensed, registered mechanical contractor requests and is assigned to the permit"
     },
     {
       "id": "duct_test_report",
-      "label": "Approved third-party duct test report on site for final inspection"
+      "label": "Approved third-party duct test report available at final inspection"
     },
     {
       "id": "install_instructions_on_site",

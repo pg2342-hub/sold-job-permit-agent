@@ -10,17 +10,12 @@
       "id": "pdx_trade",
       "title": "Trade permits",
       "url": "https://www.portland.gov/ppd/do-you-need-permit/trade-permits"
-    },
-    {
-      "id": "pdx_bds_mech_app",
-      "title": "Mechanical permit application",
-      "url": "https://www.portland.gov/bds/mechanical-permit-application"
     }
   ],
   "permit_types": [
     {
       "id": "mechanical",
-      "label": "Mechanical permit"
+      "label": "Residential mechanical permit"
     },
     {
       "id": "electrical",
@@ -30,25 +25,21 @@
   "routes": [
     {
       "id": "online_devhub",
-      "label": "Online through DevHub"
+      "label": "Online through DevHub (no PDF form needed)"
     },
     {
-      "id": "pdf_with_site_plan",
-      "label": "PDF application with a site plan (not available online)"
+      "id": "email_pdf",
+      "label": "PDF form emailed to the trade permits inbox"
     }
   ],
   "documents": [
     {
-      "id": "mech_application",
-      "label": "Mechanical Permit Application"
-    },
-    {
       "id": "ccb_license_number",
-      "label": "Oregon CCB license number on the application"
+      "label": "Oregon CCB license number listed on the application"
     },
     {
-      "id": "site_plan",
-      "label": "Site plan with the mechanical permit application"
+      "id": "outdoor_setback_check",
+      "label": "New outdoor unit placed outside the front zoning setback (side or rear, five feet high or less)"
     }
   ]
 }
