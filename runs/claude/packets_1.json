@@ -3,300 +3,300 @@
     "jobId": 41001,
     "endpoint": "POST /jpm/v2/tenant/{tenant}/jobs/41001/notes",
     "body": {
-      "text": "City of Orlando, FL: no permit required",
+      "text": "City of Orlando, FL: permit required, Mechanical permit\n[ ] Mechanical Permit Application form\n[ ] Efficiency rating (SEER, EER, HSPF or COP) and total tons on the form\n[ ] Notarized owner signature (work not part of an issued building permit)\nSource: orl_mech_form \"Alteration New Repair/Replace\"\nSource: orl_mech_form \"I also agree to conform to all City Ordinances regulating the installation of mechanical work and equipment.\"\nSource: orl_mech_form \"For digital plans review, please email this application to digitalpermits@orlando.gov\"\nSource: orl_mech_form \"Efficiency Rating: EER COP SEER HSPF\"\nSource: orl_mech_form \"Duct Work Only? (Y/N)Total # of Units: Total # of Tons:\"\nSource: orl_mech_form \"NOTARIZED OWNER SIGNATURE REQUIRED ONLY IF THIS WORK IS NOT\nPART OF A PROJECT WITH AN ISSUED BUILDING PERMIT.\"\nSource: orl_mech_form \"A Notice of Commencement is not required to Repair/Replace an existing heating or air conditioning system in an amount less than $15,000.\"\nSource: orl_mech_form \"Owner furnished equipment and materials must be included in Estimated Construction Cost.\"",
       "pinToTop": true
     },
-    "tag": "Permit check held for review",
-    "status": "held_for_review"
+    "tag": "Permit packet ready: ops approval needed",
+    "status": "awaiting_ops_approval"
   },
   {
     "jobId": 41002,
     "endpoint": "POST /jpm/v2/tenant/{tenant}/jobs/41002/notes",
     "body": {
-      "text": "City of Orlando, FL: no permit required",
+      "text": "City of Orlando, FL: permit required, Mechanical permit\n[ ] Mechanical Permit Application form\n[ ] Efficiency rating (SEER, EER, HSPF or COP) and total tons on the form\n[ ] Notarized owner signature (work not part of an issued building permit)\nSource: orl_mech_form \"I also agree to conform to all City Ordinances regulating the installation of mechanical work\"\nSource: orl_mech_form \"For digital plans review, please email this application to digitalpermits@orlando.gov\"\nSource: orl_mech_form \"Efficiency Rating: EER COP SEER HSPF\"\nSource: orl_mech_form \"Total # of Units: Total # of Tons:\"\nSource: orl_mech_form \"NOTARIZED OWNER SIGNATURE REQUIRED ONLY IF THIS WORK IS NOT\"\nSource: orl_mech_form \"A Notice of Commencement is not required to Repair/Replace an existing heating or air conditioning\"\nSource: orl_mech_form \"Owner furnished equipment and materials must be included in Estimated Construction Cost.\"",
       "pinToTop": true
     },
-    "tag": "Permit check held for review",
-    "status": "held_for_review"
+    "tag": "Permit packet ready: ops approval needed",
+    "status": "awaiting_ops_approval"
   },
   {
     "jobId": 41003,
     "endpoint": "POST /jpm/v2/tenant/{tenant}/jobs/41003/notes",
     "body": {
-      "text": "City of Orlando, FL: no permit required",
+      "text": "City of Orlando, FL: permit required, Mechanical permit\n[ ] Mechanical Permit Application form\n[ ] Efficiency rating (SEER, EER, HSPF or COP) and total tons on the form\n[ ] Notarized owner signature (work not part of an issued building permit)\nSource: orl_mech_form \"Alteration New Repair/Replace\"\nSource: orl_mech_form \"*For digital plans review, please email this application to digitalpermits@orlando.gov\"\nSource: orl_mech_form \"Duct Work Only? (Y/N)Total # of Units: Total # of Tons:\"\nSource: orl_mech_form \"Efficiency Rating: EER COP SEER HSPF\"\nSource: orl_mech_form \"NOTARIZED OWNER SIGNATURE REQUIRED ONLY IF THIS WORK IS NOT\"\nSource: orl_mech_form \"estimated cost of this job is greater than $5,000 and not related to a Building Permit, a certified copy of the\"\nSource: orl_mech_form \"A Notice of Commencement is not required to Repair/Replace an existing heating or air conditioning\"\nSource: orl_mech_form \"Note: Owner furnished equipment and materials must be included in Estimated Construction Cost.\"",
       "pinToTop": true
     },
-    "tag": "Permit check held for review",
-    "status": "held_for_review"
+    "tag": "Permit packet ready: ops approval needed",
+    "status": "awaiting_ops_approval"
   },
   {
     "jobId": 41004,
     "endpoint": "POST /jpm/v2/tenant/{tenant}/jobs/41004/notes",
     "body": {
-      "text": "City of Orlando, FL: no permit required",
+      "text": "City of Orlando, FL: permit required, Mechanical permit\n[ ] Mechanical Permit Application form\n[ ] Efficiency rating (SEER, EER, HSPF or COP) and total tons on the form\n[ ] Notarized owner signature (work not part of an issued building permit)\nSource: orl_mech_form \"I also agree to conform to all City Ordinances regulating the installation of mechanical work and equipment.\"\nSource: orl_mech_form \"Package RTU Mini Split\"\nSource: orl_mech_form \"For digital plans review, please email this application to digitalpermits@orlando.gov\"\nSource: orl_mech_form \"Efficiency Rating: EER COP SEER HSPF\"\nSource: orl_mech_form \"Total # of Units: Total # of Tons:\"\nSource: orl_mech_form \"NOTARIZED OWNER SIGNATURE REQUIRED ONLY IF THIS WORK IS NOT\"\nSource: orl_mech_form \"estimated cost of this job is greater than $5,000 and not related to a Building Permit, a certified copy of the\"\nSource: orl_mech_form \"A Notice of Commencement is not required to Repair/Replace an existing heating or air conditioning\"\nSource: orl_mech_form \"Note: Owner furnished equipment and materials must be included in Estimated Construction Cost.\"",
       "pinToTop": true
     },
-    "tag": "Permit check held for review",
-    "status": "held_for_review"
+    "tag": "Permit packet ready: ops approval needed",
+    "status": "awaiting_ops_approval"
   },
   {
     "jobId": 41005,
     "endpoint": "POST /jpm/v2/tenant/{tenant}/jobs/41005/notes",
     "body": {
-      "text": "City of Orlando, FL: no permit required",
+      "text": "City of Orlando, FL: permit required, Mechanical permit\n[ ] Mechanical Permit Application form\n[ ] Efficiency rating (SEER, EER, HSPF or COP) and total tons on the form\n[ ] Notarized owner signature (work not part of an issued building permit)\nSource: orl_mech_form \"Alteration New Repair/Replace\"\nSource: orl_mech_form \"For digital plans review, please email this application to digitalpermits@orlando.gov\"\nSource: orl_mech_form \"Efficiency Rating: EER COP SEER HSPF\"\nSource: orl_mech_form \"Total # of Units: Total # of Tons:\"\nSource: orl_mech_form \"NOTARIZED OWNER SIGNATURE REQUIRED ONLY IF THIS WORK IS NOT\"\nSource: orl_mech_form \"A Notice of Commencement is not required to Repair/Replace an existing heating or air conditioning system in an amount less than $15,000.\"\nSource: orl_mech_form \"Note: Owner furnished equipment and materials must be included in Estimated Construction Cost.\"",
       "pinToTop": true
     },
-    "tag": "Permit check held for review",
-    "status": "held_for_review"
+    "tag": "Permit packet ready: ops approval needed",
+    "status": "awaiting_ops_approval"
   },
   {
     "jobId": 41006,
     "endpoint": "POST /jpm/v2/tenant/{tenant}/jobs/41006/notes",
     "body": {
-      "text": "City of Orlando, FL: no permit required",
+      "text": "City of Orlando, FL: permit required, Mechanical permit\n[ ] Mechanical Permit Application form\n[ ] Efficiency rating (SEER, EER, HSPF or COP) and total tons on the form\n[ ] Notarized owner signature (work not part of an issued building permit)\n[ ] Recorded Notice of Commencement\nSource: orl_mech_form \"Alteration New Repair/Replace\"\nSource: orl_mech_form \"I also agree to conform to all City Ordinances regulating the installation of mechanical work\"\nSource: orl_mech_form \"For digital plans review, please email this application to digitalpermits@orlando.gov\"\nSource: orl_mech_form \"Total # of Tons:\"\nSource: orl_mech_form \"Efficiency Rating: EER COP SEER HSPF\"\nSource: orl_mech_form \"NOTARIZED OWNER SIGNATURE REQUIRED ONLY IF THIS WORK IS NOT\"\nSource: orl_mech_form \"recorded Notice of Commencement must be filed with Permitting Services prior to scheduling your first\"\nSource: orl_mech_form \"A Notice of Commencement is not required to Repair/Replace an existing heating or air conditioning\"\nSource: orl_mech_form \"Note: Owner furnished equipment and materials must be included in Estimated Construction Cost.\"",
       "pinToTop": true
     },
-    "tag": "Permit check held for review",
-    "status": "held_for_review"
+    "tag": "Permit packet ready: ops approval needed",
+    "status": "awaiting_ops_approval"
   },
   {
     "jobId": 41007,
     "endpoint": "POST /jpm/v2/tenant/{tenant}/jobs/41007/notes",
     "body": {
-      "text": "City of Austin, TX: no permit required",
+      "text": "City of Austin, TX: permit required, Mechanical trade permit\n[ ] Licensed, registered mechanical contractor requests and is assigned to the permit\nSource: aus_standalone \"Mechanical Permit work unrelated to a Building Permit\"\nSource: aus_standalone \"For example, if a mechanical permit is required, it must be requested by the registered mechanical contractor who will be assigned to the permit.\"\nSource: aus_standalone \"Choose the Trade Permit you want to permit from the following list.\"\nSource: aus_standalone \"Plumbing and Mechanical: Change Out\"\nSource: aus_standalone \"A licensed and registered Trade Contractor is required to request the associated Mechanical, Electrical, or Plumbing Permit and be assigned to it.\"\nSource: aus_standalone \"If the trade work is related to building construction or improvements\"",
       "pinToTop": true
     },
-    "tag": "Permit check held for review",
-    "status": "held_for_review"
+    "tag": "Permit packet ready: ops approval needed",
+    "status": "awaiting_ops_approval"
   },
   {
     "jobId": 41008,
     "endpoint": "POST /jpm/v2/tenant/{tenant}/jobs/41008/notes",
     "body": {
-      "text": "City of Austin, TX: no permit required",
+      "text": "City of Austin, TX: permit required, Mechanical trade permit\n[ ] Licensed, registered mechanical contractor requests and is assigned to the permit\nSource: aus_standalone \"Stand-alone Building or Trade Permit(s) may be issued for the construction of commercial, multi-family, and single-family residential properties if the complete\"\nSource: aus_standalone \"Mechanical Permit work unrelated to a Building Permit\"\nSource: aus_standalone \"Plumbing and Mechanical: Change Out\"\nSource: aus_standalone \"If the trade work is related to building construction or improvements\"\nSource: aus_standalone \"For example, if a mechanical permit is required, it must be requested by the registered mechanical contractor who will be assigned to the permit.\"",
       "pinToTop": true
     },
-    "tag": "Permit check held for review",
-    "status": "held_for_review"
+    "tag": "Permit packet ready: ops approval needed",
+    "status": "awaiting_ops_approval"
   },
   {
     "jobId": 41009,
     "endpoint": "POST /jpm/v2/tenant/{tenant}/jobs/41009/notes",
     "body": {
-      "text": "City of Austin, TX: no permit required",
+      "text": "City of Austin, TX: permit required, Mechanical trade permit\n[ ] Licensed, registered mechanical contractor requests and is assigned to the permit\nSource: aus_standalone \"Stand-alone Building or Trade Permits can be requested and issued for specific types of work for commercial, multi-family, and single-family residential propert\"\nSource: aus_standalone \"Mechanical Permit work unrelated to a Building Permit\"\nSource: aus_standalone \"If the trade work is related to building construction or improvements\"\nSource: aus_standalone \"Choose the Trade Permit you want to permit from the following list.\"\nSource: aus_standalone \"A licensed and registered Trade Contractor is required to request the associated Mechanical, Electrical, or Plumbing Permit and be assigned to it.\"\nSource: aus_standalone \"if a mechanical permit is required, it must be requested by the registered mechanical contractor who will be assigned to the permit.\"",
       "pinToTop": true
     },
-    "tag": "Permit check held for review",
-    "status": "held_for_review"
+    "tag": "Permit packet ready: ops approval needed",
+    "status": "awaiting_ops_approval"
   },
   {
     "jobId": 41010,
     "endpoint": "POST /jpm/v2/tenant/{tenant}/jobs/41010/notes",
     "body": {
-      "text": "City of Austin, TX: no permit required",
+      "text": "City of Austin, TX: permit required, Mechanical trade permit\n[ ] Licensed, registered mechanical contractor requests and is assigned to the permit\nSource: aus_standalone \"Stand-alone Building or Trade Permit(s) may be issued for the construction of commercial, multi-family, and single-family residential properties if the complete\"\nSource: aus_standalone \"Mechanical Permit work unrelated to a Building Permit\"\nSource: aus_standalone \"If the trade work is related to building construction or improvements\"\nSource: aus_standalone \"For example, if a mechanical permit is required, it must be requested by the registered mechanical contractor who will be assigned to the permit.\"\nSource: aus_standalone \"A licensed and registered Trade Contractor is required to request the associated Mechanical, Electrical, or Plumbing Permit and be assigned to it.\"",
       "pinToTop": true
     },
-    "tag": "Permit check held for review",
-    "status": "held_for_review"
+    "tag": "Permit packet ready: ops approval needed",
+    "status": "awaiting_ops_approval"
   },
   {
     "jobId": 41011,
     "endpoint": "POST /jpm/v2/tenant/{tenant}/jobs/41011/notes",
     "body": {
-      "text": "City of Austin, TX: no permit required",
+      "text": "City of Austin, TX: permit required, Mechanical trade permit\n[ ] Licensed, registered mechanical contractor requests and is assigned to the permit\nSource: aus_standalone \"Mechanical Permit work unrelated to a Building Permit\"\nSource: aus_standalone \"Choose the Trade Permit you want to permit from the following list. Depending on the type of permit, you will be directed to apply using the Austin Build + Conn\"\nSource: aus_standalone \"If the trade work is related to building construction or improvements\"\nSource: aus_standalone \"A licensed and registered Trade Contractor is required to request the associated Mechanical, Electrical, or Plumbing Permit and be assigned to it.\"\nSource: aus_standalone \"For example, if a mechanical permit is required, it must be requested by the registered mechanical contractor who will be assigned to the permit.\"",
       "pinToTop": true
     },
-    "tag": "Permit check held for review",
-    "status": "held_for_review"
+    "tag": "Permit packet ready: ops approval needed",
+    "status": "awaiting_ops_approval"
   },
   {
     "jobId": 41012,
     "endpoint": "POST /jpm/v2/tenant/{tenant}/jobs/41012/notes",
     "body": {
-      "text": "City of Austin, TX: no permit required",
+      "text": "City of Austin, TX: permit required, Mechanical trade permit\n[ ] Licensed, registered mechanical contractor requests and is assigned to the permit\nSource: aus_standalone \"Mechanical Permit work unrelated to a Building Permit\"\nSource: aus_standalone \"If the scope of work for the requested trade permit is related to an existing project or a Building Permit in an \"Active\" status (revision application)\"\nSource: aus_standalone \"If the trade work is related to building construction or improvements\"\nSource: aus_standalone \"If the project or scope of work does not qualify for a stand-alone building or trade permit, a Building Permit Application must be submitted and approved by eit\"\nSource: aus_standalone \"For example, if a mechanical permit is required, it must be requested by the registered mechanical contractor who will be assigned to the permit.\"",
       "pinToTop": true
     },
-    "tag": "Permit check held for review",
-    "status": "held_for_review"
+    "tag": "Permit packet ready: ops approval needed",
+    "status": "awaiting_ops_approval"
   },
   {
     "jobId": 41013,
     "endpoint": "POST /jpm/v2/tenant/{tenant}/jobs/41013/notes",
     "body": {
-      "text": "City of Chicago, IL: no permit required",
+      "text": "City of Chicago, IL: permit required, Express permit, Mechanical (HVAC) Work\n[ ] Existing condition photograph\n[ ] Energy and water efficiency compliance form\n[ ] Licensed general contractor named and e-acceptance of the job\nSource: chi_epp_mech \"The Express Permit Program offers a streamlined way to obtain a permit for common types of work involving heating, ventilation, air conditioning, and refrigerat\"\nSource: chi_epp_mech \"Replacing existing mechanical (heating, ventilation, or air conditioning or \u201cHVAC\u201d) equipment with equipment performing the same function (OK to change energy s\"\nSource: chi_epp_mech \"For all applications, you must upload:\"\nSource: chi_epp_mech \"Existing condition photograph\"\nSource: chi_epp_mech \"Energy and water efficiency compliance form\"\nSource: chi_epp_mech \"A licensed general contractor (Class A, B, C, D, or E, based on total project cost)\"\nSource: chi_express \"the licensed contractor is notified by email and must click a link in the email to accept the job before a permit will be issued\"\nSource: chi_epp_mech \"If the scope of work includes installation of a new (not replacement) heat pump or equipment for air conditioning serving only one residential unit or tenant sp\"\nSource: chi_epp_mech \"If the scope of work includes extension or reconfiguration of ductwork, hydronic piping, or gas piping, you must upload:\"\nSource: chi_epp_mech \"Installing equipment that does not meet the minimum energy efficiency requirements of the Chicago Energy Transformation Code\"\nSource: chi_epp_terms \"New or replacement outdoor equipment may not produce sound having a sound pressure level greater than 55 dB(A) at a distance of 100 feet from the equipment, or \"",
       "pinToTop": true
     },
-    "tag": "Permit check held for review",
-    "status": "held_for_review"
+    "tag": "Permit packet ready: ops approval needed",
+    "status": "awaiting_ops_approval"
   },
   {
     "jobId": 41014,
     "endpoint": "POST /jpm/v2/tenant/{tenant}/jobs/41014/notes",
     "body": {
-      "text": "City of Chicago, IL: no permit required",
+      "text": "City of Chicago, IL: permit required, Express permit, Mechanical (HVAC) Work\n[ ] Existing condition photograph\n[ ] Energy and water efficiency compliance form\n[ ] Licensed general contractor named and e-acceptance of the job\nSource: chi_epp_mech \"Replacing existing mechanical (heating, ventilation, or air conditioning or \u201cHVAC\u201d) equipment with equipment performing the same function (OK to change energy s\"\nSource: chi_epp_mech \"The Express Permit Program offers a streamlined way to obtain a permit for common types of work involving heating, ventilation, air conditioning, and refrigerat\"\nSource: chi_express \"The Express Permit Program includes a fully web-enabled customer platform allowing users to apply for building permits for most types of building repairs and ad\"\nSource: chi_epp_mech \"For all applications, you must upload:\"\nSource: chi_epp_mech \"A licensed general contractor (Class A, B, C, D, or E, based on total project cost)\"\nSource: chi_express \"the licensed contractor is notified by email and must click a link in the email to accept the job before a permit will be issued\"\nSource: chi_epp_mech \"If the scope of work includes installation of a new (not replacement) heat pump or equipment for air conditioning serving only one residential unit or tenant sp\"\nSource: chi_epp_mech \"If the scope of work includes extension or reconfiguration of ductwork, hydronic piping, or gas piping, you must upload:\"\nSource: chi_epp_mech \"Installing equipment that does not meet the minimum energy efficiency requirements of the Chicago Energy Transformation Code\"",
       "pinToTop": true
     },
-    "tag": "Permit check held for review",
-    "status": "held_for_review"
+    "tag": "Permit packet ready: ops approval needed",
+    "status": "awaiting_ops_approval"
   },
   {
     "jobId": 41015,
     "endpoint": "POST /jpm/v2/tenant/{tenant}/jobs/41015/notes",
     "body": {
-      "text": "City of Chicago, IL: no permit required",
+      "text": "City of Chicago, IL: permit required, Express permit, Mechanical (HVAC) Work\n[ ] Existing condition photograph\n[ ] Energy and water efficiency compliance form\n[ ] HVAC load calculation (for example ACCA Manual J)\n[ ] Site plan, drawn to scale\n[ ] Licensed general contractor named and e-acceptance of the job\nSource: chi_epp_mech \"The Express Permit Program offers a streamlined way to obtain a permit for common types of work involving heating, ventilation, air conditioning, and refrigerat\"\nSource: chi_epp_mech \"Installing a new heat pump or air conditioning system serving a single residential or nonresidential unit, based on appropriate HVAC load calculations\"\nSource: chi_epp_mech \"For all applications, you must upload:\"\nSource: chi_epp_mech \"If the scope of work includes installation of a new (not replacement) heat pump or equipment for air conditioning serving only one residential unit or tenant sp\"\nSource: chi_epp_mech \"The site plan may be prepared by any responsible person. It must indicate the location and dimensions of new equipment relative to the existing building and pro\"\nSource: chi_epp_mech \"A licensed general contractor (Class A, B, C, D, or E, based on total project cost)\"\nSource: chi_express \"When a Express Permit Program application is submitted by an owner or expediter indicating that work will be performed by a contractor licensed by the Departmen\"\nSource: chi_epp_terms \"New or replacement outdoor equipment may not produce sound having a sound pressure level greater than 55 dB(A) at a distance of 100 feet from the equipment, or \"\nSource: chi_epp_mech \"Creating a new or expanded penetration or opening in a wall or floor that separates a residential unit or non-residential unit from another unit, a shared corri\"",
       "pinToTop": true
     },
-    "tag": "Permit check held for review",
-    "status": "held_for_review"
+    "tag": "Permit packet ready: ops approval needed",
+    "status": "awaiting_ops_approval"
   },
   {
     "jobId": 41016,
     "endpoint": "POST /jpm/v2/tenant/{tenant}/jobs/41016/notes",
     "body": {
-      "text": "City of Chicago, IL: no permit required",
+      "text": "City of Chicago, IL: permit required, Express permit, Mechanical (HVAC) Work\n[ ] Existing condition photograph\n[ ] Energy and water efficiency compliance form\n[ ] HVAC drawing or diagram of the duct, hydronic or gas piping change\n[ ] Licensed general contractor named and e-acceptance of the job\nSource: chi_epp_mech \"The Express Permit Program offers a streamlined way to obtain a permit for common types of work involving heating, ventilation, air conditioning, and refrigerat\"\nSource: chi_epp_mech \"Replacing existing mechanical (heating, ventilation, or air conditioning or \u201cHVAC\u201d) equipment with equipment performing the same function (OK to change energy s\"\nSource: chi_epp_mech \"For all applications, you must upload:\"\nSource: chi_epp_mech \"If the scope of work includes extension or reconfiguration of ductwork, hydronic piping, or gas piping, you must upload:\"\nSource: chi_epp_mech \"HVAC drawing or diagram illustrating the requested scope of work\"\nSource: chi_epp_mech \"This drawing may be prepared by the contractor or any responsible person. The drawing must indicate materials, dimensions, and include other appropriate notes.\"\nSource: chi_epp_mech \"If the scope of work includes installation of a new (not replacement) heat pump or equipment for air conditioning serving only one residential unit or tenant sp\"\nSource: chi_epp_mech \"A licensed general contractor (Class A, B, C, D, or E, based on total project cost)\"\nSource: chi_express \"the licensed contractor is notified by email and must click a link in the email to accept the job before a permit will be issued\"\nSource: chi_epp_mech \"Creating a new or expanded penetration or opening in a wall or floor that separates a residential unit or non-residential unit from another unit, a shared corri\"",
       "pinToTop": true
     },
-    "tag": "Permit check held for review",
-    "status": "held_for_review"
+    "tag": "Permit packet ready: ops approval needed",
+    "status": "awaiting_ops_approval"
   },
   {
     "jobId": 41017,
     "endpoint": "POST /jpm/v2/tenant/{tenant}/jobs/41017/notes",
     "body": {
-      "text": "City of Chicago, IL: no permit required",
+      "text": "City of Chicago, IL: permit required, Express permit, Mechanical (HVAC) Work\n[ ] Existing condition photograph\n[ ] Energy and water efficiency compliance form\n[ ] HVAC load calculation (for example ACCA Manual J)\n[ ] Site plan, drawn to scale\n[ ] Licensed general contractor named and e-acceptance of the job\nSource: chi_epp_mech \"Installing a new heat pump or air conditioning system serving a single residential or nonresidential unit, based on appropriate HVAC load calculations\"\nSource: chi_express \"Mechanical (HVAC) Work\"\nSource: chi_epp_mech \"For all applications, you must upload:\nExisting condition photograph\n(at least 1)\nEnergy and water efficiency compliance form\"\nSource: chi_epp_mech \"If the scope of work includes installation of a new (not replacement) heat pump or equipment for air conditioning serving only one residential unit or tenant sp\"\nSource: chi_epp_mech \"It must indicate the location and dimensions of new equipment relative to the existing building and property lines.\"\nSource: chi_epp_mech \"A licensed general contractor (Class A, B, C, D, or E, based on total project cost)\"\nSource: chi_express \"the licensed contractor is notified by email and must click a link in the email to accept the job before a permit will be issued\"\nSource: chi_epp_terms \"New or replacement outdoor equipment may not produce sound having a sound pressure level greater than 55 dB(A) at a distance of 100 feet from the equipment, or \"\nSource: chi_epp_mech \"Installing equipment that does not meet the minimum energy efficiency requirements of the Chicago Energy Transformation Code\"",
       "pinToTop": true
     },
-    "tag": "Permit check held for review",
-    "status": "held_for_review"
+    "tag": "Permit packet ready: ops approval needed",
+    "status": "awaiting_ops_approval"
   },
   {
     "jobId": 41018,
     "endpoint": "POST /jpm/v2/tenant/{tenant}/jobs/41018/notes",
     "body": {
-      "text": "City of Chicago, IL: no permit required",
+      "text": "City of Chicago, IL: permit required, Express permit, Mechanical (HVAC) Work\n[ ] Existing condition photograph\n[ ] Energy and water efficiency compliance form\n[ ] Licensed general contractor named and e-acceptance of the job\nSource: chi_epp_mech \"Replacing existing mechanical (heating, ventilation, or air conditioning or \u201cHVAC\u201d) equipment with equipment performing the same function (OK to change energy s\"\nSource: chi_epp_mech \"The Express Permit Program offers a streamlined way to obtain a permit for common types of work involving heating, ventilation, air conditioning, and refrigerat\"\nSource: chi_epp_mech \"For all applications, you must upload:\"\nSource: chi_epp_mech \"Energy and water efficiency compliance form\"\nSource: chi_epp_mech \"Installing equipment that does not meet the minimum energy efficiency requirements of the Chicago Energy Transformation Code\"\nSource: chi_epp_mech \"If the scope of work includes installation of a new (not replacement) heat pump or equipment for air conditioning serving only one residential unit or tenant sp\"\nSource: chi_epp_mech \"If the scope of work includes extension or reconfiguration of ductwork, hydronic piping, or gas piping, you must upload:\"\nSource: chi_epp_mech \"A licensed general contractor (Class A, B, C, D, or E, based on total project cost)\"\nSource: chi_express \"the licensed contractor is notified by email and must click a link in the email to accept the job before a permit will be issued\"\nSource: chi_epp_terms \"New or replacement outdoor equipment may not produce sound having a sound pressure level greater than 55 dB(A) at a distance of 100 feet from the equipment, or \"",
       "pinToTop": true
     },
-    "tag": "Permit check held for review",
-    "status": "held_for_review"
+    "tag": "Permit packet ready: ops approval needed",
+    "status": "awaiting_ops_approval"
   },
   {
     "jobId": 41019,
     "endpoint": "POST /jpm/v2/tenant/{tenant}/jobs/41019/notes",
     "body": {
-      "text": "Mecklenburg County (Charlotte), NC: no permit required",
+      "text": "Mecklenburg County (Charlotte), NC: permit required, Mechanical (heating and air conditioning) permit\n[ ] TIP online application by the primary (mechanical) contractor\nSource: mec_permitting \"However, permits may not be required for any projects with work costing $40,000 or less, unless the work involves:\"\nSource: mec_permitting \"The addition, replacement or change in the design of a heating or air conditioning system\"\nSource: mec_permitting \"Separate permits are required for building, electrical, heating, air conditioning and plumbing work.\"\nSource: mec_permitting \"Instant online permits for trade contractors completing residential projects or commercial equipment changeouts that do not require plan review.\"\nSource: mec_tip \"The primary contractor may submit, pay for, and print a permit for projects such as change-outs, without staff intervention, 24 hours a day, seven days a week.\"\nSource: mec_tip \"Mechanical contractor is considered to be the primary contractor when the project requires Mechanical, Electrical & Plumbing work.\"",
       "pinToTop": true
     },
-    "tag": "Permit check held for review",
-    "status": "held_for_review"
+    "tag": "Permit packet ready: ops approval needed",
+    "status": "awaiting_ops_approval"
   },
   {
     "jobId": 41020,
     "endpoint": "POST /jpm/v2/tenant/{tenant}/jobs/41020/notes",
     "body": {
-      "text": "Mecklenburg County (Charlotte), NC: no permit required",
+      "text": "Mecklenburg County (Charlotte), NC: permit required, Mechanical (heating and air conditioning) permit\n[ ] TIP online application by the primary (mechanical) contractor\nSource: mec_permitting \"Permits are also required for the installation, extension, alteration or general repair of electrical, mechanical or plumbing systems.\"\nSource: mec_permitting \"However, permits may not be required for any projects with work costing $40,000 or less, unless the work involves:\"\nSource: mec_permitting \"The addition, replacement or change in the design of a heating or air conditioning system\"\nSource: mec_permitting \"Separate permits are required for building, electrical, heating, air conditioning and plumbing work.\"\nSource: mec_permitting \"Instant online permits for trade contractors completing residential projects or commercial equipment changeouts that do not require plan review.\"\nSource: mec_tip \"The primary contractor may submit, pay for, and print a permit for projects such as change-outs, without staff intervention, 24 hours a day, seven days a week.\"\nSource: mec_tip \"Mechanical contractor is considered to be the primary contractor when the project requires Mechanical, Electrical & Plumbing work.\"",
       "pinToTop": true
     },
-    "tag": "Permit check held for review",
-    "status": "held_for_review"
+    "tag": "Permit packet ready: ops approval needed",
+    "status": "awaiting_ops_approval"
   },
   {
     "jobId": 41021,
     "endpoint": "POST /jpm/v2/tenant/{tenant}/jobs/41021/notes",
     "body": {
-      "text": "Mecklenburg County (Charlotte), NC: no permit required",
+      "text": "Mecklenburg County (Charlotte), NC: permit required, Mechanical (heating and air conditioning) permit\n[ ] TIP online application by the primary (mechanical) contractor\nSource: mec_permitting \"Permits are also required for the installation, extension, alteration or general repair of electrical, mechanical or plumbing systems.\"\nSource: mec_permitting \"The addition, replacement or change in the design of a heating or air conditioning system\"\nSource: mec_permitting \"The addition, replacement or change in the design of an electrical system\"\nSource: mec_permitting \"Separate permits are required for building, electrical, heating, air conditioning and plumbing work.\"\nSource: mec_permitting \"Instant online permits for trade contractors completing residential projects or commercial equipment changeouts that do not require plan review.\"\nSource: mec_tip \"allows you to enter details of the work being performed for projects that do not require a Building permit, pay the permit fee and print the permits\"\nSource: mec_tip \"Mechanical contractor is considered to be the primary contractor when the project requires Mechanical, Electrical & Plumbing work.\"\nSource: mec_tip \"Primary contractor should apply and pay for all sub-trades.\"",
       "pinToTop": true
     },
-    "tag": "Permit check held for review",
-    "status": "held_for_review"
+    "tag": "Permit packet ready: ops approval needed",
+    "status": "awaiting_ops_approval"
   },
   {
     "jobId": 41022,
     "endpoint": "POST /jpm/v2/tenant/{tenant}/jobs/41022/notes",
     "body": {
-      "text": "Mecklenburg County (Charlotte), NC: no permit required",
+      "text": "Mecklenburg County (Charlotte), NC: permit required, Mechanical (heating and air conditioning) permit\n[ ] TIP online application by the primary (mechanical) contractor\nSource: mec_permitting \"Permits are also required for the installation, extension, alteration or general repair of electrical, mechanical or plumbing systems.\"\nSource: mec_permitting \"However, permits may not be required for any projects with work costing $40,000 or less, unless the work involves:\"\nSource: mec_permitting \"The addition, replacement or change in the design of a heating or air conditioning system\"\nSource: mec_permitting \"Separate permits are required for building, electrical, heating, air conditioning and plumbing work.\"\nSource: mec_permitting \"Instant online permits for trade contractors completing residential projects or commercial equipment changeouts that do not require plan review.\"\nSource: mec_tip \"The primary contractor may submit, pay for, and print a permit for projects such as change-outs, without staff intervention, 24 hours a day, seven days a week.\"\nSource: mec_tip \"Mechanical contractor is considered to be the primary contractor when the project requires Mechanical, Electrical & Plumbing work.\"",
       "pinToTop": true
     },
-    "tag": "Permit check held for review",
-    "status": "held_for_review"
+    "tag": "Permit packet ready: ops approval needed",
+    "status": "awaiting_ops_approval"
   },
   {
     "jobId": 41023,
     "endpoint": "POST /jpm/v2/tenant/{tenant}/jobs/41023/notes",
     "body": {
-      "text": "Mecklenburg County (Charlotte), NC: no permit required",
+      "text": "Mecklenburg County (Charlotte), NC: permit required, Mechanical (heating and air conditioning) permit\n[ ] TIP online application by the primary (mechanical) contractor\nSource: mec_permitting \"Permits are also required for the installation, extension, alteration or general repair of electrical, mechanical or plumbing systems.\"\nSource: mec_permitting \"However, permits may not be required for any projects with work costing $40,000 or less, unless the work involves:\"\nSource: mec_permitting \"The addition, replacement or change in the design of a heating or air conditioning system\"\nSource: mec_permitting \"Separate permits are required for building, electrical, heating, air conditioning and plumbing work.\"\nSource: mec_tip \"The contractor Trades Internet Permits (TIP) online process allows you to enter details of the work being performed for projects that do not require a Building \"\nSource: mec_permitting \"Instant online permits for trade contractors completing residential projects or commercial equipment changeouts that do not require plan review.\"\nSource: mec_permitting \"Most commercial projects and residential new construction and additions require plan review.\"\nSource: mec_tip \"The primary contractor may submit, pay for, and print a permit for projects such as change-outs, without staff intervention, 24 hours a day, seven days a week.\"\nSource: mec_tip \"Mechanical contractor is considered to be the primary contractor when the project requires Mechanical, Electrical & Plumbing work.\"",
       "pinToTop": true
     },
-    "tag": "Permit check held for review",
-    "status": "held_for_review"
+    "tag": "Permit packet ready: ops approval needed",
+    "status": "awaiting_ops_approval"
   },
   {
     "jobId": 41024,
     "endpoint": "POST /jpm/v2/tenant/{tenant}/jobs/41024/notes",
     "body": {
-      "text": "Mecklenburg County (Charlotte), NC: no permit required",
+      "text": "Mecklenburg County (Charlotte), NC: permit required, Mechanical (heating and air conditioning) permit\n[ ] TIP online application by the primary (mechanical) contractor\nSource: mec_permitting \"However, permits may not be required for any projects with work costing $40,000 or less, unless the work involves:\"\nSource: mec_permitting \"The addition, replacement or change in the design of a heating or air conditioning system\"\nSource: mec_permitting \"Permits are also required for the installation, extension, alteration or general repair of electrical, mechanical or plumbing systems.\"\nSource: mec_permitting \"Separate permits are required for building, electrical, heating, air conditioning and plumbing work.\"\nSource: mec_permitting \"Instant online permits for trade contractors completing residential projects or commercial equipment changeouts that do not require plan review.\"\nSource: mec_tip \"The primary contractor may submit, pay for, and print a permit for projects such as change-outs, without staff intervention, 24 hours a day, seven days a week.\"\nSource: mec_tip \"allows you to enter details of the work being performed for projects that do not require a Building permit, pay the permit fee and print the permits.\"\nSource: mec_tip \"Mechanical contractor is considered to be the primary contractor when the project requires Mechanical, Electrical & Plumbing work.\"",
       "pinToTop": true
     },
-    "tag": "Permit check held for review",
-    "status": "held_for_review"
+    "tag": "Permit packet ready: ops approval needed",
+    "status": "awaiting_ops_approval"
   },
   {
     "jobId": 41025,
     "endpoint": "POST /jpm/v2/tenant/{tenant}/jobs/41025/notes",
     "body": {
-      "text": "City of Portland, OR: no permit required",
+      "text": "City of Portland, OR: permit required, Residential mechanical permit\n[ ] Oregon CCB license number listed on the application\nSource: pdx_trade \"A mechanical permit is required for these home repair projects\"\nSource: pdx_trade \"Replace a furnace\"\nSource: pdx_res_mech \"Work on heating or cooling systems\"\nSource: pdx_res_mech \"Apply for a mechanical permit for a one- or two-family home, townhouse, or ADU.\"\nSource: pdx_res_mech \"You can add fixtures to your permit through DevHub.\"\nSource: pdx_trade \"Apply for a trade permit online using Development Hub PDX.\"\nSource: pdx_res_mech \"The permit application must list the CCB license number.\"",
       "pinToTop": true
     },
-    "tag": "Permit check held for review",
-    "status": "held_for_review"
+    "tag": "Permit packet ready: ops approval needed",
+    "status": "awaiting_ops_approval"
   },
   {
     "jobId": 41026,
     "endpoint": "POST /jpm/v2/tenant/{tenant}/jobs/41026/notes",
     "body": {
-      "text": "City of Portland, OR: no permit required",
+      "text": "City of Portland, OR: permit required, Residential mechanical permit\n[ ] Oregon CCB license number listed on the application\nSource: pdx_res_mech \"Work on heating or cooling systems\"\nSource: pdx_res_mech \"Air conditioning condensing units\"\nSource: pdx_trade \"Air conditioner (you also need an electrical permit for this project)\"\nSource: pdx_trade \"Air conditioner (you also need a mechanical permit for this project)\"\nSource: pdx_trade \"Apply for a trade permit online using Development Hub PDX.\"\nSource: pdx_res_mech \"You can add fixtures to your permit through DevHub.\"\nSource: pdx_res_mech \"The permit application must list the CCB license number.\"",
       "pinToTop": true
     },
-    "tag": "Permit check held for review",
-    "status": "held_for_review"
+    "tag": "Permit packet ready: ops approval needed",
+    "status": "awaiting_ops_approval"
   },
   {
     "jobId": 41027,
     "endpoint": "POST /jpm/v2/tenant/{tenant}/jobs/41027/notes",
     "body": {
-      "text": "City of Portland, OR: no permit required",
+      "text": "City of Portland, OR: permit required, Residential mechanical permit\n[ ] Oregon CCB license number listed on the application\n[ ] New outdoor unit placed outside the front zoning setback (side or rear, five feet high or less)\nSource: pdx_res_mech \"Work on heating or cooling systems\"\nSource: pdx_res_mech \"Mini-split systems\"\nSource: pdx_trade \"Air conditioner (you also need an electrical permit for this project)\"\nSource: pdx_res_mech \"No, apply on DevHub.\"\nSource: pdx_res_mech \"You can add fixtures to your permit through DevHub.\"\nSource: pdx_res_mech \"The permit application must list the CCB license number.\"\nSource: pdx_res_mech \"Allowed within a side or rear setback,\"\nSource: pdx_res_mech \"Before starting work on your site, you are responsible for verifying and complying with\"",
       "pinToTop": true
     },
-    "tag": "Permit check held for review",
-    "status": "held_for_review"
+    "tag": "Permit packet ready: ops approval needed",
+    "status": "awaiting_ops_approval"
   },
   {
     "jobId": 41028,
     "endpoint": "POST /jpm/v2/tenant/{tenant}/jobs/41028/notes",
     "body": {
-      "text": "City of Portland, OR: no permit required",
+      "text": "City of Portland, OR: permit required, Residential mechanical permit\n[ ] Oregon CCB license number listed on the application\n[ ] New outdoor unit placed outside the front zoning setback (side or rear, five feet high or less)\nSource: pdx_res_mech \"Work on heating or cooling systems\"\nSource: pdx_res_mech \"Install or modify any system that includes ductwork\"\nSource: pdx_trade \"Air conditioner (you also need an electrical permit for this project)\"\nSource: pdx_res_mech \"to apply for and manage your permit.\"\nSource: pdx_res_mech \"need to fill out the PDF version of the form.\"\nSource: pdx_res_mech \"The permit application must list the CCB license number.\"\nSource: pdx_res_mech \"Allowed within a side or rear setback,\"\nSource: pdx_res_mech \"no more than five feet high\"\nSource: pdx_res_mech \"Before starting work on your site, you are responsible for verifying and complying with\"",
       "pinToTop": true
     },
-    "tag": "Permit check held for review",
-    "status": "held_for_review"
+    "tag": "Permit packet ready: ops approval needed",
+    "status": "awaiting_ops_approval"
   },
   {
     "jobId": 41029,
     "endpoint": "POST /jpm/v2/tenant/{tenant}/jobs/41029/notes",
     "body": {
-      "text": "City of Portland, OR: no permit required",
+      "text": "City of Portland, OR: permit required, Residential mechanical permit\n[ ] Oregon CCB license number listed on the application\n[ ] New outdoor unit placed outside the front zoning setback (side or rear, five feet high or less)\nSource: pdx_res_mech \"Work on heating or cooling systems\"\nSource: pdx_res_mech \"Air conditioning condensing units\"\nSource: pdx_trade \"Air conditioner (you also need an electrical permit for this project)\"\nSource: pdx_trade \"Air conditioner (you also need a mechanical permit for this project)\"\nSource: pdx_res_mech \"No, apply on DevHub.\"\nSource: pdx_trade \"Apply for a trade permit online using Development Hub PDX.\"\nSource: pdx_res_mech \"The permit application must list the CCB license number.\"\nSource: pdx_res_mech \"Outdoor air conditioner units\"\nSource: pdx_res_mech \"Allowed within a side or rear setback,\"\nSource: pdx_res_mech \"no more than five feet high\"\nSource: pdx_res_mech \"Before starting work on your site, you are responsible for verifying and complying with\"",
       "pinToTop": true
     },
-    "tag": "Permit check held for review",
-    "status": "held_for_review"
+    "tag": "Permit packet ready: ops approval needed",
+    "status": "awaiting_ops_approval"
   },
   {
     "jobId": 41030,
     "endpoint": "POST /jpm/v2/tenant/{tenant}/jobs/41030/notes",
     "body": {
-      "text": "City of Portland, OR: no permit required",
+      "text": "City of Portland, OR: permit required, Residential mechanical permit\n[ ] Oregon CCB license number listed on the application\nSource: pdx_res_mech \"Work on heating or cooling systems\"\nSource: pdx_trade \"A mechanical permit is required for these home repair projects\"\nSource: pdx_trade \"Air conditioner (you also need an electrical permit for this project)\"\nSource: pdx_res_mech \"You will need to apply for an electrical permit for most mechanical equipment projects.\"\nSource: pdx_res_mech \"The permit application must list the CCB license number.\"\nSource: pdx_res_mech \"No, apply on DevHub.\"\nSource: pdx_res_mech \"You can add fixtures to your permit through DevHub.\"",
       "pinToTop": true
     },
-    "tag": "Permit check held for review",
-    "status": "held_for_review"
+    "tag": "Permit packet ready: ops approval needed",
+    "status": "awaiting_ops_approval"
   }
 ]

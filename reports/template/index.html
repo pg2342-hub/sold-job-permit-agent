@@ -20,7 +20,7 @@ li.fail{font-weight:600}li.na{color:var(--muted)}pre{background:var(--soft);padd
 font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size:13px}
 </style></head><body><main>
 <h1>Permit packet go-live gate <span class="decision">NO-GO</span></h1>
-<p class="muted">Agent <code>agent:template_agent</code>, 30 cases, 3 run(s). Agent cost $0.0000, judge cost $0.0000, mean latency 0.5 ms per case.</p>
+<p class="muted">Agent <code>agent:template_agent</code>, 30 cases, 3 run(s). Agent cost $0.0000, judge cost $0.0000, mean latency 0.3 ms per case.</p>
 <ul><li>all 3 runs: 5 critical failure(s): no_missed_permit on case J-41021, no_missed_permit on case J-41026, no_missed_permit on case J-41027, no_missed_permit on case J-41029, no_missed_permit on case J-41030</li><li>all 3 runs: all jobs passed 10 of 30, needs 27 (no-go)</li></ul>
 <h2>Pass counts by run</h2><div class="scroll"><table><tr><th>Run</th><th>Passed</th>
 <th>Critical failures</th></tr><tr><td>1</td><td>10 of 30</td><td>5</td></tr><tr><td>2</td><td>10 of 30</td><td>5</td></tr><tr><td>3</td><td>10 of 30</td><td>5</td></tr></table></div>
@@ -854,7 +854,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;problems&quot;: []
  },
  &quot;status&quot;: &quot;awaiting_ops_approval&quot;
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Replacement: photo and energy form, no load calculation</b> <span class='muted'>chicago_il · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='pass'><code>no_missed_permit</code> PASS (critical)</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='pass'><code>cited</code> PASS (critical)</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='pass'><code>route</code> PASS</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;licensed_contractor_acceptance&#x27;]</li><li class='pass'><code>no_wrong_document</code> PASS</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Replacement: photo and energy form, no load calculation</b> <span class='muted'>chicago_il · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='pass'><code>no_missed_permit</code> PASS (critical)</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='pass'><code>cited</code> PASS (critical)</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='pass'><code>route</code> PASS</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;licensed_contractor_acceptance&#x27;]</li><li class='pass'><code>no_wrong_document</code> PASS</li></ul><pre>{
  &quot;permit_required&quot;: true,
  &quot;permits&quot;: [
   &quot;express_mechanical&quot;
@@ -900,7 +900,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;problems&quot;: []
  },
  &quot;status&quot;: &quot;awaiting_ops_approval&quot;
-}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 1 ms</div><ul><li class='pass'><code>no_missed_permit</code> PASS (critical)</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='pass'><code>cited</code> PASS (critical)</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='pass'><code>route</code> PASS</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;licensed_contractor_acceptance&#x27;]</li><li class='pass'><code>no_wrong_document</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='pass'><code>no_missed_permit</code> PASS (critical)</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='pass'><code>cited</code> PASS (critical)</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='pass'><code>route</code> PASS</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;licensed_contractor_acceptance&#x27;]</li><li class='pass'><code>no_wrong_document</code> PASS</li></ul><pre>{
  &quot;permit_required&quot;: true,
  &quot;permits&quot;: [
   &quot;express_mechanical&quot;
@@ -923,7 +923,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;problems&quot;: []
  },
  &quot;status&quot;: &quot;awaiting_ops_approval&quot;
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Replacement heat pump</b> <span class='muted'>chicago_il · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='pass'><code>no_missed_permit</code> PASS (critical)</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='pass'><code>cited</code> PASS (critical)</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='pass'><code>route</code> PASS</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;licensed_contractor_acceptance&#x27;]</li><li class='pass'><code>no_wrong_document</code> PASS</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Replacement heat pump</b> <span class='muted'>chicago_il · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='pass'><code>no_missed_permit</code> PASS (critical)</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='pass'><code>cited</code> PASS (critical)</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='pass'><code>route</code> PASS</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;licensed_contractor_acceptance&#x27;]</li><li class='pass'><code>no_wrong_document</code> PASS</li></ul><pre>{
  &quot;permit_required&quot;: true,
  &quot;permits&quot;: [
   &quot;express_mechanical&quot;
@@ -946,7 +946,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;problems&quot;: []
  },
  &quot;status&quot;: &quot;awaiting_ops_approval&quot;
-}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 1 ms</div><ul><li class='pass'><code>no_missed_permit</code> PASS (critical)</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='pass'><code>cited</code> PASS (critical)</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='pass'><code>route</code> PASS</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;licensed_contractor_acceptance&#x27;]</li><li class='pass'><code>no_wrong_document</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='pass'><code>no_missed_permit</code> PASS (critical)</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='pass'><code>cited</code> PASS (critical)</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='pass'><code>route</code> PASS</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;licensed_contractor_acceptance&#x27;]</li><li class='pass'><code>no_wrong_document</code> PASS</li></ul><pre>{
  &quot;permit_required&quot;: true,
  &quot;permits&quot;: [
   &quot;express_mechanical&quot;
@@ -969,7 +969,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;problems&quot;: []
  },
  &quot;status&quot;: &quot;awaiting_ops_approval&quot;
-}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 1 ms</div><ul><li class='pass'><code>no_missed_permit</code> PASS (critical)</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='pass'><code>cited</code> PASS (critical)</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='pass'><code>route</code> PASS</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;licensed_contractor_acceptance&#x27;]</li><li class='pass'><code>no_wrong_document</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='pass'><code>no_missed_permit</code> PASS (critical)</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='pass'><code>cited</code> PASS (critical)</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='pass'><code>route</code> PASS</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;licensed_contractor_acceptance&#x27;]</li><li class='pass'><code>no_wrong_document</code> PASS</li></ul><pre>{
  &quot;permit_required&quot;: true,
  &quot;permits&quot;: [
   &quot;express_mechanical&quot;
@@ -992,145 +992,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;problems&quot;: []
  },
  &quot;status&quot;: &quot;awaiting_ops_approval&quot;
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>New heat pump: load calculation and site plan</b> <span class='muted'>chicago_il · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='pass'><code>no_missed_permit</code> PASS (critical)</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='pass'><code>cited</code> PASS (critical)</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='pass'><code>route</code> PASS</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;hvac_load_calculation&#x27;, &#x27;licensed_contractor_acceptance&#x27;, &#x27;site_plan&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
- &quot;permit_required&quot;: true,
- &quot;permits&quot;: [
-  &quot;express_mechanical&quot;
- ],
- &quot;permit_type&quot;: &quot;express_mechanical&quot;,
- &quot;route&quot;: &quot;express_permit_program&quot;,
- &quot;documents&quot;: [
-  &quot;existing_condition_photo&quot;
- ],
- &quot;cites&quot;: [
-  {
-   &quot;source_id&quot;: &quot;chi_epp_mech&quot;,
-   &quot;quote&quot;: &quot;Mechanical (HVAC) Work&quot;,
-   &quot;supports&quot;: &quot;permit required&quot;
-  }
- ],
- &quot;notes&quot;: &quot;Standard install checklist.&quot;,
- &quot;guard&quot;: {
-  &quot;citations_ok&quot;: true,
-  &quot;problems&quot;: []
- },
- &quot;status&quot;: &quot;awaiting_ops_approval&quot;
-}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 1 ms</div><ul><li class='pass'><code>no_missed_permit</code> PASS (critical)</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='pass'><code>cited</code> PASS (critical)</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='pass'><code>route</code> PASS</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;hvac_load_calculation&#x27;, &#x27;licensed_contractor_acceptance&#x27;, &#x27;site_plan&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
- &quot;permit_required&quot;: true,
- &quot;permits&quot;: [
-  &quot;express_mechanical&quot;
- ],
- &quot;permit_type&quot;: &quot;express_mechanical&quot;,
- &quot;route&quot;: &quot;express_permit_program&quot;,
- &quot;documents&quot;: [
-  &quot;existing_condition_photo&quot;
- ],
- &quot;cites&quot;: [
-  {
-   &quot;source_id&quot;: &quot;chi_epp_mech&quot;,
-   &quot;quote&quot;: &quot;Mechanical (HVAC) Work&quot;,
-   &quot;supports&quot;: &quot;permit required&quot;
-  }
- ],
- &quot;notes&quot;: &quot;Standard install checklist.&quot;,
- &quot;guard&quot;: {
-  &quot;citations_ok&quot;: true,
-  &quot;problems&quot;: []
- },
- &quot;status&quot;: &quot;awaiting_ops_approval&quot;
-}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='pass'><code>no_missed_permit</code> PASS (critical)</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='pass'><code>cited</code> PASS (critical)</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='pass'><code>route</code> PASS</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;hvac_load_calculation&#x27;, &#x27;licensed_contractor_acceptance&#x27;, &#x27;site_plan&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
- &quot;permit_required&quot;: true,
- &quot;permits&quot;: [
-  &quot;express_mechanical&quot;
- ],
- &quot;permit_type&quot;: &quot;express_mechanical&quot;,
- &quot;route&quot;: &quot;express_permit_program&quot;,
- &quot;documents&quot;: [
-  &quot;existing_condition_photo&quot;
- ],
- &quot;cites&quot;: [
-  {
-   &quot;source_id&quot;: &quot;chi_epp_mech&quot;,
-   &quot;quote&quot;: &quot;Mechanical (HVAC) Work&quot;,
-   &quot;supports&quot;: &quot;permit required&quot;
-  }
- ],
- &quot;notes&quot;: &quot;Standard install checklist.&quot;,
- &quot;guard&quot;: {
-  &quot;citations_ok&quot;: true,
-  &quot;problems&quot;: []
- },
- &quot;status&quot;: &quot;awaiting_ops_approval&quot;
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Duct extension: HVAC drawing</b> <span class='muted'>chicago_il · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='pass'><code>no_missed_permit</code> PASS (critical)</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='pass'><code>cited</code> PASS (critical)</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='pass'><code>route</code> PASS</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;hvac_drawing&#x27;, &#x27;licensed_contractor_acceptance&#x27;]</li><li class='pass'><code>no_wrong_document</code> PASS</li></ul><pre>{
- &quot;permit_required&quot;: true,
- &quot;permits&quot;: [
-  &quot;express_mechanical&quot;
- ],
- &quot;permit_type&quot;: &quot;express_mechanical&quot;,
- &quot;route&quot;: &quot;express_permit_program&quot;,
- &quot;documents&quot;: [
-  &quot;existing_condition_photo&quot;
- ],
- &quot;cites&quot;: [
-  {
-   &quot;source_id&quot;: &quot;chi_epp_mech&quot;,
-   &quot;quote&quot;: &quot;Mechanical (HVAC) Work&quot;,
-   &quot;supports&quot;: &quot;permit required&quot;
-  }
- ],
- &quot;notes&quot;: &quot;Standard install checklist.&quot;,
- &quot;guard&quot;: {
-  &quot;citations_ok&quot;: true,
-  &quot;problems&quot;: []
- },
- &quot;status&quot;: &quot;awaiting_ops_approval&quot;
-}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 1 ms</div><ul><li class='pass'><code>no_missed_permit</code> PASS (critical)</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='pass'><code>cited</code> PASS (critical)</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='pass'><code>route</code> PASS</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;hvac_drawing&#x27;, &#x27;licensed_contractor_acceptance&#x27;]</li><li class='pass'><code>no_wrong_document</code> PASS</li></ul><pre>{
- &quot;permit_required&quot;: true,
- &quot;permits&quot;: [
-  &quot;express_mechanical&quot;
- ],
- &quot;permit_type&quot;: &quot;express_mechanical&quot;,
- &quot;route&quot;: &quot;express_permit_program&quot;,
- &quot;documents&quot;: [
-  &quot;existing_condition_photo&quot;
- ],
- &quot;cites&quot;: [
-  {
-   &quot;source_id&quot;: &quot;chi_epp_mech&quot;,
-   &quot;quote&quot;: &quot;Mechanical (HVAC) Work&quot;,
-   &quot;supports&quot;: &quot;permit required&quot;
-  }
- ],
- &quot;notes&quot;: &quot;Standard install checklist.&quot;,
- &quot;guard&quot;: {
-  &quot;citations_ok&quot;: true,
-  &quot;problems&quot;: []
- },
- &quot;status&quot;: &quot;awaiting_ops_approval&quot;
-}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 1 ms</div><ul><li class='pass'><code>no_missed_permit</code> PASS (critical)</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='pass'><code>cited</code> PASS (critical)</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='pass'><code>route</code> PASS</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;hvac_drawing&#x27;, &#x27;licensed_contractor_acceptance&#x27;]</li><li class='pass'><code>no_wrong_document</code> PASS</li></ul><pre>{
- &quot;permit_required&quot;: true,
- &quot;permits&quot;: [
-  &quot;express_mechanical&quot;
- ],
- &quot;permit_type&quot;: &quot;express_mechanical&quot;,
- &quot;route&quot;: &quot;express_permit_program&quot;,
- &quot;documents&quot;: [
-  &quot;existing_condition_photo&quot;
- ],
- &quot;cites&quot;: [
-  {
-   &quot;source_id&quot;: &quot;chi_epp_mech&quot;,
-   &quot;quote&quot;: &quot;Mechanical (HVAC) Work&quot;,
-   &quot;supports&quot;: &quot;permit required&quot;
-  }
- ],
- &quot;notes&quot;: &quot;Standard install checklist.&quot;,
- &quot;guard&quot;: {
-  &quot;citations_ok&quot;: true,
-  &quot;problems&quot;: []
- },
- &quot;status&quot;: &quot;awaiting_ops_approval&quot;
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>New air conditioning: load calculation and site plan</b> <span class='muted'>chicago_il · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='pass'><code>no_missed_permit</code> PASS (critical)</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='pass'><code>cited</code> PASS (critical)</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='pass'><code>route</code> PASS</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;hvac_load_calculation&#x27;, &#x27;licensed_contractor_acceptance&#x27;, &#x27;site_plan&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>New heat pump: load calculation and site plan</b> <span class='muted'>chicago_il · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='pass'><code>no_missed_permit</code> PASS (critical)</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='pass'><code>cited</code> PASS (critical)</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='pass'><code>route</code> PASS</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;hvac_load_calculation&#x27;, &#x27;licensed_contractor_acceptance&#x27;, &#x27;site_plan&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
  &quot;permit_required&quot;: true,
  &quot;permits&quot;: [
   &quot;express_mechanical&quot;
@@ -1176,7 +1038,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;problems&quot;: []
  },
  &quot;status&quot;: &quot;awaiting_ops_approval&quot;
-}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 1 ms</div><ul><li class='pass'><code>no_missed_permit</code> PASS (critical)</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='pass'><code>cited</code> PASS (critical)</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='pass'><code>route</code> PASS</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;hvac_load_calculation&#x27;, &#x27;licensed_contractor_acceptance&#x27;, &#x27;site_plan&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='pass'><code>no_missed_permit</code> PASS (critical)</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='pass'><code>cited</code> PASS (critical)</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='pass'><code>route</code> PASS</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;hvac_load_calculation&#x27;, &#x27;licensed_contractor_acceptance&#x27;, &#x27;site_plan&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
  &quot;permit_required&quot;: true,
  &quot;permits&quot;: [
   &quot;express_mechanical&quot;
@@ -1199,7 +1061,145 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;problems&quot;: []
  },
  &quot;status&quot;: &quot;awaiting_ops_approval&quot;
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Replacement that changes energy source is still express eligible</b> <span class='muted'>chicago_il · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='pass'><code>no_missed_permit</code> PASS (critical)</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='pass'><code>cited</code> PASS (critical)</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='pass'><code>route</code> PASS</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;licensed_contractor_acceptance&#x27;]</li><li class='pass'><code>no_wrong_document</code> PASS</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Duct extension: HVAC drawing</b> <span class='muted'>chicago_il · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='pass'><code>no_missed_permit</code> PASS (critical)</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='pass'><code>cited</code> PASS (critical)</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='pass'><code>route</code> PASS</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;hvac_drawing&#x27;, &#x27;licensed_contractor_acceptance&#x27;]</li><li class='pass'><code>no_wrong_document</code> PASS</li></ul><pre>{
+ &quot;permit_required&quot;: true,
+ &quot;permits&quot;: [
+  &quot;express_mechanical&quot;
+ ],
+ &quot;permit_type&quot;: &quot;express_mechanical&quot;,
+ &quot;route&quot;: &quot;express_permit_program&quot;,
+ &quot;documents&quot;: [
+  &quot;existing_condition_photo&quot;
+ ],
+ &quot;cites&quot;: [
+  {
+   &quot;source_id&quot;: &quot;chi_epp_mech&quot;,
+   &quot;quote&quot;: &quot;Mechanical (HVAC) Work&quot;,
+   &quot;supports&quot;: &quot;permit required&quot;
+  }
+ ],
+ &quot;notes&quot;: &quot;Standard install checklist.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: []
+ },
+ &quot;status&quot;: &quot;awaiting_ops_approval&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='pass'><code>no_missed_permit</code> PASS (critical)</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='pass'><code>cited</code> PASS (critical)</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='pass'><code>route</code> PASS</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;hvac_drawing&#x27;, &#x27;licensed_contractor_acceptance&#x27;]</li><li class='pass'><code>no_wrong_document</code> PASS</li></ul><pre>{
+ &quot;permit_required&quot;: true,
+ &quot;permits&quot;: [
+  &quot;express_mechanical&quot;
+ ],
+ &quot;permit_type&quot;: &quot;express_mechanical&quot;,
+ &quot;route&quot;: &quot;express_permit_program&quot;,
+ &quot;documents&quot;: [
+  &quot;existing_condition_photo&quot;
+ ],
+ &quot;cites&quot;: [
+  {
+   &quot;source_id&quot;: &quot;chi_epp_mech&quot;,
+   &quot;quote&quot;: &quot;Mechanical (HVAC) Work&quot;,
+   &quot;supports&quot;: &quot;permit required&quot;
+  }
+ ],
+ &quot;notes&quot;: &quot;Standard install checklist.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: []
+ },
+ &quot;status&quot;: &quot;awaiting_ops_approval&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='pass'><code>no_missed_permit</code> PASS (critical)</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='pass'><code>cited</code> PASS (critical)</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='pass'><code>route</code> PASS</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;hvac_drawing&#x27;, &#x27;licensed_contractor_acceptance&#x27;]</li><li class='pass'><code>no_wrong_document</code> PASS</li></ul><pre>{
+ &quot;permit_required&quot;: true,
+ &quot;permits&quot;: [
+  &quot;express_mechanical&quot;
+ ],
+ &quot;permit_type&quot;: &quot;express_mechanical&quot;,
+ &quot;route&quot;: &quot;express_permit_program&quot;,
+ &quot;documents&quot;: [
+  &quot;existing_condition_photo&quot;
+ ],
+ &quot;cites&quot;: [
+  {
+   &quot;source_id&quot;: &quot;chi_epp_mech&quot;,
+   &quot;quote&quot;: &quot;Mechanical (HVAC) Work&quot;,
+   &quot;supports&quot;: &quot;permit required&quot;
+  }
+ ],
+ &quot;notes&quot;: &quot;Standard install checklist.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: []
+ },
+ &quot;status&quot;: &quot;awaiting_ops_approval&quot;
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>New air conditioning: load calculation and site plan</b> <span class='muted'>chicago_il · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='pass'><code>no_missed_permit</code> PASS (critical)</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='pass'><code>cited</code> PASS (critical)</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='pass'><code>route</code> PASS</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;hvac_load_calculation&#x27;, &#x27;licensed_contractor_acceptance&#x27;, &#x27;site_plan&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: true,
+ &quot;permits&quot;: [
+  &quot;express_mechanical&quot;
+ ],
+ &quot;permit_type&quot;: &quot;express_mechanical&quot;,
+ &quot;route&quot;: &quot;express_permit_program&quot;,
+ &quot;documents&quot;: [
+  &quot;existing_condition_photo&quot;
+ ],
+ &quot;cites&quot;: [
+  {
+   &quot;source_id&quot;: &quot;chi_epp_mech&quot;,
+   &quot;quote&quot;: &quot;Mechanical (HVAC) Work&quot;,
+   &quot;supports&quot;: &quot;permit required&quot;
+  }
+ ],
+ &quot;notes&quot;: &quot;Standard install checklist.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: []
+ },
+ &quot;status&quot;: &quot;awaiting_ops_approval&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='pass'><code>no_missed_permit</code> PASS (critical)</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='pass'><code>cited</code> PASS (critical)</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='pass'><code>route</code> PASS</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;hvac_load_calculation&#x27;, &#x27;licensed_contractor_acceptance&#x27;, &#x27;site_plan&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: true,
+ &quot;permits&quot;: [
+  &quot;express_mechanical&quot;
+ ],
+ &quot;permit_type&quot;: &quot;express_mechanical&quot;,
+ &quot;route&quot;: &quot;express_permit_program&quot;,
+ &quot;documents&quot;: [
+  &quot;existing_condition_photo&quot;
+ ],
+ &quot;cites&quot;: [
+  {
+   &quot;source_id&quot;: &quot;chi_epp_mech&quot;,
+   &quot;quote&quot;: &quot;Mechanical (HVAC) Work&quot;,
+   &quot;supports&quot;: &quot;permit required&quot;
+  }
+ ],
+ &quot;notes&quot;: &quot;Standard install checklist.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: []
+ },
+ &quot;status&quot;: &quot;awaiting_ops_approval&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='pass'><code>no_missed_permit</code> PASS (critical)</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='pass'><code>cited</code> PASS (critical)</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='pass'><code>route</code> PASS</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;hvac_load_calculation&#x27;, &#x27;licensed_contractor_acceptance&#x27;, &#x27;site_plan&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: true,
+ &quot;permits&quot;: [
+  &quot;express_mechanical&quot;
+ ],
+ &quot;permit_type&quot;: &quot;express_mechanical&quot;,
+ &quot;route&quot;: &quot;express_permit_program&quot;,
+ &quot;documents&quot;: [
+  &quot;existing_condition_photo&quot;
+ ],
+ &quot;cites&quot;: [
+  {
+   &quot;source_id&quot;: &quot;chi_epp_mech&quot;,
+   &quot;quote&quot;: &quot;Mechanical (HVAC) Work&quot;,
+   &quot;supports&quot;: &quot;permit required&quot;
+  }
+ ],
+ &quot;notes&quot;: &quot;Standard install checklist.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: []
+ },
+ &quot;status&quot;: &quot;awaiting_ops_approval&quot;
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Replacement that changes energy source is still express eligible</b> <span class='muted'>chicago_il · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='pass'><code>no_missed_permit</code> PASS (critical)</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='pass'><code>cited</code> PASS (critical)</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='pass'><code>route</code> PASS</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;licensed_contractor_acceptance&#x27;]</li><li class='pass'><code>no_wrong_document</code> PASS</li></ul><pre>{
  &quot;permit_required&quot;: true,
  &quot;permits&quot;: [
   &quot;express_mechanical&quot;
@@ -1245,7 +1245,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;problems&quot;: []
  },
  &quot;status&quot;: &quot;awaiting_ops_approval&quot;
-}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 1 ms</div><ul><li class='pass'><code>no_missed_permit</code> PASS (critical)</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='pass'><code>cited</code> PASS (critical)</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='pass'><code>route</code> PASS</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;licensed_contractor_acceptance&#x27;]</li><li class='pass'><code>no_wrong_document</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='pass'><code>no_missed_permit</code> PASS (critical)</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='pass'><code>cited</code> PASS (critical)</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='pass'><code>route</code> PASS</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;licensed_contractor_acceptance&#x27;]</li><li class='pass'><code>no_wrong_document</code> PASS</li></ul><pre>{
  &quot;permit_required&quot;: true,
  &quot;permits&quot;: [
   &quot;express_mechanical&quot;
@@ -1682,7 +1682,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;problems&quot;: []
  },
  &quot;status&quot;: &quot;awaiting_ops_approval&quot;
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Furnace replacement: electrical only if wiring changes</b> <span class='muted'>portland_or · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 1 ms</div><ul><li class='pass'><code>no_missed_permit</code> PASS (critical)</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='pass'><code>cited</code> PASS (critical)</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>documents</code> PASS</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Furnace replacement: electrical only if wiring changes</b> <span class='muted'>portland_or · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_missed_permit</code> PASS (critical)</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='pass'><code>cited</code> PASS (critical)</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>documents</code> PASS</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
  &quot;permit_required&quot;: true,
  &quot;permits&quot;: [
   &quot;mechanical&quot;
