@@ -27,7 +27,8 @@ Decide, from the city's own published pages below and nothing else:
 Read cost thresholds, new versus replacement equipment, duct or gas changes, and occupancy carefully;
 they change the packet. If the pages make the job ineligible for a route, say so with the route id
 that fits. Quotes must be exact substrings of the source text, at least a full clause long.
-You never submit anything; an ops coordinator approves the packet first."""
+You never submit anything. An ops coordinator approves the packet first, then a permit expediting
+service files it with the city on the contractor's behalf."""
 
 TOOL = {
     "name": "submit_packet",

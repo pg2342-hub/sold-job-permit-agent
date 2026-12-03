@@ -38,7 +38,7 @@ def route(case, out):
 
 @checks.check("documents", "Packet has every required document")
 def documents(case, out):
-    if case.expected["route"] == "not_eligible_standalone":
+    if case.expected["route"] == "residential_plan_review":
         return NA
     missing = set(case.expected["documents"]) - set(out.get("documents", []))
     return not missing or ("fail", f"missing {sorted(missing)}")

@@ -4,7 +4,7 @@ Demo page: https://pranavgudise.dev/sold-job-permit-agent/
 
 [![ci](https://github.com/pg2342-hub/sold-job-permit-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/pg2342-hub/sold-job-permit-agent/actions/workflows/ci.yml)
 
-A residential HVAC job is sold in ServiceTitan. Before an installer can go out, someone has to work out, for that address, whether a permit is needed, which ones, how to file, and what the packet must contain. The answer changes by city and by job: a new mini split is not a replacement, a $17,500 changeout crosses a filing threshold that a $9,800 one does not, duct work adds a document, a vacant house changes the route.
+A residential HVAC job is sold in ServiceTitan. Before an installer can go out, someone has to work out, for that address, whether a permit is needed, which ones, how to file, and what the packet must contain. The answer changes by city and by job: a new mini split is not a replacement, a $17,500 changeout crosses a filing threshold that a $9,800 one does not, a new outdoor unit adds a placement check, and work tied to an open remodel permit changes the route.
 
 This build is a proof of concept for that step, plus the data a first discovery call would bring.
 

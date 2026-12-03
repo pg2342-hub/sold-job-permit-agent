@@ -5,11 +5,6 @@
       "id": "aus_standalone",
       "title": "Apply for a Standalone Permit",
       "url": "https://austintexas.gov/development-services/apply-standalone-permit"
-    },
-    {
-      "id": "aus_final_checklist",
-      "title": "Residential Mechanical Final Inspection Checklist (PDF)",
-      "url": "https://austin.widen.net/view/pdf/mihmwh7a1i/RES_MechanicalFinalInspectionChecklist.pdf?t.download=true"
     }
   ],
   "permit_types": [
@@ -40,14 +35,6 @@
     {
       "id": "registered_trade_contractor",
       "label": "Licensed, registered mechanical contractor requests and is assigned to the permit"
-    },
-    {
-      "id": "duct_test_report",
-      "label": "Approved third-party duct test report available at final inspection"
-    },
-    {
-      "id": "install_instructions_on_site",
-      "label": "Manufacturer installation instructions on site for inspection"
     }
   ]
 }

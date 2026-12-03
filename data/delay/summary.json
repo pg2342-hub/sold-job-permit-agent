@@ -1,51 +1,72 @@
 {
-  "window": {
-    "issued_from": "2025-12-01",
-    "issued_before": "2026-12-01"
+ "window": {
+  "issued_from": "2025-12-01",
+  "issued_before": "2026-12-01"
+ },
+ "pulled_at": "2026-12-03T05:31:47+00:00",
+ "cities": [
+  {
+   "city": "Austin, TX",
+   "dataset": "Issued Construction Permits",
+   "source": "https://data.austintexas.gov/d/3syk-w9eu",
+   "scope": "Residential mechanical permits with work class Change Out",
+   "permits": 4376,
+   "dropped": 27,
+   "median_days": 5.0,
+   "p75_days": 7.0,
+   "p90_days": 12.0,
+   "share_within_1_day": 0.154,
+   "buckets": {
+    "same or next day": 672,
+    "2 to 7 days": 2789,
+    "8 to 30 days": 783,
+    "31 to 90 days": 95,
+    "over 90 days": 37
+   },
+   "pulled_on": "2026-12-03",
+   "pulled_by": "GitHub Actions"
   },
-  "pulled_at": "2026-12-03T05:31:47+00:00",
-  "cities": [
-    {
-      "city": "Austin, TX",
-      "dataset": "Issued Construction Permits",
-      "source": "https://data.austintexas.gov/d/3syk-w9eu",
-      "scope": "Residential mechanical permits with work class Change Out",
-      "permits": 4376,
-      "dropped": 27,
-      "median_days": 5.0,
-      "p75_days": 7.0,
-      "p90_days": 12.0,
-      "share_within_1_day": 0.154,
-      "buckets": {
-        "same or next day": 672,
-        "2 to 7 days": 2789,
-        "8 to 30 days": 783,
-        "31 to 90 days": 95,
-        "over 90 days": 37
-      },
-      "pulled_on": "2026-12-03",
-      "pulled_by": "GitHub Actions"
-    },
-    {
-      "city": "Chicago, IL",
-      "dataset": "Building Permits",
-      "source": "https://data.cityofchicago.org/d/ydr8-5enu",
-      "scope": "Permits with work type Mechanical Work whose description names HVAC equipment",
-      "permits": 184,
-      "dropped": 0,
-      "median_days": 8.0,
-      "p75_days": 19.0,
-      "p90_days": 40.4,
-      "share_within_1_day": 0.212,
-      "buckets": {
-        "same or next day": 39,
-        "2 to 7 days": 50,
-        "8 to 30 days": 70,
-        "31 to 90 days": 19,
-        "over 90 days": 6
-      },
-      "pulled_on": "2026-12-03",
-      "pulled_by": "GitHub Actions"
-    }
-  ]
+  {
+   "city": "Chicago, IL",
+   "dataset": "Building Permits",
+   "source": "https://data.cityofchicago.org/d/ydr8-5enu",
+   "scope": "Permits with work type Mechanical Work whose description names HVAC equipment",
+   "permits": 184,
+   "dropped": 0,
+   "median_days": 8.0,
+   "p75_days": 19.0,
+   "p90_days": 40.4,
+   "share_within_1_day": 0.212,
+   "buckets": {
+    "same or next day": 39,
+    "2 to 7 days": 50,
+    "8 to 30 days": 70,
+    "31 to 90 days": 19,
+    "over 90 days": 6
+   },
+   "pulled_on": "2026-12-03",
+   "pulled_by": "GitHub Actions"
+  },
+  {
+   "city": "Orlando, FL",
+   "dataset": "Permit Applications",
+   "source": "https://data.cityoforlando.net/d/ryhf-m453",
+   "scope": "Mechanical permits on existing one and two family homes (work types Repair and Alteration)",
+   "permits": 1505,
+   "dropped": 3,
+   "median_days": 1.0,
+   "p75_days": 3.0,
+   "p90_days": 9.0,
+   "share_within_1_day": 0.66,
+   "buckets": {
+    "same or next day": 994,
+    "2 to 7 days": 329,
+    "8 to 30 days": 127,
+    "31 to 90 days": 38,
+    "over 90 days": 17
+   },
+   "pulled_on": "2026-12-03",
+   "pulled_by": "browser (city portal refuses cloud runners)"
+  }
+ ]
 }
