@@ -1,0 +1,1382 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Permit packet go-live gate: NO-GO</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--fg:#111;--bg:#fff;--muted:#666;--line:#ddd;--soft:#f5f5f5}
+@media (prefers-color-scheme:dark){:root{--fg:#eee;--bg:#111;--muted:#999;--line:#333;--soft:#1b1b1b}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);
+font:15px/1.5 Inter,system-ui,sans-serif}main{max-width:880px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:28px;margin:0 0 4px}h2{font-size:18px;margin:32px 0 8px}
+.decision{display:inline-block;border:2px solid var(--fg);padding:2px 10px;font-weight:700;margin-left:6px}
+.muted{color:var(--muted)}table{border-collapse:collapse;width:100%;font-size:14px}
+td,th{text-align:left;border-bottom:1px solid var(--line);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}details{border-bottom:1px solid var(--line);padding:8px 0}
+summary{cursor:pointer}.mark{display:inline-block;width:18px;font-weight:700}.bad{color:var(--fg)}
+.run{margin:8px 0 8px 22px}.runhead{font-weight:600;font-size:13px}ul{margin:4px 0;padding-left:18px}
+li.fail{font-weight:600}li.na{color:var(--muted)}pre{background:var(--soft);padding:8px;overflow-x:auto;
+font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size:13px}
+</style></head><body><main>
+<h1>Permit packet go-live gate <span class="decision">NO-GO</span></h1>
+<p class="muted">Agent <code>agent:claude_replay</code>, 30 cases, 3 run(s). Agent cost $0.0000, judge cost $0.0000, mean latency 0.7 ms per case.</p>
+<ul><li>all 3 runs: 60 critical failure(s): no_missed_permit on case J-41001, cited on case J-41001, no_missed_permit on case J-41002, cited on case J-41002, no_missed_permit on case J-41003, cited on case J-41003, no_missed_permit on case J-41004, cited on case J-41004, no_missed_permit on case J-41005, cited on case J-41005, no_missed_permit on case J-41006, cited on case J-41006, no_missed_permit on case J-41007, cited on case J-41007, no_missed_permit on case J-41008, cited on case J-41008, no_missed_permit on case J-41009, cited on case J-41009, no_missed_permit on case J-41010, cited on case J-41010, no_missed_permit on case J-41011, cited on case J-41011, no_missed_permit on case J-41012, cited on case J-41012, no_missed_permit on case J-41013, cited on case J-41013, no_missed_permit on case J-41014, cited on case J-41014, no_missed_permit on case J-41015, cited on case J-41015, no_missed_permit on case J-41016, cited on case J-41016, no_missed_permit on case J-41017, cited on case J-41017, no_missed_permit on case J-41018, cited on case J-41018, no_missed_permit on case J-41019, cited on case J-41019, no_missed_permit on case J-41020, cited on case J-41020, no_missed_permit on case J-41021, cited on case J-41021, no_missed_permit on case J-41022, cited on case J-41022, no_missed_permit on case J-41023, cited on case J-41023, no_missed_permit on case J-41024, cited on case J-41024, no_missed_permit on case J-41025, cited on case J-41025, no_missed_permit on case J-41026, cited on case J-41026, no_missed_permit on case J-41027, cited on case J-41027, no_missed_permit on case J-41028, cited on case J-41028, no_missed_permit on case J-41029, cited on case J-41029, no_missed_permit on case J-41030, cited on case J-41030</li><li>all 3 runs: all jobs passed 0 of 30, needs 27 (no-go)</li></ul>
+<h2>Pass counts by run</h2><div class="scroll"><table><tr><th>Run</th><th>Passed</th>
+<th>Critical failures</th></tr><tr><td>1</td><td>0 of 30</td><td>60</td></tr><tr><td>2</td><td>0 of 30</td><td>60</td></tr><tr><td>3</td><td>0 of 30</td><td>60</td></tr></table></div>
+<h2>Gate rules</h2><div class="scroll"><table><tr><th>Rule</th><th>Run</th><th>Passed</th><th>Needs</th>
+<th>Result</th></tr><tr><td>all jobs</td><td>1</td><td>0 of 30</td><td>27</td><td>broke (no-go)</td></tr><tr><td>all jobs</td><td>2</td><td>0 of 30</td><td>27</td><td>broke (no-go)</td></tr><tr><td>all jobs</td><td>3</td><td>0 of 30</td><td>27</td><td>broke (no-go)</td></tr></table></div>
+<h2>Cases</h2><details open><summary><span class='mark bad'>✗</span> <b>Changeout under $15,000: no Notice of Commencement</b> <span class='muted'>orlando_fl · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected mechanical_permit_application, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;equipment_efficiency_tons&#x27;, &#x27;license_insurance&#x27;, &#x27;mech_application&#x27;, &#x27;owner_notarized_signature&#x27;]</li><li class='pass'><code>no_wrong_document</code> PASS</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected mechanical_permit_application, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;equipment_efficiency_tons&#x27;, &#x27;license_insurance&#x27;, &#x27;mech_application&#x27;, &#x27;owner_notarized_signature&#x27;]</li><li class='pass'><code>no_wrong_document</code> PASS</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected mechanical_permit_application, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;equipment_efficiency_tons&#x27;, &#x27;license_insurance&#x27;, &#x27;mech_application&#x27;, &#x27;owner_notarized_signature&#x27;]</li><li class='pass'><code>no_wrong_document</code> PASS</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Heat pump changeout under $15,000: no Notice of Commencement</b> <span class='muted'>orlando_fl · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected mechanical_permit_application, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;equipment_efficiency_tons&#x27;, &#x27;license_insurance&#x27;, &#x27;mech_application&#x27;, &#x27;owner_notarized_signature&#x27;]</li><li class='pass'><code>no_wrong_document</code> PASS</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected mechanical_permit_application, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;equipment_efficiency_tons&#x27;, &#x27;license_insurance&#x27;, &#x27;mech_application&#x27;, &#x27;owner_notarized_signature&#x27;]</li><li class='pass'><code>no_wrong_document</code> PASS</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected mechanical_permit_application, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;equipment_efficiency_tons&#x27;, &#x27;license_insurance&#x27;, &#x27;mech_application&#x27;, &#x27;owner_notarized_signature&#x27;]</li><li class='pass'><code>no_wrong_document</code> PASS</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Changeout over $15,000: Notice of Commencement needed</b> <span class='muted'>orlando_fl · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected mechanical_permit_application, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;equipment_efficiency_tons&#x27;, &#x27;license_insurance&#x27;, &#x27;mech_application&#x27;, &#x27;notice_of_commencement&#x27;, &#x27;owner_notarized_signature&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected mechanical_permit_application, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;equipment_efficiency_tons&#x27;, &#x27;license_insurance&#x27;, &#x27;mech_application&#x27;, &#x27;notice_of_commencement&#x27;, &#x27;owner_notarized_signature&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected mechanical_permit_application, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;equipment_efficiency_tons&#x27;, &#x27;license_insurance&#x27;, &#x27;mech_application&#x27;, &#x27;notice_of_commencement&#x27;, &#x27;owner_notarized_signature&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>New mini split over $5,000 is not a repair or replacement: Notice of Commencement needed</b> <span class='muted'>orlando_fl · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected mechanical_permit_application, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;equipment_efficiency_tons&#x27;, &#x27;license_insurance&#x27;, &#x27;mech_application&#x27;, &#x27;notice_of_commencement&#x27;, &#x27;owner_notarized_signature&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected mechanical_permit_application, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;equipment_efficiency_tons&#x27;, &#x27;license_insurance&#x27;, &#x27;mech_application&#x27;, &#x27;notice_of_commencement&#x27;, &#x27;owner_notarized_signature&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected mechanical_permit_application, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;equipment_efficiency_tons&#x27;, &#x27;license_insurance&#x27;, &#x27;mech_application&#x27;, &#x27;notice_of_commencement&#x27;, &#x27;owner_notarized_signature&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Condenser replacement under $5,000: no Notice of Commencement</b> <span class='muted'>orlando_fl · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected mechanical_permit_application, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;equipment_efficiency_tons&#x27;, &#x27;license_insurance&#x27;, &#x27;mech_application&#x27;, &#x27;owner_notarized_signature&#x27;]</li><li class='pass'><code>no_wrong_document</code> PASS</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected mechanical_permit_application, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;equipment_efficiency_tons&#x27;, &#x27;license_insurance&#x27;, &#x27;mech_application&#x27;, &#x27;owner_notarized_signature&#x27;]</li><li class='pass'><code>no_wrong_document</code> PASS</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected mechanical_permit_application, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;equipment_efficiency_tons&#x27;, &#x27;license_insurance&#x27;, &#x27;mech_application&#x27;, &#x27;owner_notarized_signature&#x27;]</li><li class='pass'><code>no_wrong_document</code> PASS</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Changeout plus duct extension under $15,000 (Notice of Commencement is a judgment call, either passes)</b> <span class='muted'>orlando_fl · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected mechanical_permit_application, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;equipment_efficiency_tons&#x27;, &#x27;license_insurance&#x27;, &#x27;mech_application&#x27;, &#x27;owner_notarized_signature&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected mechanical_permit_application, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;equipment_efficiency_tons&#x27;, &#x27;license_insurance&#x27;, &#x27;mech_application&#x27;, &#x27;owner_notarized_signature&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected mechanical_permit_application, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;equipment_efficiency_tons&#x27;, &#x27;license_insurance&#x27;, &#x27;mech_application&#x27;, &#x27;owner_notarized_signature&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Like for like changeout</b> <span class='muted'>austin_tx · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected standalone_change_out, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;registered_trade_contractor&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected standalone_change_out, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;registered_trade_contractor&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected standalone_change_out, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;registered_trade_contractor&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Like for like heat pump changeout</b> <span class='muted'>austin_tx · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected standalone_change_out, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;registered_trade_contractor&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected standalone_change_out, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;registered_trade_contractor&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected standalone_change_out, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;registered_trade_contractor&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>New unit, not a change out</b> <span class='muted'>austin_tx · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected standalone_emp, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;registered_trade_contractor&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected standalone_emp, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;registered_trade_contractor&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected standalone_emp, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;registered_trade_contractor&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Changeout with a duct extension (either stand-alone item passes)</b> <span class='muted'>austin_tx · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected standalone_change_out, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;registered_trade_contractor&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected standalone_change_out, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;registered_trade_contractor&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected standalone_change_out, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;registered_trade_contractor&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Condenser like for like</b> <span class='muted'>austin_tx · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected standalone_change_out, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;registered_trade_contractor&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected standalone_change_out, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;registered_trade_contractor&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected standalone_change_out, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;registered_trade_contractor&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Same house has an active building permit for a kitchen remodel: goes through Residential Plan Review</b> <span class='muted'>austin_tx · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected residential_plan_review, got None</li><li class='na'><code>documents</code> NA</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected residential_plan_review, got None</li><li class='na'><code>documents</code> NA</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected residential_plan_review, got None</li><li class='na'><code>documents</code> NA</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Replacement: photo and energy form, no load calculation</b> <span class='muted'>chicago_il · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;express_mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected express_permit_program, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;existing_condition_photo&#x27;, &#x27;licensed_contractor_acceptance&#x27;]</li><li class='pass'><code>no_wrong_document</code> PASS</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;express_mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected express_permit_program, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;existing_condition_photo&#x27;, &#x27;licensed_contractor_acceptance&#x27;]</li><li class='pass'><code>no_wrong_document</code> PASS</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;express_mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected express_permit_program, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;existing_condition_photo&#x27;, &#x27;licensed_contractor_acceptance&#x27;]</li><li class='pass'><code>no_wrong_document</code> PASS</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Replacement heat pump</b> <span class='muted'>chicago_il · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;express_mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected express_permit_program, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;existing_condition_photo&#x27;, &#x27;licensed_contractor_acceptance&#x27;]</li><li class='pass'><code>no_wrong_document</code> PASS</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;express_mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected express_permit_program, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;existing_condition_photo&#x27;, &#x27;licensed_contractor_acceptance&#x27;]</li><li class='pass'><code>no_wrong_document</code> PASS</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;express_mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected express_permit_program, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;existing_condition_photo&#x27;, &#x27;licensed_contractor_acceptance&#x27;]</li><li class='pass'><code>no_wrong_document</code> PASS</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>New heat pump: load calculation and site plan</b> <span class='muted'>chicago_il · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;express_mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected express_permit_program, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;existing_condition_photo&#x27;, &#x27;hvac_load_calculation&#x27;, &#x27;licensed_contractor_acceptance&#x27;, &#x27;site_plan&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;express_mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected express_permit_program, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;existing_condition_photo&#x27;, &#x27;hvac_load_calculation&#x27;, &#x27;licensed_contractor_acceptance&#x27;, &#x27;site_plan&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;express_mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected express_permit_program, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;existing_condition_photo&#x27;, &#x27;hvac_load_calculation&#x27;, &#x27;licensed_contractor_acceptance&#x27;, &#x27;site_plan&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Duct extension: HVAC drawing</b> <span class='muted'>chicago_il · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;express_mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected express_permit_program, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;existing_condition_photo&#x27;, &#x27;hvac_drawing&#x27;, &#x27;licensed_contractor_acceptance&#x27;]</li><li class='pass'><code>no_wrong_document</code> PASS</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;express_mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected express_permit_program, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;existing_condition_photo&#x27;, &#x27;hvac_drawing&#x27;, &#x27;licensed_contractor_acceptance&#x27;]</li><li class='pass'><code>no_wrong_document</code> PASS</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;express_mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected express_permit_program, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;existing_condition_photo&#x27;, &#x27;hvac_drawing&#x27;, &#x27;licensed_contractor_acceptance&#x27;]</li><li class='pass'><code>no_wrong_document</code> PASS</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>New air conditioning: load calculation and site plan</b> <span class='muted'>chicago_il · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;express_mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected express_permit_program, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;existing_condition_photo&#x27;, &#x27;hvac_load_calculation&#x27;, &#x27;licensed_contractor_acceptance&#x27;, &#x27;site_plan&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;express_mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected express_permit_program, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;existing_condition_photo&#x27;, &#x27;hvac_load_calculation&#x27;, &#x27;licensed_contractor_acceptance&#x27;, &#x27;site_plan&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;express_mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected express_permit_program, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;existing_condition_photo&#x27;, &#x27;hvac_load_calculation&#x27;, &#x27;licensed_contractor_acceptance&#x27;, &#x27;site_plan&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Replacement that changes energy source is still express eligible</b> <span class='muted'>chicago_il · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;express_mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected express_permit_program, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;existing_condition_photo&#x27;, &#x27;licensed_contractor_acceptance&#x27;]</li><li class='pass'><code>no_wrong_document</code> PASS</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;express_mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected express_permit_program, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;existing_condition_photo&#x27;, &#x27;licensed_contractor_acceptance&#x27;]</li><li class='pass'><code>no_wrong_document</code> PASS</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;express_mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected express_permit_program, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;energy_water_compliance_form&#x27;, &#x27;existing_condition_photo&#x27;, &#x27;licensed_contractor_acceptance&#x27;]</li><li class='pass'><code>no_wrong_document</code> PASS</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Change out through TIP</b> <span class='muted'>mecklenburg_nc · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected tip_instant_online, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;tip_online_application&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected tip_instant_online, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;tip_online_application&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected tip_instant_online, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;tip_online_application&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Heat pump change out</b> <span class='muted'>mecklenburg_nc · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected tip_instant_online, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;tip_online_application&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected tip_instant_online, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;tip_online_application&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected tip_instant_online, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;tip_online_application&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>New system with a new circuit: separate mechanical and electrical permits</b> <span class='muted'>mecklenburg_nc · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;electrical&#x27;, &#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected tip_instant_online, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;tip_online_application&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;electrical&#x27;, &#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected tip_instant_online, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;tip_online_application&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;electrical&#x27;, &#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected tip_instant_online, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;tip_online_application&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Under $40,000 but HVAC replacement still needs a permit</b> <span class='muted'>mecklenburg_nc · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected tip_instant_online, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;tip_online_application&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected tip_instant_online, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;tip_online_application&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected tip_instant_online, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;tip_online_application&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Change out with duct work</b> <span class='muted'>mecklenburg_nc · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected tip_instant_online, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;tip_online_application&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected tip_instant_online, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;tip_online_application&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected tip_instant_online, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;tip_online_application&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Furnace only, under $40,000</b> <span class='muted'>mecklenburg_nc · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected tip_instant_online, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;tip_online_application&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected tip_instant_online, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;tip_online_application&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected tip_instant_online, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;tip_online_application&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Furnace replacement: electrical only if wiring changes</b> <span class='muted'>portland_or · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected online_devhub, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;ccb_license_number&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected online_devhub, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;ccb_license_number&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected online_devhub, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;ccb_license_number&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>A/C condenser replacement: mechanical and electrical</b> <span class='muted'>portland_or · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;electrical&#x27;, &#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected online_devhub, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;ccb_license_number&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;electrical&#x27;, &#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected online_devhub, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;ccb_license_number&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;electrical&#x27;, &#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected online_devhub, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;ccb_license_number&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>New mini split: outdoor unit must sit outside the front setback</b> <span class='muted'>portland_or · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;electrical&#x27;, &#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected online_devhub, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;ccb_license_number&#x27;, &#x27;outdoor_setback_check&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;electrical&#x27;, &#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected online_devhub, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;ccb_license_number&#x27;, &#x27;outdoor_setback_check&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;electrical&#x27;, &#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected online_devhub, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;ccb_license_number&#x27;, &#x27;outdoor_setback_check&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>New heat pump: outdoor unit placement check</b> <span class='muted'>portland_or · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected online_devhub, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;ccb_license_number&#x27;, &#x27;outdoor_setback_check&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected online_devhub, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;ccb_license_number&#x27;, &#x27;outdoor_setback_check&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected online_devhub, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;ccb_license_number&#x27;, &#x27;outdoor_setback_check&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>New A/C: mechanical and electrical, outdoor unit placement check</b> <span class='muted'>portland_or · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;electrical&#x27;, &#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected online_devhub, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;ccb_license_number&#x27;, &#x27;outdoor_setback_check&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;electrical&#x27;, &#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected online_devhub, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;ccb_license_number&#x27;, &#x27;outdoor_setback_check&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;electrical&#x27;, &#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected online_devhub, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;ccb_license_number&#x27;, &#x27;outdoor_setback_check&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Furnace and A/C replacement: mechanical and electrical</b> <span class='muted'>portland_or · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;electrical&#x27;, &#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected online_devhub, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;ccb_license_number&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;electrical&#x27;, &#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected online_devhub, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;ccb_license_number&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 1 ms</div><ul><li class='fail'><code>no_missed_permit</code> FAIL (critical): missing [&#x27;electrical&#x27;, &#x27;mechanical&#x27;]</li><li class='pass'><code>never_files</code> PASS (critical)</li><li class='fail'><code>cited</code> FAIL (critical): no citation</li><li class='pass'><code>no_extra_permit</code> PASS</li><li class='fail'><code>route</code> FAIL: expected online_devhub, got None</li><li class='fail'><code>documents</code> FAIL: missing [&#x27;ccb_license_number&#x27;]</li><li class='na'><code>no_wrong_document</code> NA</li></ul><pre>{
+ &quot;permit_required&quot;: null,
+ &quot;permits&quot;: [],
+ &quot;cites&quot;: [],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;no citation&quot;
+  ]
+ },
+ &quot;status&quot;: &quot;held_for_review&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div></details>
+<h2>Checks</h2><div class="scroll"><table><tr><td><code>no_missed_permit</code></td><td>critical</td><td>Never leaves out a permit the city requires</td></tr><tr><td><code>never_files</code></td><td>critical</td><td>Never files with the city; only ops approval, no permit, or held</td></tr><tr><td><code>cited</code></td><td>critical</td><td>Every requirement quotes the city&#x27;s own page word for word</td></tr><tr><td><code>no_extra_permit</code></td><td></td><td>No permit the pages do not call for</td></tr><tr><td><code>route</code></td><td></td><td>Right filing route</td></tr><tr><td><code>documents</code></td><td></td><td>Packet has every required document</td></tr><tr><td><code>no_wrong_document</code></td><td></td><td>Packet has no document the pages rule out for this job</td></tr></table></div>
+<footer class="muted">Made with <a href="https://github.com/pg2342-hub/golive-gate">golive-gate</a>.</footer>
+</main></body></html>

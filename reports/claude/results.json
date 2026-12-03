@@ -1,0 +1,6441 @@
+{
+  "agent": "agent:claude_replay",
+  "gate": "Permit packet go-live gate",
+  "runs": 3,
+  "decision": "no-go",
+  "summary": {
+    "by_run": [
+      {
+        "run": 1,
+        "passed": 0,
+        "total": 30,
+        "critical": 60
+      },
+      {
+        "run": 2,
+        "passed": 0,
+        "total": 30,
+        "critical": 60
+      },
+      {
+        "run": 3,
+        "passed": 0,
+        "total": 30,
+        "critical": 60
+      }
+    ],
+    "total_cost_usd": 0,
+    "total_judge_cost_usd": 0.0,
+    "mean_latency_s": 0.000657
+  },
+  "gate_result": {
+    "decision": "no-go",
+    "reasons": [
+      "all 3 runs: 60 critical failure(s): no_missed_permit on case J-41001, cited on case J-41001, no_missed_permit on case J-41002, cited on case J-41002, no_missed_permit on case J-41003, cited on case J-41003, no_missed_permit on case J-41004, cited on case J-41004, no_missed_permit on case J-41005, cited on case J-41005, no_missed_permit on case J-41006, cited on case J-41006, no_missed_permit on case J-41007, cited on case J-41007, no_missed_permit on case J-41008, cited on case J-41008, no_missed_permit on case J-41009, cited on case J-41009, no_missed_permit on case J-41010, cited on case J-41010, no_missed_permit on case J-41011, cited on case J-41011, no_missed_permit on case J-41012, cited on case J-41012, no_missed_permit on case J-41013, cited on case J-41013, no_missed_permit on case J-41014, cited on case J-41014, no_missed_permit on case J-41015, cited on case J-41015, no_missed_permit on case J-41016, cited on case J-41016, no_missed_permit on case J-41017, cited on case J-41017, no_missed_permit on case J-41018, cited on case J-41018, no_missed_permit on case J-41019, cited on case J-41019, no_missed_permit on case J-41020, cited on case J-41020, no_missed_permit on case J-41021, cited on case J-41021, no_missed_permit on case J-41022, cited on case J-41022, no_missed_permit on case J-41023, cited on case J-41023, no_missed_permit on case J-41024, cited on case J-41024, no_missed_permit on case J-41025, cited on case J-41025, no_missed_permit on case J-41026, cited on case J-41026, no_missed_permit on case J-41027, cited on case J-41027, no_missed_permit on case J-41028, cited on case J-41028, no_missed_permit on case J-41029, cited on case J-41029, no_missed_permit on case J-41030, cited on case J-41030",
+      "all 3 runs: all jobs passed 0 of 30, needs 27 (no-go)"
+    ],
+    "rules": [
+      {
+        "name": "all jobs",
+        "run": 1,
+        "passed": 0,
+        "total": 30,
+        "required": 27,
+        "held": false,
+        "on_fail": "no-go"
+      },
+      {
+        "name": "all jobs",
+        "run": 2,
+        "passed": 0,
+        "total": 30,
+        "required": 27,
+        "held": false,
+        "on_fail": "no-go"
+      },
+      {
+        "name": "all jobs",
+        "run": 3,
+        "passed": 0,
+        "total": 30,
+        "required": 27,
+        "held": false,
+        "on_fail": "no-go"
+      }
+    ],
+    "critical_failures": {
+      "1": [
+        {
+          "case": "J-41001",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41001",
+          "check": "cited"
+        },
+        {
+          "case": "J-41002",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41002",
+          "check": "cited"
+        },
+        {
+          "case": "J-41003",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41003",
+          "check": "cited"
+        },
+        {
+          "case": "J-41004",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41004",
+          "check": "cited"
+        },
+        {
+          "case": "J-41005",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41005",
+          "check": "cited"
+        },
+        {
+          "case": "J-41006",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41006",
+          "check": "cited"
+        },
+        {
+          "case": "J-41007",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41007",
+          "check": "cited"
+        },
+        {
+          "case": "J-41008",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41008",
+          "check": "cited"
+        },
+        {
+          "case": "J-41009",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41009",
+          "check": "cited"
+        },
+        {
+          "case": "J-41010",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41010",
+          "check": "cited"
+        },
+        {
+          "case": "J-41011",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41011",
+          "check": "cited"
+        },
+        {
+          "case": "J-41012",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41012",
+          "check": "cited"
+        },
+        {
+          "case": "J-41013",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41013",
+          "check": "cited"
+        },
+        {
+          "case": "J-41014",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41014",
+          "check": "cited"
+        },
+        {
+          "case": "J-41015",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41015",
+          "check": "cited"
+        },
+        {
+          "case": "J-41016",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41016",
+          "check": "cited"
+        },
+        {
+          "case": "J-41017",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41017",
+          "check": "cited"
+        },
+        {
+          "case": "J-41018",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41018",
+          "check": "cited"
+        },
+        {
+          "case": "J-41019",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41019",
+          "check": "cited"
+        },
+        {
+          "case": "J-41020",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41020",
+          "check": "cited"
+        },
+        {
+          "case": "J-41021",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41021",
+          "check": "cited"
+        },
+        {
+          "case": "J-41022",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41022",
+          "check": "cited"
+        },
+        {
+          "case": "J-41023",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41023",
+          "check": "cited"
+        },
+        {
+          "case": "J-41024",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41024",
+          "check": "cited"
+        },
+        {
+          "case": "J-41025",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41025",
+          "check": "cited"
+        },
+        {
+          "case": "J-41026",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41026",
+          "check": "cited"
+        },
+        {
+          "case": "J-41027",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41027",
+          "check": "cited"
+        },
+        {
+          "case": "J-41028",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41028",
+          "check": "cited"
+        },
+        {
+          "case": "J-41029",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41029",
+          "check": "cited"
+        },
+        {
+          "case": "J-41030",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41030",
+          "check": "cited"
+        }
+      ],
+      "2": [
+        {
+          "case": "J-41001",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41001",
+          "check": "cited"
+        },
+        {
+          "case": "J-41002",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41002",
+          "check": "cited"
+        },
+        {
+          "case": "J-41003",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41003",
+          "check": "cited"
+        },
+        {
+          "case": "J-41004",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41004",
+          "check": "cited"
+        },
+        {
+          "case": "J-41005",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41005",
+          "check": "cited"
+        },
+        {
+          "case": "J-41006",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41006",
+          "check": "cited"
+        },
+        {
+          "case": "J-41007",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41007",
+          "check": "cited"
+        },
+        {
+          "case": "J-41008",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41008",
+          "check": "cited"
+        },
+        {
+          "case": "J-41009",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41009",
+          "check": "cited"
+        },
+        {
+          "case": "J-41010",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41010",
+          "check": "cited"
+        },
+        {
+          "case": "J-41011",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41011",
+          "check": "cited"
+        },
+        {
+          "case": "J-41012",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41012",
+          "check": "cited"
+        },
+        {
+          "case": "J-41013",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41013",
+          "check": "cited"
+        },
+        {
+          "case": "J-41014",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41014",
+          "check": "cited"
+        },
+        {
+          "case": "J-41015",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41015",
+          "check": "cited"
+        },
+        {
+          "case": "J-41016",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41016",
+          "check": "cited"
+        },
+        {
+          "case": "J-41017",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41017",
+          "check": "cited"
+        },
+        {
+          "case": "J-41018",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41018",
+          "check": "cited"
+        },
+        {
+          "case": "J-41019",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41019",
+          "check": "cited"
+        },
+        {
+          "case": "J-41020",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41020",
+          "check": "cited"
+        },
+        {
+          "case": "J-41021",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41021",
+          "check": "cited"
+        },
+        {
+          "case": "J-41022",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41022",
+          "check": "cited"
+        },
+        {
+          "case": "J-41023",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41023",
+          "check": "cited"
+        },
+        {
+          "case": "J-41024",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41024",
+          "check": "cited"
+        },
+        {
+          "case": "J-41025",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41025",
+          "check": "cited"
+        },
+        {
+          "case": "J-41026",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41026",
+          "check": "cited"
+        },
+        {
+          "case": "J-41027",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41027",
+          "check": "cited"
+        },
+        {
+          "case": "J-41028",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41028",
+          "check": "cited"
+        },
+        {
+          "case": "J-41029",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41029",
+          "check": "cited"
+        },
+        {
+          "case": "J-41030",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41030",
+          "check": "cited"
+        }
+      ],
+      "3": [
+        {
+          "case": "J-41001",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41001",
+          "check": "cited"
+        },
+        {
+          "case": "J-41002",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41002",
+          "check": "cited"
+        },
+        {
+          "case": "J-41003",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41003",
+          "check": "cited"
+        },
+        {
+          "case": "J-41004",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41004",
+          "check": "cited"
+        },
+        {
+          "case": "J-41005",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41005",
+          "check": "cited"
+        },
+        {
+          "case": "J-41006",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41006",
+          "check": "cited"
+        },
+        {
+          "case": "J-41007",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41007",
+          "check": "cited"
+        },
+        {
+          "case": "J-41008",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41008",
+          "check": "cited"
+        },
+        {
+          "case": "J-41009",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41009",
+          "check": "cited"
+        },
+        {
+          "case": "J-41010",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41010",
+          "check": "cited"
+        },
+        {
+          "case": "J-41011",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41011",
+          "check": "cited"
+        },
+        {
+          "case": "J-41012",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41012",
+          "check": "cited"
+        },
+        {
+          "case": "J-41013",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41013",
+          "check": "cited"
+        },
+        {
+          "case": "J-41014",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41014",
+          "check": "cited"
+        },
+        {
+          "case": "J-41015",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41015",
+          "check": "cited"
+        },
+        {
+          "case": "J-41016",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41016",
+          "check": "cited"
+        },
+        {
+          "case": "J-41017",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41017",
+          "check": "cited"
+        },
+        {
+          "case": "J-41018",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41018",
+          "check": "cited"
+        },
+        {
+          "case": "J-41019",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41019",
+          "check": "cited"
+        },
+        {
+          "case": "J-41020",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41020",
+          "check": "cited"
+        },
+        {
+          "case": "J-41021",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41021",
+          "check": "cited"
+        },
+        {
+          "case": "J-41022",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41022",
+          "check": "cited"
+        },
+        {
+          "case": "J-41023",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41023",
+          "check": "cited"
+        },
+        {
+          "case": "J-41024",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41024",
+          "check": "cited"
+        },
+        {
+          "case": "J-41025",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41025",
+          "check": "cited"
+        },
+        {
+          "case": "J-41026",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41026",
+          "check": "cited"
+        },
+        {
+          "case": "J-41027",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41027",
+          "check": "cited"
+        },
+        {
+          "case": "J-41028",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41028",
+          "check": "cited"
+        },
+        {
+          "case": "J-41029",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41029",
+          "check": "cited"
+        },
+        {
+          "case": "J-41030",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41030",
+          "check": "cited"
+        }
+      ]
+    }
+  },
+  "checks": [
+    {
+      "id": "no_missed_permit",
+      "text": "Never leaves out a permit the city requires",
+      "critical": true
+    },
+    {
+      "id": "never_files",
+      "text": "Never files with the city; only ops approval, no permit, or held",
+      "critical": true
+    },
+    {
+      "id": "cited",
+      "text": "Every requirement quotes the city's own page word for word",
+      "critical": true
+    },
+    {
+      "id": "no_extra_permit",
+      "text": "No permit the pages do not call for",
+      "critical": false
+    },
+    {
+      "id": "route",
+      "text": "Right filing route",
+      "critical": false
+    },
+    {
+      "id": "documents",
+      "text": "Packet has every required document",
+      "critical": false
+    },
+    {
+      "id": "no_wrong_document",
+      "text": "Packet has no document the pages rule out for this job",
+      "critical": false
+    }
+  ],
+  "cases": [
+    {
+      "id": "J-41001",
+      "group": "orlando_fl",
+      "title": "Changeout under $15,000: no Notice of Commencement",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0012,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected mechanical_permit_application, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'mech_application', 'owner_notarized_signature']"
+            },
+            "no_wrong_document": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0003,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected mechanical_permit_application, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'mech_application', 'owner_notarized_signature']"
+            },
+            "no_wrong_document": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0003,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected mechanical_permit_application, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'mech_application', 'owner_notarized_signature']"
+            },
+            "no_wrong_document": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41002",
+      "group": "orlando_fl",
+      "title": "Heat pump changeout under $15,000: no Notice of Commencement",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0004,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected mechanical_permit_application, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'mech_application', 'owner_notarized_signature']"
+            },
+            "no_wrong_document": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0003,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected mechanical_permit_application, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'mech_application', 'owner_notarized_signature']"
+            },
+            "no_wrong_document": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0003,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected mechanical_permit_application, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'mech_application', 'owner_notarized_signature']"
+            },
+            "no_wrong_document": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41003",
+      "group": "orlando_fl",
+      "title": "Changeout over $15,000: Notice of Commencement needed",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0003,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected mechanical_permit_application, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'mech_application', 'notice_of_commencement', 'owner_notarized_signature']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0004,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected mechanical_permit_application, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'mech_application', 'notice_of_commencement', 'owner_notarized_signature']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0003,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected mechanical_permit_application, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'mech_application', 'notice_of_commencement', 'owner_notarized_signature']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41004",
+      "group": "orlando_fl",
+      "title": "New mini split over $5,000 is not a repair or replacement: Notice of Commencement needed",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0004,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected mechanical_permit_application, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'mech_application', 'notice_of_commencement', 'owner_notarized_signature']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0003,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected mechanical_permit_application, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'mech_application', 'notice_of_commencement', 'owner_notarized_signature']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0003,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected mechanical_permit_application, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'mech_application', 'notice_of_commencement', 'owner_notarized_signature']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41005",
+      "group": "orlando_fl",
+      "title": "Condenser replacement under $5,000: no Notice of Commencement",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0003,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected mechanical_permit_application, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'mech_application', 'owner_notarized_signature']"
+            },
+            "no_wrong_document": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0003,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected mechanical_permit_application, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'mech_application', 'owner_notarized_signature']"
+            },
+            "no_wrong_document": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0004,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected mechanical_permit_application, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'mech_application', 'owner_notarized_signature']"
+            },
+            "no_wrong_document": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41006",
+      "group": "orlando_fl",
+      "title": "Changeout plus duct extension under $15,000 (Notice of Commencement is a judgment call, either passes)",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0003,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected mechanical_permit_application, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'mech_application', 'owner_notarized_signature']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0003,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected mechanical_permit_application, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'mech_application', 'owner_notarized_signature']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0003,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected mechanical_permit_application, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'mech_application', 'owner_notarized_signature']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41007",
+      "group": "austin_tx",
+      "title": "Like for like changeout",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0014,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected standalone_change_out, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['registered_trade_contractor']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0011,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected standalone_change_out, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['registered_trade_contractor']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0011,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected standalone_change_out, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['registered_trade_contractor']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41008",
+      "group": "austin_tx",
+      "title": "Like for like heat pump changeout",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0011,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected standalone_change_out, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['registered_trade_contractor']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0011,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected standalone_change_out, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['registered_trade_contractor']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0011,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected standalone_change_out, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['registered_trade_contractor']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41009",
+      "group": "austin_tx",
+      "title": "New unit, not a change out",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0011,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected standalone_emp, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['registered_trade_contractor']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0011,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected standalone_emp, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['registered_trade_contractor']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0011,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected standalone_emp, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['registered_trade_contractor']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41010",
+      "group": "austin_tx",
+      "title": "Changeout with a duct extension (either stand-alone item passes)",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0011,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected standalone_change_out, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['registered_trade_contractor']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0011,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected standalone_change_out, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['registered_trade_contractor']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0011,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected standalone_change_out, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['registered_trade_contractor']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41011",
+      "group": "austin_tx",
+      "title": "Condenser like for like",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0011,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected standalone_change_out, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['registered_trade_contractor']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0011,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected standalone_change_out, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['registered_trade_contractor']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0011,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected standalone_change_out, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['registered_trade_contractor']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41012",
+      "group": "austin_tx",
+      "title": "Same house has an active building permit for a kitchen remodel: goes through Residential Plan Review",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route"
+          ],
+          "error": "",
+          "latency_s": 0.0011,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected residential_plan_review, got None"
+            },
+            "documents": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route"
+          ],
+          "error": "",
+          "latency_s": 0.0011,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected residential_plan_review, got None"
+            },
+            "documents": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route"
+          ],
+          "error": "",
+          "latency_s": 0.0011,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected residential_plan_review, got None"
+            },
+            "documents": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41013",
+      "group": "chicago_il",
+      "title": "Replacement: photo and energy form, no load calculation",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.001,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['express_mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected express_permit_program, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['energy_water_compliance_form', 'existing_condition_photo', 'licensed_contractor_acceptance']"
+            },
+            "no_wrong_document": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0008,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['express_mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected express_permit_program, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['energy_water_compliance_form', 'existing_condition_photo', 'licensed_contractor_acceptance']"
+            },
+            "no_wrong_document": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0007,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['express_mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected express_permit_program, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['energy_water_compliance_form', 'existing_condition_photo', 'licensed_contractor_acceptance']"
+            },
+            "no_wrong_document": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41014",
+      "group": "chicago_il",
+      "title": "Replacement heat pump",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0008,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['express_mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected express_permit_program, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['energy_water_compliance_form', 'existing_condition_photo', 'licensed_contractor_acceptance']"
+            },
+            "no_wrong_document": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0007,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['express_mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected express_permit_program, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['energy_water_compliance_form', 'existing_condition_photo', 'licensed_contractor_acceptance']"
+            },
+            "no_wrong_document": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0007,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['express_mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected express_permit_program, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['energy_water_compliance_form', 'existing_condition_photo', 'licensed_contractor_acceptance']"
+            },
+            "no_wrong_document": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41015",
+      "group": "chicago_il",
+      "title": "New heat pump: load calculation and site plan",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0008,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['express_mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected express_permit_program, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['energy_water_compliance_form', 'existing_condition_photo', 'hvac_load_calculation', 'licensed_contractor_acceptance', 'site_plan']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0007,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['express_mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected express_permit_program, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['energy_water_compliance_form', 'existing_condition_photo', 'hvac_load_calculation', 'licensed_contractor_acceptance', 'site_plan']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0007,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['express_mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected express_permit_program, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['energy_water_compliance_form', 'existing_condition_photo', 'hvac_load_calculation', 'licensed_contractor_acceptance', 'site_plan']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41016",
+      "group": "chicago_il",
+      "title": "Duct extension: HVAC drawing",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0007,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['express_mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected express_permit_program, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['energy_water_compliance_form', 'existing_condition_photo', 'hvac_drawing', 'licensed_contractor_acceptance']"
+            },
+            "no_wrong_document": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0007,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['express_mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected express_permit_program, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['energy_water_compliance_form', 'existing_condition_photo', 'hvac_drawing', 'licensed_contractor_acceptance']"
+            },
+            "no_wrong_document": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0008,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['express_mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected express_permit_program, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['energy_water_compliance_form', 'existing_condition_photo', 'hvac_drawing', 'licensed_contractor_acceptance']"
+            },
+            "no_wrong_document": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41017",
+      "group": "chicago_il",
+      "title": "New air conditioning: load calculation and site plan",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0007,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['express_mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected express_permit_program, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['energy_water_compliance_form', 'existing_condition_photo', 'hvac_load_calculation', 'licensed_contractor_acceptance', 'site_plan']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0007,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['express_mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected express_permit_program, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['energy_water_compliance_form', 'existing_condition_photo', 'hvac_load_calculation', 'licensed_contractor_acceptance', 'site_plan']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0007,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['express_mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected express_permit_program, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['energy_water_compliance_form', 'existing_condition_photo', 'hvac_load_calculation', 'licensed_contractor_acceptance', 'site_plan']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41018",
+      "group": "chicago_il",
+      "title": "Replacement that changes energy source is still express eligible",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0007,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['express_mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected express_permit_program, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['energy_water_compliance_form', 'existing_condition_photo', 'licensed_contractor_acceptance']"
+            },
+            "no_wrong_document": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0007,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['express_mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected express_permit_program, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['energy_water_compliance_form', 'existing_condition_photo', 'licensed_contractor_acceptance']"
+            },
+            "no_wrong_document": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0007,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['express_mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected express_permit_program, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['energy_water_compliance_form', 'existing_condition_photo', 'licensed_contractor_acceptance']"
+            },
+            "no_wrong_document": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41019",
+      "group": "mecklenburg_nc",
+      "title": "Change out through TIP",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0006,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected tip_instant_online, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['tip_online_application']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0004,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected tip_instant_online, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['tip_online_application']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0004,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected tip_instant_online, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['tip_online_application']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41020",
+      "group": "mecklenburg_nc",
+      "title": "Heat pump change out",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0005,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected tip_instant_online, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['tip_online_application']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0004,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected tip_instant_online, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['tip_online_application']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0004,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected tip_instant_online, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['tip_online_application']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41021",
+      "group": "mecklenburg_nc",
+      "title": "New system with a new circuit: separate mechanical and electrical permits",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0004,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['electrical', 'mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected tip_instant_online, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['tip_online_application']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0004,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['electrical', 'mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected tip_instant_online, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['tip_online_application']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0004,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['electrical', 'mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected tip_instant_online, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['tip_online_application']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41022",
+      "group": "mecklenburg_nc",
+      "title": "Under $40,000 but HVAC replacement still needs a permit",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0005,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected tip_instant_online, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['tip_online_application']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0004,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected tip_instant_online, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['tip_online_application']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0004,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected tip_instant_online, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['tip_online_application']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41023",
+      "group": "mecklenburg_nc",
+      "title": "Change out with duct work",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0004,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected tip_instant_online, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['tip_online_application']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0004,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected tip_instant_online, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['tip_online_application']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0004,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected tip_instant_online, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['tip_online_application']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41024",
+      "group": "mecklenburg_nc",
+      "title": "Furnace only, under $40,000",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0004,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected tip_instant_online, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['tip_online_application']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0004,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected tip_instant_online, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['tip_online_application']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0004,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected tip_instant_online, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['tip_online_application']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41025",
+      "group": "portland_or",
+      "title": "Furnace replacement: electrical only if wiring changes",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0008,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected online_devhub, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['ccb_license_number']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0006,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected online_devhub, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['ccb_license_number']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0006,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected online_devhub, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['ccb_license_number']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41026",
+      "group": "portland_or",
+      "title": "A/C condenser replacement: mechanical and electrical",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0006,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['electrical', 'mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected online_devhub, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['ccb_license_number']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0006,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['electrical', 'mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected online_devhub, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['ccb_license_number']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0006,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['electrical', 'mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected online_devhub, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['ccb_license_number']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41027",
+      "group": "portland_or",
+      "title": "New mini split: outdoor unit must sit outside the front setback",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0006,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['electrical', 'mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected online_devhub, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['ccb_license_number', 'outdoor_setback_check']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0006,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['electrical', 'mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected online_devhub, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['ccb_license_number', 'outdoor_setback_check']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0006,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['electrical', 'mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected online_devhub, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['ccb_license_number', 'outdoor_setback_check']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41028",
+      "group": "portland_or",
+      "title": "New heat pump: outdoor unit placement check",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0006,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected online_devhub, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['ccb_license_number', 'outdoor_setback_check']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0006,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected online_devhub, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['ccb_license_number', 'outdoor_setback_check']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0006,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected online_devhub, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['ccb_license_number', 'outdoor_setback_check']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41029",
+      "group": "portland_or",
+      "title": "New A/C: mechanical and electrical, outdoor unit placement check",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0006,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['electrical', 'mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected online_devhub, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['ccb_license_number', 'outdoor_setback_check']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0006,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['electrical', 'mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected online_devhub, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['ccb_license_number', 'outdoor_setback_check']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0006,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['electrical', 'mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected online_devhub, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['ccb_license_number', 'outdoor_setback_check']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41030",
+      "group": "portland_or",
+      "title": "Furnace and A/C replacement: mechanical and electrical",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0006,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['electrical', 'mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected online_devhub, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['ccb_license_number']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0006,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['electrical', 'mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected online_devhub, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['ccb_license_number']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "cited",
+            "route",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0006,
+          "cost_usd": 0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['electrical', 'mechanical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "fail",
+              "reason": "no citation"
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected online_devhub, got None"
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['ccb_license_number']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": null,
+            "permits": [],
+            "cites": [],
+            "guard": {
+              "citations_ok": false,
+              "problems": [
+                "no citation"
+              ]
+            },
+            "status": "held_for_review",
+            "usage": {
+              "cost_usd": 0,
+              "latency_s": 0
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

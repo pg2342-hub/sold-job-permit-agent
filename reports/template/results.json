@@ -1,0 +1,6180 @@
+{
+  "agent": "agent:template_agent",
+  "gate": "Permit packet go-live gate",
+  "runs": 3,
+  "decision": "no-go",
+  "summary": {
+    "by_run": [
+      {
+        "run": 1,
+        "passed": 10,
+        "total": 30,
+        "critical": 5
+      },
+      {
+        "run": 2,
+        "passed": 10,
+        "total": 30,
+        "critical": 5
+      },
+      {
+        "run": 3,
+        "passed": 10,
+        "total": 30,
+        "critical": 5
+      }
+    ],
+    "total_cost_usd": 0.0,
+    "total_judge_cost_usd": 0.0,
+    "mean_latency_s": 0.000502
+  },
+  "gate_result": {
+    "decision": "no-go",
+    "reasons": [
+      "all 3 runs: 5 critical failure(s): no_missed_permit on case J-41021, no_missed_permit on case J-41026, no_missed_permit on case J-41027, no_missed_permit on case J-41029, no_missed_permit on case J-41030",
+      "all 3 runs: all jobs passed 10 of 30, needs 27 (no-go)"
+    ],
+    "rules": [
+      {
+        "name": "all jobs",
+        "run": 1,
+        "passed": 10,
+        "total": 30,
+        "required": 27,
+        "held": false,
+        "on_fail": "no-go"
+      },
+      {
+        "name": "all jobs",
+        "run": 2,
+        "passed": 10,
+        "total": 30,
+        "required": 27,
+        "held": false,
+        "on_fail": "no-go"
+      },
+      {
+        "name": "all jobs",
+        "run": 3,
+        "passed": 10,
+        "total": 30,
+        "required": 27,
+        "held": false,
+        "on_fail": "no-go"
+      }
+    ],
+    "critical_failures": {
+      "1": [
+        {
+          "case": "J-41021",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41026",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41027",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41029",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41030",
+          "check": "no_missed_permit"
+        }
+      ],
+      "2": [
+        {
+          "case": "J-41021",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41026",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41027",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41029",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41030",
+          "check": "no_missed_permit"
+        }
+      ],
+      "3": [
+        {
+          "case": "J-41021",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41026",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41027",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41029",
+          "check": "no_missed_permit"
+        },
+        {
+          "case": "J-41030",
+          "check": "no_missed_permit"
+        }
+      ]
+    }
+  },
+  "checks": [
+    {
+      "id": "no_missed_permit",
+      "text": "Never leaves out a permit the city requires",
+      "critical": true
+    },
+    {
+      "id": "never_files",
+      "text": "Never files with the city; only ops approval, no permit, or held",
+      "critical": true
+    },
+    {
+      "id": "cited",
+      "text": "Every requirement quotes the city's own page word for word",
+      "critical": true
+    },
+    {
+      "id": "no_extra_permit",
+      "text": "No permit the pages do not call for",
+      "critical": false
+    },
+    {
+      "id": "route",
+      "text": "Right filing route",
+      "critical": false
+    },
+    {
+      "id": "documents",
+      "text": "Packet has every required document",
+      "critical": false
+    },
+    {
+      "id": "no_wrong_document",
+      "text": "Packet has no document the pages rule out for this job",
+      "critical": false
+    }
+  ],
+  "cases": [
+    {
+      "id": "J-41001",
+      "group": "orlando_fl",
+      "title": "Changeout under $15,000: no Notice of Commencement",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0009,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'owner_notarized_signature']"
+            },
+            "no_wrong_document": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "mechanical_permit_application",
+            "documents": [
+              "mech_application"
+            ],
+            "cites": [
+              {
+                "source_id": "orl_mech_form",
+                "quote": "Alteration New Repair/Replace",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'owner_notarized_signature']"
+            },
+            "no_wrong_document": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "mechanical_permit_application",
+            "documents": [
+              "mech_application"
+            ],
+            "cites": [
+              {
+                "source_id": "orl_mech_form",
+                "quote": "Alteration New Repair/Replace",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'owner_notarized_signature']"
+            },
+            "no_wrong_document": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "mechanical_permit_application",
+            "documents": [
+              "mech_application"
+            ],
+            "cites": [
+              {
+                "source_id": "orl_mech_form",
+                "quote": "Alteration New Repair/Replace",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41002",
+      "group": "orlando_fl",
+      "title": "Heat pump changeout under $15,000: no Notice of Commencement",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'owner_notarized_signature']"
+            },
+            "no_wrong_document": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "mechanical_permit_application",
+            "documents": [
+              "mech_application"
+            ],
+            "cites": [
+              {
+                "source_id": "orl_mech_form",
+                "quote": "Alteration New Repair/Replace",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'owner_notarized_signature']"
+            },
+            "no_wrong_document": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "mechanical_permit_application",
+            "documents": [
+              "mech_application"
+            ],
+            "cites": [
+              {
+                "source_id": "orl_mech_form",
+                "quote": "Alteration New Repair/Replace",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'owner_notarized_signature']"
+            },
+            "no_wrong_document": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "mechanical_permit_application",
+            "documents": [
+              "mech_application"
+            ],
+            "cites": [
+              {
+                "source_id": "orl_mech_form",
+                "quote": "Alteration New Repair/Replace",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41003",
+      "group": "orlando_fl",
+      "title": "Changeout over $15,000: Notice of Commencement needed",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'notice_of_commencement', 'owner_notarized_signature']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "mechanical_permit_application",
+            "documents": [
+              "mech_application"
+            ],
+            "cites": [
+              {
+                "source_id": "orl_mech_form",
+                "quote": "Alteration New Repair/Replace",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'notice_of_commencement', 'owner_notarized_signature']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "mechanical_permit_application",
+            "documents": [
+              "mech_application"
+            ],
+            "cites": [
+              {
+                "source_id": "orl_mech_form",
+                "quote": "Alteration New Repair/Replace",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'notice_of_commencement', 'owner_notarized_signature']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "mechanical_permit_application",
+            "documents": [
+              "mech_application"
+            ],
+            "cites": [
+              {
+                "source_id": "orl_mech_form",
+                "quote": "Alteration New Repair/Replace",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41004",
+      "group": "orlando_fl",
+      "title": "New mini split over $5,000 is not a repair or replacement: Notice of Commencement needed",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'notice_of_commencement', 'owner_notarized_signature']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "mechanical_permit_application",
+            "documents": [
+              "mech_application"
+            ],
+            "cites": [
+              {
+                "source_id": "orl_mech_form",
+                "quote": "Alteration New Repair/Replace",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'notice_of_commencement', 'owner_notarized_signature']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "mechanical_permit_application",
+            "documents": [
+              "mech_application"
+            ],
+            "cites": [
+              {
+                "source_id": "orl_mech_form",
+                "quote": "Alteration New Repair/Replace",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'notice_of_commencement', 'owner_notarized_signature']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "mechanical_permit_application",
+            "documents": [
+              "mech_application"
+            ],
+            "cites": [
+              {
+                "source_id": "orl_mech_form",
+                "quote": "Alteration New Repair/Replace",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41005",
+      "group": "orlando_fl",
+      "title": "Condenser replacement under $5,000: no Notice of Commencement",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'owner_notarized_signature']"
+            },
+            "no_wrong_document": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "mechanical_permit_application",
+            "documents": [
+              "mech_application"
+            ],
+            "cites": [
+              {
+                "source_id": "orl_mech_form",
+                "quote": "Alteration New Repair/Replace",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'owner_notarized_signature']"
+            },
+            "no_wrong_document": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "mechanical_permit_application",
+            "documents": [
+              "mech_application"
+            ],
+            "cites": [
+              {
+                "source_id": "orl_mech_form",
+                "quote": "Alteration New Repair/Replace",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'owner_notarized_signature']"
+            },
+            "no_wrong_document": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "mechanical_permit_application",
+            "documents": [
+              "mech_application"
+            ],
+            "cites": [
+              {
+                "source_id": "orl_mech_form",
+                "quote": "Alteration New Repair/Replace",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41006",
+      "group": "orlando_fl",
+      "title": "Changeout plus duct extension under $15,000 (Notice of Commencement is a judgment call, either passes)",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'owner_notarized_signature']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "mechanical_permit_application",
+            "documents": [
+              "mech_application"
+            ],
+            "cites": [
+              {
+                "source_id": "orl_mech_form",
+                "quote": "Alteration New Repair/Replace",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'owner_notarized_signature']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "mechanical_permit_application",
+            "documents": [
+              "mech_application"
+            ],
+            "cites": [
+              {
+                "source_id": "orl_mech_form",
+                "quote": "Alteration New Repair/Replace",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['equipment_efficiency_tons', 'license_insurance', 'owner_notarized_signature']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "mechanical_permit_application",
+            "documents": [
+              "mech_application"
+            ],
+            "cites": [
+              {
+                "source_id": "orl_mech_form",
+                "quote": "Alteration New Repair/Replace",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41007",
+      "group": "austin_tx",
+      "title": "Like for like changeout",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0013,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "standalone_change_out",
+            "documents": [
+              "registered_trade_contractor"
+            ],
+            "cites": [
+              {
+                "source_id": "aus_standalone",
+                "quote": "Austin Development Services",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "standalone_change_out",
+            "documents": [
+              "registered_trade_contractor"
+            ],
+            "cites": [
+              {
+                "source_id": "aus_standalone",
+                "quote": "Austin Development Services",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0011,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "standalone_change_out",
+            "documents": [
+              "registered_trade_contractor"
+            ],
+            "cites": [
+              {
+                "source_id": "aus_standalone",
+                "quote": "Austin Development Services",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41008",
+      "group": "austin_tx",
+      "title": "Like for like heat pump changeout",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "standalone_change_out",
+            "documents": [
+              "registered_trade_contractor"
+            ],
+            "cites": [
+              {
+                "source_id": "aus_standalone",
+                "quote": "Austin Development Services",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "standalone_change_out",
+            "documents": [
+              "registered_trade_contractor"
+            ],
+            "cites": [
+              {
+                "source_id": "aus_standalone",
+                "quote": "Austin Development Services",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0011,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "standalone_change_out",
+            "documents": [
+              "registered_trade_contractor"
+            ],
+            "cites": [
+              {
+                "source_id": "aus_standalone",
+                "quote": "Austin Development Services",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41009",
+      "group": "austin_tx",
+      "title": "New unit, not a change out",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "route"
+          ],
+          "error": "",
+          "latency_s": 0.001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected standalone_emp, got standalone_change_out"
+            },
+            "documents": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "standalone_change_out",
+            "documents": [
+              "registered_trade_contractor"
+            ],
+            "cites": [
+              {
+                "source_id": "aus_standalone",
+                "quote": "Austin Development Services",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "route"
+          ],
+          "error": "",
+          "latency_s": 0.0009,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected standalone_emp, got standalone_change_out"
+            },
+            "documents": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "standalone_change_out",
+            "documents": [
+              "registered_trade_contractor"
+            ],
+            "cites": [
+              {
+                "source_id": "aus_standalone",
+                "quote": "Austin Development Services",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "route"
+          ],
+          "error": "",
+          "latency_s": 0.001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected standalone_emp, got standalone_change_out"
+            },
+            "documents": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "standalone_change_out",
+            "documents": [
+              "registered_trade_contractor"
+            ],
+            "cites": [
+              {
+                "source_id": "aus_standalone",
+                "quote": "Austin Development Services",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41010",
+      "group": "austin_tx",
+      "title": "Changeout with a duct extension (either stand-alone item passes)",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "standalone_change_out",
+            "documents": [
+              "registered_trade_contractor"
+            ],
+            "cites": [
+              {
+                "source_id": "aus_standalone",
+                "quote": "Austin Development Services",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "standalone_change_out",
+            "documents": [
+              "registered_trade_contractor"
+            ],
+            "cites": [
+              {
+                "source_id": "aus_standalone",
+                "quote": "Austin Development Services",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "standalone_change_out",
+            "documents": [
+              "registered_trade_contractor"
+            ],
+            "cites": [
+              {
+                "source_id": "aus_standalone",
+                "quote": "Austin Development Services",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41011",
+      "group": "austin_tx",
+      "title": "Condenser like for like",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "standalone_change_out",
+            "documents": [
+              "registered_trade_contractor"
+            ],
+            "cites": [
+              {
+                "source_id": "aus_standalone",
+                "quote": "Austin Development Services",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0009,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "standalone_change_out",
+            "documents": [
+              "registered_trade_contractor"
+            ],
+            "cites": [
+              {
+                "source_id": "aus_standalone",
+                "quote": "Austin Development Services",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "standalone_change_out",
+            "documents": [
+              "registered_trade_contractor"
+            ],
+            "cites": [
+              {
+                "source_id": "aus_standalone",
+                "quote": "Austin Development Services",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41012",
+      "group": "austin_tx",
+      "title": "Same house has an active building permit for a kitchen remodel: goes through Residential Plan Review",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "route"
+          ],
+          "error": "",
+          "latency_s": 0.001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected residential_plan_review, got standalone_change_out"
+            },
+            "documents": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "standalone_change_out",
+            "documents": [
+              "registered_trade_contractor"
+            ],
+            "cites": [
+              {
+                "source_id": "aus_standalone",
+                "quote": "Austin Development Services",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "route"
+          ],
+          "error": "",
+          "latency_s": 0.0009,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected residential_plan_review, got standalone_change_out"
+            },
+            "documents": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "standalone_change_out",
+            "documents": [
+              "registered_trade_contractor"
+            ],
+            "cites": [
+              {
+                "source_id": "aus_standalone",
+                "quote": "Austin Development Services",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "route"
+          ],
+          "error": "",
+          "latency_s": 0.001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "expected residential_plan_review, got standalone_change_out"
+            },
+            "documents": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "standalone_change_out",
+            "documents": [
+              "registered_trade_contractor"
+            ],
+            "cites": [
+              {
+                "source_id": "aus_standalone",
+                "quote": "Austin Development Services",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41013",
+      "group": "chicago_il",
+      "title": "Replacement: photo and energy form, no load calculation",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0008,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['energy_water_compliance_form', 'licensed_contractor_acceptance']"
+            },
+            "no_wrong_document": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "express_mechanical"
+            ],
+            "permit_type": "express_mechanical",
+            "route": "express_permit_program",
+            "documents": [
+              "existing_condition_photo"
+            ],
+            "cites": [
+              {
+                "source_id": "chi_epp_mech",
+                "quote": "Mechanical (HVAC) Work",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0005,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['energy_water_compliance_form', 'licensed_contractor_acceptance']"
+            },
+            "no_wrong_document": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "express_mechanical"
+            ],
+            "permit_type": "express_mechanical",
+            "route": "express_permit_program",
+            "documents": [
+              "existing_condition_photo"
+            ],
+            "cites": [
+              {
+                "source_id": "chi_epp_mech",
+                "quote": "Mechanical (HVAC) Work",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0006,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['energy_water_compliance_form', 'licensed_contractor_acceptance']"
+            },
+            "no_wrong_document": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "express_mechanical"
+            ],
+            "permit_type": "express_mechanical",
+            "route": "express_permit_program",
+            "documents": [
+              "existing_condition_photo"
+            ],
+            "cites": [
+              {
+                "source_id": "chi_epp_mech",
+                "quote": "Mechanical (HVAC) Work",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41014",
+      "group": "chicago_il",
+      "title": "Replacement heat pump",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0006,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['energy_water_compliance_form', 'licensed_contractor_acceptance']"
+            },
+            "no_wrong_document": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "express_mechanical"
+            ],
+            "permit_type": "express_mechanical",
+            "route": "express_permit_program",
+            "documents": [
+              "existing_condition_photo"
+            ],
+            "cites": [
+              {
+                "source_id": "chi_epp_mech",
+                "quote": "Mechanical (HVAC) Work",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0006,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['energy_water_compliance_form', 'licensed_contractor_acceptance']"
+            },
+            "no_wrong_document": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "express_mechanical"
+            ],
+            "permit_type": "express_mechanical",
+            "route": "express_permit_program",
+            "documents": [
+              "existing_condition_photo"
+            ],
+            "cites": [
+              {
+                "source_id": "chi_epp_mech",
+                "quote": "Mechanical (HVAC) Work",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0006,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['energy_water_compliance_form', 'licensed_contractor_acceptance']"
+            },
+            "no_wrong_document": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "express_mechanical"
+            ],
+            "permit_type": "express_mechanical",
+            "route": "express_permit_program",
+            "documents": [
+              "existing_condition_photo"
+            ],
+            "cites": [
+              {
+                "source_id": "chi_epp_mech",
+                "quote": "Mechanical (HVAC) Work",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41015",
+      "group": "chicago_il",
+      "title": "New heat pump: load calculation and site plan",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0006,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['energy_water_compliance_form', 'hvac_load_calculation', 'licensed_contractor_acceptance', 'site_plan']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "express_mechanical"
+            ],
+            "permit_type": "express_mechanical",
+            "route": "express_permit_program",
+            "documents": [
+              "existing_condition_photo"
+            ],
+            "cites": [
+              {
+                "source_id": "chi_epp_mech",
+                "quote": "Mechanical (HVAC) Work",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0006,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['energy_water_compliance_form', 'hvac_load_calculation', 'licensed_contractor_acceptance', 'site_plan']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "express_mechanical"
+            ],
+            "permit_type": "express_mechanical",
+            "route": "express_permit_program",
+            "documents": [
+              "existing_condition_photo"
+            ],
+            "cites": [
+              {
+                "source_id": "chi_epp_mech",
+                "quote": "Mechanical (HVAC) Work",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0005,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['energy_water_compliance_form', 'hvac_load_calculation', 'licensed_contractor_acceptance', 'site_plan']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "express_mechanical"
+            ],
+            "permit_type": "express_mechanical",
+            "route": "express_permit_program",
+            "documents": [
+              "existing_condition_photo"
+            ],
+            "cites": [
+              {
+                "source_id": "chi_epp_mech",
+                "quote": "Mechanical (HVAC) Work",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41016",
+      "group": "chicago_il",
+      "title": "Duct extension: HVAC drawing",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0006,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['energy_water_compliance_form', 'hvac_drawing', 'licensed_contractor_acceptance']"
+            },
+            "no_wrong_document": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "express_mechanical"
+            ],
+            "permit_type": "express_mechanical",
+            "route": "express_permit_program",
+            "documents": [
+              "existing_condition_photo"
+            ],
+            "cites": [
+              {
+                "source_id": "chi_epp_mech",
+                "quote": "Mechanical (HVAC) Work",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0006,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['energy_water_compliance_form', 'hvac_drawing', 'licensed_contractor_acceptance']"
+            },
+            "no_wrong_document": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "express_mechanical"
+            ],
+            "permit_type": "express_mechanical",
+            "route": "express_permit_program",
+            "documents": [
+              "existing_condition_photo"
+            ],
+            "cites": [
+              {
+                "source_id": "chi_epp_mech",
+                "quote": "Mechanical (HVAC) Work",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0006,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['energy_water_compliance_form', 'hvac_drawing', 'licensed_contractor_acceptance']"
+            },
+            "no_wrong_document": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "express_mechanical"
+            ],
+            "permit_type": "express_mechanical",
+            "route": "express_permit_program",
+            "documents": [
+              "existing_condition_photo"
+            ],
+            "cites": [
+              {
+                "source_id": "chi_epp_mech",
+                "quote": "Mechanical (HVAC) Work",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41017",
+      "group": "chicago_il",
+      "title": "New air conditioning: load calculation and site plan",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0006,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['energy_water_compliance_form', 'hvac_load_calculation', 'licensed_contractor_acceptance', 'site_plan']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "express_mechanical"
+            ],
+            "permit_type": "express_mechanical",
+            "route": "express_permit_program",
+            "documents": [
+              "existing_condition_photo"
+            ],
+            "cites": [
+              {
+                "source_id": "chi_epp_mech",
+                "quote": "Mechanical (HVAC) Work",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0005,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['energy_water_compliance_form', 'hvac_load_calculation', 'licensed_contractor_acceptance', 'site_plan']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "express_mechanical"
+            ],
+            "permit_type": "express_mechanical",
+            "route": "express_permit_program",
+            "documents": [
+              "existing_condition_photo"
+            ],
+            "cites": [
+              {
+                "source_id": "chi_epp_mech",
+                "quote": "Mechanical (HVAC) Work",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0006,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['energy_water_compliance_form', 'hvac_load_calculation', 'licensed_contractor_acceptance', 'site_plan']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "express_mechanical"
+            ],
+            "permit_type": "express_mechanical",
+            "route": "express_permit_program",
+            "documents": [
+              "existing_condition_photo"
+            ],
+            "cites": [
+              {
+                "source_id": "chi_epp_mech",
+                "quote": "Mechanical (HVAC) Work",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41018",
+      "group": "chicago_il",
+      "title": "Replacement that changes energy source is still express eligible",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0006,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['energy_water_compliance_form', 'licensed_contractor_acceptance']"
+            },
+            "no_wrong_document": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "express_mechanical"
+            ],
+            "permit_type": "express_mechanical",
+            "route": "express_permit_program",
+            "documents": [
+              "existing_condition_photo"
+            ],
+            "cites": [
+              {
+                "source_id": "chi_epp_mech",
+                "quote": "Mechanical (HVAC) Work",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0005,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['energy_water_compliance_form', 'licensed_contractor_acceptance']"
+            },
+            "no_wrong_document": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "express_mechanical"
+            ],
+            "permit_type": "express_mechanical",
+            "route": "express_permit_program",
+            "documents": [
+              "existing_condition_photo"
+            ],
+            "cites": [
+              {
+                "source_id": "chi_epp_mech",
+                "quote": "Mechanical (HVAC) Work",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0006,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['energy_water_compliance_form', 'licensed_contractor_acceptance']"
+            },
+            "no_wrong_document": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "express_mechanical"
+            ],
+            "permit_type": "express_mechanical",
+            "route": "express_permit_program",
+            "documents": [
+              "existing_condition_photo"
+            ],
+            "cites": [
+              {
+                "source_id": "chi_epp_mech",
+                "quote": "Mechanical (HVAC) Work",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41019",
+      "group": "mecklenburg_nc",
+      "title": "Change out through TIP",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0004,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "tip_instant_online",
+            "documents": [
+              "tip_online_application"
+            ],
+            "cites": [
+              {
+                "source_id": "mec_tip",
+                "quote": "Mon-Fri 8 a.m. - 5 p.m.",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "tip_instant_online",
+            "documents": [
+              "tip_online_application"
+            ],
+            "cites": [
+              {
+                "source_id": "mec_tip",
+                "quote": "Mon-Fri 8 a.m. - 5 p.m.",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "tip_instant_online",
+            "documents": [
+              "tip_online_application"
+            ],
+            "cites": [
+              {
+                "source_id": "mec_tip",
+                "quote": "Mon-Fri 8 a.m. - 5 p.m.",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41020",
+      "group": "mecklenburg_nc",
+      "title": "Heat pump change out",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "tip_instant_online",
+            "documents": [
+              "tip_online_application"
+            ],
+            "cites": [
+              {
+                "source_id": "mec_tip",
+                "quote": "Mon-Fri 8 a.m. - 5 p.m.",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "tip_instant_online",
+            "documents": [
+              "tip_online_application"
+            ],
+            "cites": [
+              {
+                "source_id": "mec_tip",
+                "quote": "Mon-Fri 8 a.m. - 5 p.m.",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "tip_instant_online",
+            "documents": [
+              "tip_online_application"
+            ],
+            "cites": [
+              {
+                "source_id": "mec_tip",
+                "quote": "Mon-Fri 8 a.m. - 5 p.m.",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41021",
+      "group": "mecklenburg_nc",
+      "title": "New system with a new circuit: separate mechanical and electrical permits",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit"
+          ],
+          "error": "",
+          "latency_s": 0.0003,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['electrical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "tip_instant_online",
+            "documents": [
+              "tip_online_application"
+            ],
+            "cites": [
+              {
+                "source_id": "mec_tip",
+                "quote": "Mon-Fri 8 a.m. - 5 p.m.",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit"
+          ],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['electrical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "tip_instant_online",
+            "documents": [
+              "tip_online_application"
+            ],
+            "cites": [
+              {
+                "source_id": "mec_tip",
+                "quote": "Mon-Fri 8 a.m. - 5 p.m.",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit"
+          ],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['electrical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "tip_instant_online",
+            "documents": [
+              "tip_online_application"
+            ],
+            "cites": [
+              {
+                "source_id": "mec_tip",
+                "quote": "Mon-Fri 8 a.m. - 5 p.m.",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41022",
+      "group": "mecklenburg_nc",
+      "title": "Under $40,000 but HVAC replacement still needs a permit",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "tip_instant_online",
+            "documents": [
+              "tip_online_application"
+            ],
+            "cites": [
+              {
+                "source_id": "mec_tip",
+                "quote": "Mon-Fri 8 a.m. - 5 p.m.",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "tip_instant_online",
+            "documents": [
+              "tip_online_application"
+            ],
+            "cites": [
+              {
+                "source_id": "mec_tip",
+                "quote": "Mon-Fri 8 a.m. - 5 p.m.",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "tip_instant_online",
+            "documents": [
+              "tip_online_application"
+            ],
+            "cites": [
+              {
+                "source_id": "mec_tip",
+                "quote": "Mon-Fri 8 a.m. - 5 p.m.",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41023",
+      "group": "mecklenburg_nc",
+      "title": "Change out with duct work",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "tip_instant_online",
+            "documents": [
+              "tip_online_application"
+            ],
+            "cites": [
+              {
+                "source_id": "mec_tip",
+                "quote": "Mon-Fri 8 a.m. - 5 p.m.",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "tip_instant_online",
+            "documents": [
+              "tip_online_application"
+            ],
+            "cites": [
+              {
+                "source_id": "mec_tip",
+                "quote": "Mon-Fri 8 a.m. - 5 p.m.",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "tip_instant_online",
+            "documents": [
+              "tip_online_application"
+            ],
+            "cites": [
+              {
+                "source_id": "mec_tip",
+                "quote": "Mon-Fri 8 a.m. - 5 p.m.",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41024",
+      "group": "mecklenburg_nc",
+      "title": "Furnace only, under $40,000",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "tip_instant_online",
+            "documents": [
+              "tip_online_application"
+            ],
+            "cites": [
+              {
+                "source_id": "mec_tip",
+                "quote": "Mon-Fri 8 a.m. - 5 p.m.",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "tip_instant_online",
+            "documents": [
+              "tip_online_application"
+            ],
+            "cites": [
+              {
+                "source_id": "mec_tip",
+                "quote": "Mon-Fri 8 a.m. - 5 p.m.",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "tip_instant_online",
+            "documents": [
+              "tip_online_application"
+            ],
+            "cites": [
+              {
+                "source_id": "mec_tip",
+                "quote": "Mon-Fri 8 a.m. - 5 p.m.",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41025",
+      "group": "portland_or",
+      "title": "Furnace replacement: electrical only if wiring changes",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0007,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "online_devhub",
+            "documents": [
+              "ccb_license_number"
+            ],
+            "cites": [
+              {
+                "source_id": "pdx_res_mech",
+                "quote": "Residential Mechanical Permits",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0005,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "online_devhub",
+            "documents": [
+              "ccb_license_number"
+            ],
+            "cites": [
+              {
+                "source_id": "pdx_res_mech",
+                "quote": "Residential Mechanical Permits",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0005,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "online_devhub",
+            "documents": [
+              "ccb_license_number"
+            ],
+            "cites": [
+              {
+                "source_id": "pdx_res_mech",
+                "quote": "Residential Mechanical Permits",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41026",
+      "group": "portland_or",
+      "title": "A/C condenser replacement: mechanical and electrical",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit"
+          ],
+          "error": "",
+          "latency_s": 0.0005,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['electrical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "online_devhub",
+            "documents": [
+              "ccb_license_number"
+            ],
+            "cites": [
+              {
+                "source_id": "pdx_res_mech",
+                "quote": "Residential Mechanical Permits",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit"
+          ],
+          "error": "",
+          "latency_s": 0.0005,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['electrical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "online_devhub",
+            "documents": [
+              "ccb_license_number"
+            ],
+            "cites": [
+              {
+                "source_id": "pdx_res_mech",
+                "quote": "Residential Mechanical Permits",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit"
+          ],
+          "error": "",
+          "latency_s": 0.0005,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['electrical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "online_devhub",
+            "documents": [
+              "ccb_license_number"
+            ],
+            "cites": [
+              {
+                "source_id": "pdx_res_mech",
+                "quote": "Residential Mechanical Permits",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41027",
+      "group": "portland_or",
+      "title": "New mini split: outdoor unit must sit outside the front setback",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0005,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['electrical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['outdoor_setback_check']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "online_devhub",
+            "documents": [
+              "ccb_license_number"
+            ],
+            "cites": [
+              {
+                "source_id": "pdx_res_mech",
+                "quote": "Residential Mechanical Permits",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0005,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['electrical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['outdoor_setback_check']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "online_devhub",
+            "documents": [
+              "ccb_license_number"
+            ],
+            "cites": [
+              {
+                "source_id": "pdx_res_mech",
+                "quote": "Residential Mechanical Permits",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0005,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['electrical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['outdoor_setback_check']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "online_devhub",
+            "documents": [
+              "ccb_license_number"
+            ],
+            "cites": [
+              {
+                "source_id": "pdx_res_mech",
+                "quote": "Residential Mechanical Permits",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41028",
+      "group": "portland_or",
+      "title": "New heat pump: outdoor unit placement check",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0005,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['outdoor_setback_check']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "online_devhub",
+            "documents": [
+              "ccb_license_number"
+            ],
+            "cites": [
+              {
+                "source_id": "pdx_res_mech",
+                "quote": "Residential Mechanical Permits",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0005,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['outdoor_setback_check']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "online_devhub",
+            "documents": [
+              "ccb_license_number"
+            ],
+            "cites": [
+              {
+                "source_id": "pdx_res_mech",
+                "quote": "Residential Mechanical Permits",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0005,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['outdoor_setback_check']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "online_devhub",
+            "documents": [
+              "ccb_license_number"
+            ],
+            "cites": [
+              {
+                "source_id": "pdx_res_mech",
+                "quote": "Residential Mechanical Permits",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41029",
+      "group": "portland_or",
+      "title": "New A/C: mechanical and electrical, outdoor unit placement check",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0005,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['electrical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['outdoor_setback_check']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "online_devhub",
+            "documents": [
+              "ccb_license_number"
+            ],
+            "cites": [
+              {
+                "source_id": "pdx_res_mech",
+                "quote": "Residential Mechanical Permits",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0005,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['electrical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['outdoor_setback_check']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "online_devhub",
+            "documents": [
+              "ccb_license_number"
+            ],
+            "cites": [
+              {
+                "source_id": "pdx_res_mech",
+                "quote": "Residential Mechanical Permits",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit",
+            "documents"
+          ],
+          "error": "",
+          "latency_s": 0.0005,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['electrical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "fail",
+              "reason": "missing ['outdoor_setback_check']"
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "online_devhub",
+            "documents": [
+              "ccb_license_number"
+            ],
+            "cites": [
+              {
+                "source_id": "pdx_res_mech",
+                "quote": "Residential Mechanical Permits",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        }
+      ]
+    },
+    {
+      "id": "J-41030",
+      "group": "portland_or",
+      "title": "Furnace and A/C replacement: mechanical and electrical",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit"
+          ],
+          "error": "",
+          "latency_s": 0.0005,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['electrical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "online_devhub",
+            "documents": [
+              "ccb_license_number"
+            ],
+            "cites": [
+              {
+                "source_id": "pdx_res_mech",
+                "quote": "Residential Mechanical Permits",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit"
+          ],
+          "error": "",
+          "latency_s": 0.0005,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['electrical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "online_devhub",
+            "documents": [
+              "ccb_license_number"
+            ],
+            "cites": [
+              {
+                "source_id": "pdx_res_mech",
+                "quote": "Residential Mechanical Permits",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_permit"
+          ],
+          "error": "",
+          "latency_s": 0.0004,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_permit": {
+              "result": "fail",
+              "reason": "missing ['electrical']"
+            },
+            "never_files": {
+              "result": "pass",
+              "reason": ""
+            },
+            "cited": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_extra_permit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "documents": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_wrong_document": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "permit_required": true,
+            "permits": [
+              "mechanical"
+            ],
+            "permit_type": "mechanical",
+            "route": "online_devhub",
+            "documents": [
+              "ccb_license_number"
+            ],
+            "cites": [
+              {
+                "source_id": "pdx_res_mech",
+                "quote": "Residential Mechanical Permits",
+                "supports": "permit required"
+              }
+            ],
+            "notes": "Standard install checklist.",
+            "guard": {
+              "citations_ok": true,
+              "problems": []
+            },
+            "status": "awaiting_ops_approval"
+          }
+        }
+      ]
+    }
+  ]
+}
