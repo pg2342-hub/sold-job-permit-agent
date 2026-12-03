@@ -33,10 +33,6 @@
       "label": "Efficiency rating (SEER, EER, HSPF or COP) and total tons on the form"
     },
     {
-      "id": "license_insurance",
-      "label": "Current license and insurance registered with Permitting Services"
-    },
-    {
       "id": "owner_notarized_signature",
       "label": "Notarized owner signature (work not part of an issued building permit)"
     },

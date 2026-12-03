@@ -53,7 +53,9 @@ def job_view(job_id: int) -> dict:
         "jobType": job["jobTypeName"],
         "summary": job["summary"],
         "soldOn": est["soldOn"],
-        "items": [{"sku": i["sku"]["name"], "description": i["description"], "qty": i["qty"]} for i in est["items"]],
+        "items": [{"sku": i["sku"]["name"], "description": i["description"], "qty": i["qty"], "total": i["total"]}
+                  for i in est["items"]],
+        "soldSubtotal": est["subtotal"],
         "address": loc["address"],
         "jurisdiction": loc["customFields"][0]["value"],
     }
