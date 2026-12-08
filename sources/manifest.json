@@ -1,55 +1,55 @@
 {
   "aus_standalone": {
     "url": "https://austintexas.gov/development-services/apply-standalone-permit",
-    "fetched": "2026-12-03",
+    "fetched": "2026-12-08",
     "chars": 21886,
     "sha256": "b265ea26b5f16155"
   },
   "chi_epp_mech": {
     "url": "https://chicago.gov/city/en/sites/guide-to-building-permits/home/instructions/EPP/MECH.html",
-    "fetched": "2026-12-03",
+    "fetched": "2026-12-08",
     "chars": 9124,
     "sha256": "debf1c363d014a53"
   },
   "chi_epp_terms": {
     "url": "https://www.chicago.gov/city/en/sites/guide-to-building-permits/home/terms-and-conditions/epp/worktype/MECH.html",
-    "fetched": "2026-12-03",
+    "fetched": "2026-12-08",
     "chars": 2768,
     "sha256": "4773c2803f3179e6"
   },
   "chi_express": {
     "url": "https://chicago.gov/city/en/depts/bldgs/provdrs/permits/svcs/express-permits.html",
-    "fetched": "2026-12-03",
+    "fetched": "2026-12-08",
     "chars": 3918,
     "sha256": "ed20f1b5703be525"
   },
   "mec_tip": {
     "url": "https://code.mecknc.gov/permitting/tip",
-    "fetched": "2026-12-03",
+    "fetched": "2026-12-08",
     "chars": 1786,
     "sha256": "0774310439abf976"
   },
   "mec_permitting": {
     "url": "https://code.mecknc.gov/permitting",
-    "fetched": "2026-12-03",
+    "fetched": "2026-12-08",
     "chars": 3320,
     "sha256": "279a92a8ff8d3502"
   },
   "orl_mech_form": {
     "url": "https://www.orlando.gov/files/sharedassets/public/v/2/departments/edv/permitting-services-division/bld/mechanical-permit-form-12.24.pdf",
-    "fetched": "2026-12-03",
+    "fetched": "2026-12-08",
     "chars": 3535,
     "sha256": "0e8e5922d1684274"
   },
   "pdx_res_mech": {
     "url": "https://www.portland.gov/ppd/residential-permitting/residential-mechanical-permits",
-    "fetched": "2026-12-03",
+    "fetched": "2026-12-08",
     "chars": 7712,
     "sha256": "450e0082d3e3b5d5"
   },
   "pdx_trade": {
     "url": "https://www.portland.gov/ppd/do-you-need-permit/trade-permits",
-    "fetched": "2026-12-03",
+    "fetched": "2026-12-08",
     "chars": 3239,
     "sha256": "e17fd2572e39a6ae"
   }
